@@ -117,7 +117,7 @@ def negocio(ruta):
 
 def persona():
     d = {'@type': 'Person', '@id': ID('francisco'), 'name': 'Francisco Morales', 'url': f'{BASE}/quienes-somos/',
-         'jobTitle': 'Ingeniero de seguridad en la nube', 'worksFor': {'@id': ID('negocio')},
+         'jobTitle': ['Ingeniero de seguridad en la nube', 'Desarrollador web'], 'worksFor': {'@id': ID('negocio')},
          'knowsAbout': ['Desarrollo web', 'Ciberseguridad', 'Seguridad en AWS', 'Automatización', 'SEO local'],
          'hasCredential': [{'@type': 'EducationalOccupationalCredential', 'name': n, 'recognizedBy': {'@type': 'Organization', 'name': o}} for n, o in (('AWS Certified Security – Specialty', 'Amazon Web Services'), ('HashiCorp Certified: Terraform Associate', 'HashiCorp'))]}
     if C.LINKEDIN: d['sameAs'] = [C.LINKEDIN]

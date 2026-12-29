@@ -147,7 +147,7 @@ for s in SERVICIOS.values():
 # ---------- Quiénes somos ----------
 def quien(p):
     m, _ = migas(p, [('Inicio', ''), ('Quiénes somos', 'quienes-somos/')])
-    return f'''<section class="persona naranja" style="padding-top:120px"><img src="{p.r('img/francisco-860.webp')}" width="860" height="1302" alt="Francisco Morales, fundador de MOGA Solutions" fetchpriority="high"><div>{m}<h1 style="font-size:clamp(46px,6.6vw,128px)">Soy Francisco Morales</h1><p>Soy ingeniero de seguridad y vivo pegado a un teclado desde Seseña. MOGA Solutions es mi manera de llevar a negocios de aquí el cuidado con el que se trabaja en sitios donde un fallo sale muy caro.</p>
+    return f'''<section class="persona naranja" style="padding-top:120px"><img src="{p.r('img/francisco-860.webp')}" width="860" height="1302" alt="Francisco Morales, fundador de MOGA Solutions" fetchpriority="high"><div>{m}<h1 style="font-size:clamp(46px,6.6vw,128px)">Soy Francisco Morales</h1><p>Soy ingeniero de seguridad y desarrollador web en Seseña. MOGA Solutions es mi manera de llevar a negocios de aquí el cuidado con el que se trabaja en sitios donde un fallo sale muy caro.</p>
 <dl class="datos-p"><div><dt>Desde 2021</dt><dd>Seguridad en la nube y desarrollo seguro en el sector bancario</dd></div><div><dt>Antes</dt><dd>Sistemas y soporte técnico en una empresa de protección de marcas en internet</dd></div><div><dt>Certificaciones</dt><dd>AWS Certified Security – Specialty<br>HashiCorp Certified: Terraform Associate</dd></div><div><dt>Base</dt><dd>Seseña, Toledo</dd></div></dl>
 {f'<a class="enlace" href="{C.LINKEDIN}" rel="me">Mi perfil en LinkedIn</a>' if C.LINKEDIN else ''}</div></section>
 <section class="dos blanco"><h2>Qué cambia que la web te la haga alguien de seguridad</h2>{dl([
