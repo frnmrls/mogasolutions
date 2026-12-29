@@ -15,7 +15,13 @@ python3 sitio/generar.py --vista /tmp/vista && node sitio/imagenes.js /tmp/vista
 - `sitio/config.py`: dominio, correo, WhatsApp, teléfono, perfiles y precios. Lo vacío no se enseña.
 - `sitio/contenido/`: textos de servicios, zonas y guías.
 - `sitio/paginas.py` y `sitio/generar.py`: plantillas, datos estructurados, `sitemap.xml`, `robots.txt` y `llms.txt`.
+- `sitio/negocios.json` y `sitio/pantallas/_tablero.html`: los cuatro negocios inventados de la portada y el tablero que recorre la cámara (`js/portada.js`).
+- `sitio/escenas/`: las fotos son renders propios hechos con Blender (`escenas.py`) y pasados a WebP (`a_webp.py`).
 - `sitio/pantallas/`: las pantallas de ejemplo. `sitio/estatico/`: estilos, código, fotos y tipografía (Mona Sans, SIL OFL 1.1).
+
+### Formulario, sin servidor
+
+El formulario se envía con [Web3Forms](https://web3forms.com) (plan gratuito, 250 mensajes al mes). Para activarlo, crear allí una clave con el correo que recibirá los mensajes, pegarla en `WEB3FORMS` dentro de `sitio/config.py` y generar de nuevo. La clave puede ser pública. Con ella vacía no se envía nada: el formulario enseña el mensaje para copiarlo y lo avisa.
 
 Antes de publicar: rellenar `DOMINIO` (mientras esté vacío, la web pide a los buscadores que no la indexen), el contacto y los datos del titular en los textos legales.
 

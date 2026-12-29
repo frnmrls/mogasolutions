@@ -66,7 +66,7 @@ for (slug, serv), l in bloques('guias.txt'):
     GUIAS[slug] = dict(slug=slug, serv=serv, d=campos(l[:corte]), cuerpo=l[corte:])
 
 MOCKS = {p.stem: p.read_text() for p in (AQUI / 'pantallas').glob('*.html')}
-SIMBOLOS = (AQUI / 'pantallas' / '_simbolos.svg').read_text()
+NEGOCIOS = json.loads((AQUI / 'negocios.json').read_text())
 
 
 # ---------- Utilidades ----------
@@ -156,12 +156,12 @@ def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, inde
 <meta name="theme-color" content="#2b0713">
 <link rel="icon" href="{p.r('favicon.svg')}" type="image/svg+xml"><link rel="apple-touch-icon" href="{p.r('icono-180.png')}"><link rel="manifest" href="{p.r('manifest.webmanifest')}">
 <link rel="preload" href="{p.r('fonts/mona-sans-latin-wdth-normal.woff2')}" as="font" type="font/woff2" crossorigin>
+{f'<link rel="preload" href="{p.r("img/cafeteria-a.webp")}" as="image">' if 'class="viaje"' in cuerpo else ''}
 <link rel="stylesheet" href="{p.r('css/web.css')}">
 <script type="application/ld+json">{json.dumps({'@context': 'https://schema.org', '@graph': grafo}, ensure_ascii=False).replace('</', '<\\/')}</script>
 </head>
 <body data-correo="{C.CORREO}" data-whatsapp="{C.WHATSAPP}"{extra_body}>
 <a class="salta" href="#contenido">Ir al contenido</a>
-{SIMBOLOS if '<use href' in cuerpo else ''}
 <header class="cab{' clara' if clara else ''}"{' style="--hc:var(--blush)"' if clara else ''}><a class="logo" href="{p.a('')}">MOGA</a>
 <nav id="menu" aria-label="Principal"><div class="con-mega"><a href="{p.a('servicios/')}"{ac('servicios/')}>Servicios</a><div class="mega">{mega}</div></div>{''.join(f'<a href="{p.a(r)}"{ac(r)}>{n}</a>' for n, r in NAV)}</nav>
 <a class="boton" href="{p.a('contacto/')}">Hablemos</a><button class="abre" type="button" aria-expanded="false" aria-controls="menu">Menú</button></header>
@@ -175,6 +175,7 @@ def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, inde
 <div><b>MOGA</b><a href="{p.a('quienes-somos/')}">Quiénes somos</a><a href="{p.a('como-trabajamos/')}">Cómo trabajamos</a><a href="{p.a('precios/')}">Precios</a><a href="{p.a('preguntas/')}">Preguntas frecuentes</a><a href="{p.a('guias/')}">Guías</a><a href="{p.a('contacto/')}">Contacto</a></div></div>
 <div class="legal"><span>© {date.today().year} MOGA Solutions</span><a href="{p.a('aviso-legal/')}">Aviso legal</a><a href="{p.a('privacidad/')}">Privacidad</a><a href="{p.a('cookies/')}">Cookies</a></div></footer>
 <script src="{p.r('js/web.js')}" defer></script>
+{f'<script src="{p.r("js/portada.js")}" defer></script>' if 'class="viaje"' in cuerpo else ''}
 </body>
 </html>
 '''
@@ -188,11 +189,24 @@ def final(p, h, texto, ancla=''):
     return f'''<section class="final naranja"><div><h2>{esc(h)}</h2><p>{esc(texto)}</p><a class="boton" href="{p.a('contacto/', ancla)}">Contar mi caso</a></div>{mock('mensaje', True)}</section>'''
 
 
-def formulario(p, h='h2', titulo='¿Y por tu negocio, qué hacemos?'):
+def formulario(p):
+    """Dos pasos. Con WEB3FORMS vacío no se envía nada: enseña el mensaje para copiarlo."""
     ops = ''.join(f'<label><input type="checkbox" name="servicio" data-s="{s["slug"]}" value="{esc(s["nombre"])}"><span>{esc(s["nombre"])}</span></label>' for s in SERVICIOS.values())
-    return f'''<form id="formulario"><fieldset><legend>Marca lo que necesitas, o nada si no lo tienes claro.</legend><div class="opciones">{ops}</div></fieldset>
-<div class="campos"><label for="nombre">Tu nombre<input id="nombre" name="nombre" autocomplete="name"></label><label for="negocio">Tu negocio<input id="negocio" name="negocio" autocomplete="organization"></label><label for="mensaje">Tu mensaje, listo para enviar<textarea id="mensaje" name="mensaje" rows="5"></textarea></label>
-<div class="envio"><button class="boton" type="button" id="por-whatsapp" hidden>Enviar por WhatsApp</button><button class="boton" type="button" id="por-correo" hidden>Enviar por correo</button><button class="boton" type="button" id="copiar">Copiar mensaje</button><span id="aviso" role="status"></span></div></div></form>'''
+    envio = f' action="https://api.web3forms.com/submit" method="post"' if C.WEB3FORMS else ''
+    clave = f'<input type="hidden" name="access_key" value="{esc(C.WEB3FORMS)}"><input type="hidden" name="subject" value="Consulta desde la web de MOGA"><input type="hidden" name="from_name" value="Web de MOGA Solutions">' if C.WEB3FORMS else ''
+    wa = f'<a class="enlace" href="https://wa.me/{C.WHATSAPP}">Prefiero WhatsApp</a>' if C.WHATSAPP else ''
+    return f'''<form id="formulario" novalidate{envio}>{clave}<label class="trampa" aria-hidden="true">No rellenes esto<input type="checkbox" name="botcheck" tabindex="-1"></label>
+<ol class="marcha" aria-hidden="true"><li class="on">Qué necesitas</li><li>Cómo te contestamos</li></ol>
+<div class="paso" data-paso="1" role="group" aria-labelledby="t-p1"><h2 id="t-p1" tabindex="-1">¿En qué te ayudamos?</h2><fieldset><legend>Marca lo que quieras, o nada si no lo tienes claro.</legend><div class="opciones">{ops}</div></fieldset>
+<div class="campos"><label for="mensaje">Cuéntanos qué pasa<textarea id="mensaje" name="message" rows="5" placeholder="Tengo una tienda en Valdemoro y vendo por Instagram, pero se me pierden pedidos." aria-describedby="e-mensaje"></textarea></label><p class="error" id="e-mensaje"></p></div>
+<div class="envio solo-js"><button class="boton" type="button" id="seguir">Seguir</button><span>Paso 1 de 2</span></div></div>
+<div class="paso" data-paso="2" role="group" aria-labelledby="t-p2"><h2 id="t-p2" tabindex="-1">¿Cómo te contestamos?</h2>
+<div class="campos dos-col"><label for="nombre">Tu nombre<input id="nombre" name="name" autocomplete="name" required aria-describedby="e-nombre"></label><label for="negocio">Tu negocio, si tiene nombre<input id="negocio" name="negocio" autocomplete="organization"></label><label for="correo">Tu correo<input id="correo" name="email" type="email" autocomplete="email" required aria-describedby="e-correo"></label><label for="telefono">Tu teléfono, si prefieres que te llamemos<input id="telefono" name="telefono" type="tel" autocomplete="tel"></label></div>
+<p class="error" id="e-nombre"></p><p class="error" id="e-correo"></p>
+<label class="acepto"><input type="checkbox" id="acepto" name="acepta_privacidad" value="sí" required aria-describedby="e-acepto"><span>He leído la <a href="{p.a('privacidad/')}">política de privacidad</a> y quiero que me contestéis.</span></label><p class="error" id="e-acepto"></p>
+<div class="envio"><button class="boton" type="submit">Enviar</button><button class="enlace solo-js" type="button" id="volver">Volver</button>{wa}</div></div>
+<p id="aviso" role="status"></p>
+<div class="hecho" hidden><h2 tabindex="-1"></h2><p></p><pre></pre><button class="boton" type="button" id="copiar">Copiar mensaje</button></div></form>'''
 
 
 def vias(p, h='h3'):
@@ -210,7 +224,7 @@ for sub in ('js', 'fonts', 'img', 'og'):
     if (E / sub).exists(): shutil.copytree(E / sub, SALIDA / sub, dirs_exist_ok=True)
 for f in E.glob('*.*'): shutil.copy(f, SALIDA / f.name)
 (SALIDA / 'css').mkdir(parents=True, exist_ok=True)
-css = (E / 'css/estilos.css').read_text() + (E / 'css/pantallas.css').read_text()
+css = (E / 'css/estilos.css').read_text() + (E / 'css/pantallas.css').read_text() + (E / 'css/portada.css').read_text()
 (SALIDA / 'css/web.css').write_text(css)
 
 if not VISTA:

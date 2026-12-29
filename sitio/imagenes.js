@@ -12,15 +12,17 @@ const letra = fs.readFileSync(path.join(e, 'fonts/mona-sans-latin-wdth-normal.wo
     hechas.add(x.og);
     const titulo = x.titulo.replace(/\s*\|\s*MOGA.*$/, '');
     /* Servicios y portada: su propia pantalla. El resto: solo el titular. */
-    const con = x.ruta === '' ? 'servicios/tiendas-online/' : /^servicios\/./.test(x.ruta) ? x.ruta : null;
-    if (con) {
+    const con = x.ruta === '' ? '.' : /^servicios\/./.test(x.ruta) ? x.ruta : null;
+    if (con === '.') {
+      await p.goto(pathToFileURL(path.join(vista, 'index.html')).href);
+      await p.addStyleTag({ content: '.cab nav,.cab .boton,.elige{display:none!important}.cab{padding:36px 56px!important}.logo{font-size:42px!important}.ini{padding:0 56px 48px!important;justify-content:flex-end}.ini p{display:none}.ini h1{max-width:none!important;font-size:112px!important}.viaje{--velo:linear-gradient(#04150fb3,#04150f33 45%,#04150fcc)!important}' });
+    } else if (con) {
       await p.goto(pathToFileURL(path.join(vista, con, 'index.html')).href);
       await p.addStyleTag({ content: `.cab,.s-hero nav,.s-hero .migas,.s-hero .lead,.s-hero .acc,.s-hero .nota-ej,.s-hero .desde{display:none!important}
         .s-hero{height:630px!important;min-height:0!important;padding:0 56px!important;display:grid!important;grid-template-columns:600px 1fr!important;gap:50px!important;align-items:center!important}
         .s-hero h1{font-size:70px!important;line-height:.98!important;margin:60px 0 0!important}.s-hero .mock{height:540px!important}
         .s-hero::before{content:"MOGA";position:absolute;left:56px;top:46px;font-size:42px;font-weight:900;font-stretch:125%;letter-spacing:-.05em;line-height:1}` });
       await p.evaluate((t) => { document.querySelector('.s-hero h1').textContent = t; }, titulo);
-      if (x.ruta === '') await p.addStyleTag({ content: '.s-hero{background:#ff5a1f!important}' });
     } else {
       await p.setContent(`<style>@font-face{font-family:M;src:url(data:font/woff2;base64,${letra});font-weight:200 900;font-stretch:75% 125%}
         *{margin:0;box-sizing:border-box}body{width:1200px;height:630px;overflow:hidden;background:#ff5a1f;color:#2b0713;font-family:M;position:relative}

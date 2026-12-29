@@ -1,6 +1,6 @@
 /* ------------------------------------------------------------------
  * MOGA Solutions. Sin dependencias.
- * El correo y el WhatsApp llegan desde sitio/config.py en <body data-*>.
+ * Los datos de contacto y la clave del formulario salen de sitio/config.py.
  * ---------------------------------------------------------------- */
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
@@ -14,7 +14,7 @@
   let ultimo = scrollY;
   function cabecera() {
     const y = scrollY;
-    cab.classList.toggle('baja', y > innerHeight * 0.7);
+    cab.classList.toggle('baja', y > ($('.viaje') ? innerHeight * 0.7 : 40));
     if (Math.abs(y - ultimo) > 6) {
       cab.classList.toggle('oculta', y > ultimo && y > 160 && !cab.contains(document.activeElement));
       ultimo = y;
@@ -38,50 +38,12 @@
   }
 
   /* ---------- Scroll ---------- */
-  const hero = $('.hero'), frase = $('.frase'), palabras = $$('.frase span');
-  const tramos = $$('.tramo').map((el) => {
-    const t = { el, fam: $('.fam', el), li: $$('.fam-l li', el), mk: $$('.mock', el), q: 0, i: -1, mano: -1 };
-    t.li.forEach((li, i) => {
-      li.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') { t.mano = i; pedir(); } });
-      li.addEventListener('pointerleave', () => { t.mano = -1; pedir(); });
-      li.addEventListener('focusin', () => { t.mano = i; pedir(); });
-      li.addEventListener('focusout', () => { t.mano = -1; pedir(); });
-    });
-    return t;
-  });
   const pasos = $$('.metodo li'), gigante = $('.gigante'), suben = $$('.persona img');
-  let hq = 0, previo = 0, pendiente = false;
+  let pendiente = false;
 
-  function cuadro(ms) {
+  function cuadro() {
     pendiente = false;
-    const H = innerHeight, k = 1 - Math.exp(-Math.min(ms - previo, 60) / 90);
-    previo = ms;
-    let sigue = false;
-    const hacia = (v, meta) => { const n = v + (meta - v) * k; if (Math.abs(meta - n) < 0.0006) return meta; sigue = true; return n; };
-
-    if (hero) {
-      const p = hero.getBoundingClientRect();
-      if (p.bottom > -H) { hq = hacia(hq, limitar(-p.top / (p.height - H))); hero.style.setProperty('--q', hq.toFixed(4)); }
-    }
-    if (frase) {
-      const f = frase.getBoundingClientRect(), luz = limitar((H * 0.82 - f.top) / (f.height * 0.8)) * palabras.length;
-      palabras.forEach((w, i) => w.style.setProperty('--l', limitar(luz - i).toFixed(2)));
-    }
-    tramos.forEach((t, j) => {
-      const b = t.el.getBoundingClientRect();
-      if (b.top > H * 1.2 || b.bottom < -H * 0.2) return;
-      const n = t.li.length, fin = j < tramos.length - 1 ? 2 * H : H;
-      t.q = hacia(t.q, limitar(-b.top / (b.height - fin)));
-      const x = Math.min(t.q * n, n - 0.0001), auto = Math.floor(x), i = t.mano < 0 ? auto : t.mano;
-      if (i !== t.i) {
-        t.i = i;
-        t.li.forEach((li, a) => li.classList.toggle('on', a === i));
-        t.mk.forEach((m, a) => m.classList.toggle('on', a === i));
-      }
-      avanza(t.mk[i], i === auto ? limitar(0.12 + (x - auto) * 1.25) : 1);
-      const sig = tramos[j + 1]?.el.getBoundingClientRect().top ?? 9e9;
-      t.fam.style.setProperty('--s', limitar(1 - sig / H).toFixed(3));
-    });
+    const H = innerHeight;
     for (const li of pasos) {
       const b = li.getBoundingClientRect();
       li.style.setProperty('--c', limitar(1.25 - Math.abs(b.top + b.height / 2 - H * 0.52) / (H * 0.3)).toFixed(3));
@@ -89,7 +51,6 @@
     for (const im of suben) { const b = im.parentElement.getBoundingClientRect(); im.style.setProperty('--v', limitar((H - b.top) / H).toFixed(3)); }
     const g = gigante.getBoundingClientRect();
     if (g.top < H) gigante.style.setProperty('--g', limitar((H - g.top) / (g.height * 1.15)).toFixed(3));
-    if (sigue) pedir();
   }
   function pedir() { if (!pendiente) { pendiente = true; requestAnimationFrame(cuadro); } }
   addEventListener('scroll', cabecera, { passive: true });
@@ -111,7 +72,6 @@
     solos.forEach((m) => { avanza(m, 0); ver.observe(m); });
   } else {
     mocks.forEach((_, m) => avanza(m, 1));
-    tramos.forEach((t) => { t.li[0].classList.add('on'); t.mk[0].classList.add('on'); });
   }
 
   /* ---------- Pantallas que se pueden tocar ---------- */
@@ -142,33 +102,79 @@
     setTimeout(() => di('moga', txt, fuente), quieto ? 0 : 650);
   });
 
-  /* ---------- Formulario ---------- */
+  /* ---------- Formulario ----------
+   * Dos pasos. Se envía a Web3Forms si hay clave en sitio/config.py; si no,
+   * enseña el mensaje para copiarlo y dice que no se ha enviado. */
   const form = $('#formulario');
   if (!form) return;
-  const { correo, whatsapp } = document.body.dataset;
-  const mensaje = $('#mensaje'), aviso = $('#aviso');
-  const lista = (v) => (v.length < 2 ? v.join('') : v.slice(0, -1).join(', ') + ' y ' + v.at(-1));
-  let tocado = false;
-  function redactar() {
-    if (tocado) return;
-    const d = new FormData(form), pide = d.getAll('servicio'), nombre = d.get('nombre').trim(), negocio = d.get('negocio').trim();
-    mensaje.value = `Hola, MOGA. ${nombre ? `Soy ${nombre}${negocio ? `, de ${negocio}` : ''}` : 'Te escribo desde la web'}. ${pide.length ? `Me interesa: ${lista(pide)}.` : 'Quiero contarte un proyecto.'}`;
+  const clave = form.elements.access_key?.value, aviso = $('#aviso'), hecho = $('.hecho', form), ps = $$('.paso', form), marcha = $$('.marcha li', form);
+  const enviar = $('button[type=submit]', form);
+  form.classList.add('por-pasos');
+  function ir(n, foco = true) {
+    ps.forEach((p, i) => { p.hidden = i !== n; });
+    marcha.forEach((l, i) => l.classList.toggle('on', i <= n));
+    aviso.textContent = '';
+    if (foco && ps[n]) $('h2', ps[n]).focus({ preventScroll: true });
+    if (foco) form.scrollIntoView({ block: 'start', behavior: quieto ? 'auto' : 'smooth' });
   }
-  form.addEventListener('input', (e) => { if (e.target === mensaje) tocado = mensaje.value.trim() !== ''; redactar(); });
-  form.addEventListener('submit', (e) => e.preventDefault());
-  $('#por-correo').hidden = !correo;
-  $('#por-whatsapp').hidden = !whatsapp;
-  if (!correo && !whatsapp) aviso.textContent = 'Vista previa: falta añadir el correo y el WhatsApp de MOGA.';
-  $('#por-correo').addEventListener('click', () => { location.href = `mailto:${correo}?subject=${encodeURIComponent('Consulta desde la web')}&body=${encodeURIComponent(mensaje.value)}`; });
-  $('#por-whatsapp').addEventListener('click', () => open(`https://wa.me/${whatsapp}?text=${encodeURIComponent(mensaje.value)}`, '_blank', 'noopener'));
+  const error = (id, txt) => {
+    $(`#e-${id}`).textContent = txt;
+    $(`#${id}`).toggleAttribute('aria-invalid', !!txt);
+    if (txt) $(`#${id}`).setAttribute('aria-invalid', 'true');
+    return !txt;
+  };
+  const marcados = () => $$('input[name=servicio]:checked', form).map((c) => c.value);
+  const vale1 = () => error('mensaje', $('#mensaje').value.trim() || marcados().length ? '' : 'Marca algo o escribe una línea para saber por dónde empezar.');
+  function vale2() {
+    const n = error('nombre', $('#nombre').value.trim() ? '' : 'Dinos cómo te llamas.');
+    const c = error('correo', /^\S+@\S+\.\S{2,}$/.test($('#correo').value.trim()) ? '' : 'Revisa el correo: lo necesitamos para contestarte.');
+    const a = error('acepto', $('#acepto').checked ? '' : 'Marca la casilla para que podamos usar tus datos y contestarte.');
+    return n && c && a;
+  }
+  $('#seguir').addEventListener('click', () => { if (vale1()) ir(1); else $('#mensaje').focus(); });
+  $('#volver').addEventListener('click', () => ir(0));
+  form.addEventListener('input', (e) => { const x = $(`#e-${e.target.id}`); if (e.target.id && x?.textContent) error(e.target.id, ''); });
+  function acabar(titulo, texto, copia) {
+    ps.forEach((p) => { p.hidden = true; });
+    $('.marcha', form).hidden = true;
+    aviso.textContent = '';
+    hecho.hidden = false;
+    $('h2', hecho).textContent = titulo;
+    $('p', hecho).textContent = texto;
+    $('pre', hecho).textContent = copia;
+    $('pre', hecho).hidden = $('#copiar').hidden = !copia;
+    $('h2', hecho).focus({ preventScroll: true });
+    form.scrollIntoView({ block: 'start', behavior: quieto ? 'auto' : 'smooth' });
+  }
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!ps[0].hidden) { if (vale1()) ir(1); return; }
+    if (!vale2()) { $('[aria-invalid=true]', form).focus(); return; }
+    const d = new FormData(form), v = (k) => (d.get(k) || '').trim(), pide = marcados().join(', ');
+    const texto = [`Nombre: ${v('name')}`, v('negocio') && `Negocio: ${v('negocio')}`, `Correo: ${v('email')}`, v('telefono') && `Teléfono: ${v('telefono')}`, pide && `Necesita: ${pide}`, v('message') && `\n${v('message')}`].filter(Boolean).join('\n');
+    if (!clave) { acabar('Tu mensaje está listo', 'Esto es una vista previa y no se ha enviado nada: falta activar el buzón de MOGA. Así es como llegaría.', texto); return; }
+    const datos = Object.fromEntries([...d].filter(([k]) => k !== 'servicio'));
+    datos.servicios = pide || 'Sin marcar';
+    datos.message ||= '(sin texto)';
+    enviar.disabled = true;
+    aviso.textContent = 'Enviando…';
+    try {
+      const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(datos) });
+      if (!r.ok) throw new Error(r.status);
+      acabar('Recibido. Gracias.', `Te contestamos a ${v('email')} con preguntas concretas o con una propuesta de día para hablar.`, '');
+    } catch {
+      acabar('No se ha podido enviar', 'Ha fallado la conexión. Copia el mensaje para no perderlo y vuelve a intentarlo en un rato.', texto);
+    }
+    enviar.disabled = false;
+  });
   $('#copiar').addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(mensaje.value); aviso.textContent = 'Mensaje copiado.'; }
-    catch { mensaje.focus(); mensaje.select(); aviso.textContent = 'Mensaje seleccionado: cópialo con Ctrl+C o ⌘C.'; }
+    try { await navigator.clipboard.writeText($('pre', hecho).textContent); aviso.textContent = 'Mensaje copiado.'; }
+    catch { getSelection().selectAllChildren($('pre', hecho)); aviso.textContent = 'Mensaje seleccionado: cópialo con Ctrl+C o ⌘C.'; }
   });
   function marcar() {
-    const c = $(`input[data-s="${CSS.escape(location.hash.slice(1))}"]`, form);
-    if (c) { c.checked = true; redactar(); }
+    const c = location.hash.length > 1 && $(`input[data-s="${CSS.escape(location.hash.slice(1))}"]`, form);
+    if (c) c.checked = true;
   }
   addEventListener('hashchange', marcar);
-  redactar(); marcar();
+  ir(0, false); marcar();
 })();

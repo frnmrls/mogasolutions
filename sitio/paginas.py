@@ -53,36 +53,45 @@ PROBLEMAS = [
 ]
 
 
+PARADAS = [
+    ('La web de {n}', 'Se entiende en cinco segundos, carga rápido y lleva a reservar, comprar o llamar.', ['paginas-web', 'tiendas-online', 'wordpress']),
+    ('Cabe en la mano', 'Casi todo el mundo llega desde el móvil. Diseñamos primero esa pantalla y, si hace falta, una aplicación propia.', ['aplicaciones-moviles', 'saas']),
+    ('Aparece cuando la buscan', 'Google, el mapa y las reseñas, trabajados para la gente que está cerca y quiere comprar.', ['seo', 'google-maps']),
+    ('Cada venta avanza sola', 'Entra un pedido y lo demás ocurre sin copiar datos de un sitio a otro.', ['automatizaciones', 'transformacion-digital']),
+    ('Contesta aunque estés liado', 'Un asistente resuelve lo de siempre por WhatsApp o por teléfono. Si se complica, te lo pasa.', ['inteligencia-artificial', 'centralitas-voz']),
+    ('Y tú lo ves en una pantalla', 'Un programa hecho a la forma de trabajar de tu equipo, en lugar de seis hojas de cálculo.', ['software-a-medida', 'crm-erp']),
+    ('Conectado y protegido', 'Lo revisa un ingeniero de seguridad con años en banca. Puedes empezar por una sola pieza.', ['ciberseguridad', 'servicio-tecnico', 'mantenimiento-web']),
+]
+
+
 def inicio(p):
-    lineas = '<span>Tú, a lo tuyo.</span> <span>De lo digital</span> <span class="l3">nos ocupamos <i style="font-style:normal">nosotros.</i></span>'
-    texto = 'MOGA es un estudio de Seseña. Hacemos webs, tiendas, aplicaciones y programas para negocios, y los construye un ingeniero que lleva desde 2021 protegiendo sistemas en el sector bancario.'
-    frase = ' '.join(f'<span>{w}</span>' for w in texto.split())
-    fams = ''
-    for f, n, c in FAMILIAS:
-        li = ''.join(f'<li><a href="{p.a("servicios/" + s["slug"] + "/")}"><b>{esc(s["nombre"])}</b><span><i>{esc(s["corto"])}</i></span></a></li>' for s in DE[f])
-        fams += f'<div class="tramo" style="--n:{len(DE[f])}"><section class="fam {c}"><div class="fam-l"><h2>{esc(n)}</h2><ul>{li}</ul></div><div class="pilas">' + ''.join(mock(s['mock']) for s in DE[f]) + '</div></section></div>'
-    fams = re.sub(r' id="(wp|ia)-[a-z]+"', '', fams)
+    n0 = 'cafeteria'
+    d0 = NEGOCIOS[n0]
+    tablero = re.sub(r'·(\w+)·', lambda m: esc(d0[m[1]]), MOCKS['_tablero'])
+    chips = ''.join(f'<label><input type="radio" name="negocio-demo" value="{k}"{" checked" if k == n0 else ""}><span>{esc(d["chip"])}</span></label>' for k, d in NEGOCIOS.items())
+    enl = lambda s: f'<a href="{p.a("servicios/" + s + "/")}">{esc(SERVICIOS[s]["nombre"])}</a>'
+    par = ''.join(f'<div class="parada"><h2>{esc(t).replace("{n}", "<span data-t=nombre>" + esc(d0["nombre"]) + "</span>")}</h2><p>{esc(x)}</p><div class="ls">{"".join(map(enl, l))}</div></div>' for t, x, l in PARADAS)
+    cols = ''.join(f'<div><h3>{esc(n)}</h3>' + ''.join(enl(s['slug']) for s in DE[f]) + '</div>' for f, n, _ in FAMILIAS)
     prob = ''.join(f'<li><a href="{p.a("servicios/" + s + "/")}"><b>{esc(t)}</b><span>{esc(SERVICIOS[s]["nombre"])}</span></a></li>' for t, s in PROBLEMAS)
-    return f'''<section class="hero"><div class="hero-f">
-<div class="fondo" aria-hidden="true">MOGA</div>
-<div class="capa"><h1>{lineas}</h1></div>
-<div class="estrella" aria-hidden="true" inert><div class="mock m-tienda" data-solo>{MOCKS['tienda']}</div></div>
-<div class="hero-i"><p>Páginas web, tiendas, aplicaciones, programas a medida y ciberseguridad para negocios de Seseña, el sur de Madrid y toda España.</p><div><a class="boton" href="{p.a('contacto/')}">Contar mi caso</a><a class="enlace" href="{p.a('servicios/')}">Ver servicios</a></div></div>
-<div class="vuela v-i" aria-hidden="true" inert>{MOCKS['landing']}</div><div class="vuela v-d" aria-hidden="true" inert>{MOCKS['informe']}</div>
-</div></section>
-<section class="frase"><p>{frase}</p></section>
-<div class="familias">{fams}</div>
-<section class="problemas vino"><p class="nota-ej">Los negocios y los datos de las pantallas son ejemplos inventados.</p><h2 style="margin-top:9vh">¿Qué te está pasando?</h2><ul>{prob}</ul></section>
-<section class="cuidado rosa"><h2>Hecho con el cuidado que exige un banco</h2><div><p>La seguridad en la nube es nuestro oficio, y lo hemos aprendido en el sector bancario, donde un permiso de más o una copia sin probar se pagan caros. Hacemos webs y programas para negocios con esa misma manera de trabajar.</p><p>Nos cuentas qué necesitas, te decimos qué haríamos y cuánto cuesta. Si algo no te hace falta, también te lo decimos.</p><div class="acc"><a class="boton" href="{p.a('quienes-somos/')}">Quiénes somos</a></div></div></section>
+    fotos = ''.join(f'<i class="i-{x}{" on" if not k else ""}"></i>' for k, x in enumerate(('tb', 'cc', 'wb', 'ra', 'tc', 'wc', 'cb', 'rc')))
+    datos = json.dumps(NEGOCIOS, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    return f"""<section class="viaje" data-n="{n0}"><div class="escena">{tablero}
+<div class="ini"><h1>Montamos tu negocio en internet</h1><p>MOGA es un estudio de diseño web y software en Seseña. Elige un negocio, ponle nombre y baja: lo construimos delante de ti.</p>
+<form class="elige" data-img="{p.r('img/')}"><fieldset aria-label="Tipo de negocio">{chips}</fieldset><label class="pon" for="nombre-negocio"><span>que se llama</span><input id="nombre-negocio" maxlength="22" autocomplete="off" placeholder="{esc(d0['nombre'])}"></label></form></div>
+<div class="paradas">{par}</div></div></section>
+<script type="application/json" id="negocios">{datos}</script>
+<section class="todo"><h2>Todo lo que hacemos</h2><div>{cols}</div></section>
+<section class="pasa"><div class="fotos" aria-hidden="true">{fotos}</div><div><h2>¿Qué te está pasando?</h2><ul>{prob}</ul></div></section>
+<section class="cuidado naranja"><h2>Hecho con el cuidado que exige un banco</h2><div><p>La seguridad en la nube es nuestro oficio, y lo hemos aprendido en el sector bancario, donde un permiso de más o una copia sin probar se pagan caros. Hacemos webs y programas para negocios con esa misma manera de trabajar.</p><p>Nos cuentas qué necesitas, te decimos qué haríamos y cuánto cuesta. Si algo no te hace falta, también te lo decimos.</p><div class="acc"><a class="boton" href="{p.a('quienes-somos/')}">Quiénes somos</a></div></div></section>
 <section class="metodo vino"><h2>Cómo trabajamos</h2><ol><li><h3>Escuchar</h3><p>Nos cuentas qué pasa, sin tecnicismos. Mejor en tu negocio que en una sala de reuniones.</p></li><li><h3>Proponer</h3><p>Qué se hace, cuándo se entrega y cuánto cuesta. Por escrito y con las dudas resueltas.</p></li><li><h3>Construir</h3><p>Ves cada avance en un enlace privado y opinas cuando cambiar todavía es fácil.</p></li><li><h3>Cuidar</h3><p>Publicamos, te enseñamos a usarlo y seguimos pendientes si quieres que lo estemos.</p></li></ol></section>
 <section class="dos blanco"><h2>Lo que queda por escrito</h2>{dl(COMPROMISOS)}</section>
 <section class="blush"><h2>De Seseña a donde haga falta</h2><p style="margin-top:22px;font-size:21px;max-width:40em">Nos vemos en tu negocio en estos municipios y alrededores. Con el resto de España trabajamos a distancia. El esquema ordena los pueblos por la carretera que nos lleva; no está a escala.</p>{vias(p)}</section>
-<section class="dos rosa"><div class="pega"><h2>Antes de escribirnos</h2><p><a class="enlace" href="{p.a('preguntas/')}">Todas las preguntas</a></p></div><div>{faqs(PORTADA_FAQ)}</div></section>
-{final(p, 'Cuéntanoslo.', 'Con dos líneas basta: a qué te dedicas y qué te gustaría que funcionara mejor.')}'''
+<section class="dos blanco"><div class="pega"><h2>Antes de escribirnos</h2><p><a class="enlace" href="{p.a('preguntas/')}">Todas las preguntas</a></p><p class="nota-ej">Los negocios y los datos de las pantallas son ejemplos inventados.</p></div><div>{faqs(PORTADA_FAQ)}</div></section>
+{final(p, 'Cuéntanoslo.', 'Con dos líneas basta: a qué te dedicas y qué te gustaría que funcionara mejor.')}"""
 
 
 PORTADA_FAQ = [GENERALES['Antes de empezar'][0], GENERALES['Antes de empezar'][2], GENERALES['Precio y pagos'][0], GENERALES['Precio y pagos'][1], GENERALES['Propiedad, datos y después'][0], GENERALES['Propiedad, datos y después'][1], GENERALES['Antes de empezar'][4]]
-escribe('', 'Diseño web, software y ciberseguridad en Seseña | MOGA', 'Páginas web, tiendas online, aplicaciones y ciberseguridad para negocios de Seseña, La Sagra y el sur de Madrid. Trato directo y precio por escrito.', inicio, [ld_faq(PORTADA_FAQ)], prioridad=1)
+escribe('', 'Diseño web, software y ciberseguridad en Seseña | MOGA', 'Páginas web, tiendas online, aplicaciones y ciberseguridad para negocios de Seseña, La Sagra y el sur de Madrid. Trato directo y precio por escrito.', inicio, [ld_faq(PORTADA_FAQ)], clara=True, prioridad=1)
 
 
 # ---------- Servicios ----------
@@ -102,6 +111,8 @@ def indice_servicios(p):
 escribe('servicios/', 'Servicios de diseño web, software y seguridad', 'Páginas web, tiendas, WordPress, SEO, aplicaciones, software a medida, automatización, inteligencia artificial, ciberseguridad y soporte.', lambda p: f'<div class="indice">{indice_servicios(p)}</div>',
         [migas(Pag('servicios/'), [('Inicio', ''), ('Servicios', 'servicios/')])[1], {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': s['nombre'], 'url': f'{BASE}/servicios/{s["slug"]}/'} for i, s in enumerate(SERVICIOS.values())]}], prioridad=.9)
 
+# Color del lateral en la cabecera de cada servicio
+PANEL = {'paginas-web': '#2c4f48', 'tiendas-online': '#1f3f94', 'wordpress': '#d99a22', 'mantenimiento-web': '#c04114', 'diseno-de-marca': '#d99a22', 'dominios-correo-hosting': '#164391', 'automatizaciones': '#164391', 'inteligencia-artificial': '#0f4a3b', 'centralitas-voz': '#c04114', 'transformacion-digital': '#0f4a3b'}
 VIVOS = {'wordpress', 'ia'}
 AVISO = {'wordpress': 'Pruébalo: cambia el titular o el color. El negocio es inventado.', 'ia': 'Pruébalo: pulsa una pregunta. Es una demostración con respuestas preparadas.'}
 
@@ -118,7 +129,7 @@ for s in SERVICIOS.values():
         guia = next((g for g in GUIAS.values() if g['serv'] == slug), None)
         lig = f'<p><a class="enlace" href="{p.a("guias/" + guia["slug"] + "/")}">{esc(uno(guia["d"], "T"))}</a></p>' if guia else ''
         aviso = AVISO.get(s['mock'], 'Los datos de la pantalla son un ejemplo inventado.')
-        return f'''<section class="s-hero {c}"><div>{m}<h1>{esc(uno(d, 'H'))}</h1><p class="lead">{esc(uno(d, 'L'))}</p>{f'<p class="desde">{esc(precio)}</p>' if precio else ''}<div class="acc"><a class="boton" href="{p.a('contacto/', slug)}">Pedir presupuesto</a><a class="enlace" href="#incluye">Qué incluye</a></div></div>
+        return f'''<section class="s-hero {c}{' lateral' if slug in PANEL else ''}"{f' style="--pan:{PANEL[slug]}"' if slug in PANEL else ''}><div>{m}<h1>{esc(uno(d, 'H'))}</h1><p class="lead">{esc(uno(d, 'L'))}</p>{f'<p class="desde">{esc(precio)}</p>' if precio else ''}<div class="acc"><a class="boton" href="{p.a('contacto/', slug)}">Pedir presupuesto</a><a class="enlace" href="#incluye">Qué incluye</a></div></div>
 <div>{mock(s['mock'], True, s['mock'] in VIVOS)}<p class="nota-ej" style="margin-top:14px">{aviso}</p></div></section>
 <section class="dos blanco" id="incluye"><h2>Qué incluye</h2>{dl(d['I'])}</section>
 <section class="tipos vino"><h2>{esc(hv[0])}</h2><ul>{''.join(f'<li><h3>{esc(a)}</h3><p>{esc(b)}</p><em>{esc(z)}</em></li>' for a, b, z in tipos)}</ul><p class="nota-ej" style="margin-top:20px">Los plazos son orientativos. El tuyo va por escrito en el presupuesto.</p></section>
@@ -263,7 +274,7 @@ for g in GUIAS.values():
 # ---------- Preguntas y contacto ----------
 def preguntas(p):
     m, _ = migas(p, [('Inicio', ''), ('Preguntas frecuentes', 'preguntas/')])
-    col = ['blanco', 'rosa', 'blush', 'blanco']
+    col = ['blanco', 'blush', 'blanco', 'blush']
     return f'''<section class="p-hero naranja">{m}<h1>Preguntas que nos harías en un café</h1><p class="lead">Las generales están aquí. Las de cada servicio, en su página: <a href="{p.a('servicios/')}">elige el tuyo</a>.</p></section>''' + ''.join(f'<section class="dos {c}"><h2>{esc(t)}</h2><div>{faqs(l)}</div></section>' for (t, l), c in zip(GENERALES.items(), col)) + final(p, '¿La tuya no está?', 'Escríbela y te contesta una persona.')
 
 
@@ -285,8 +296,8 @@ dato = lambda v, n: esc(v) if v else f'<mark>{n}: pendiente</mark>'
 quien_es = f'{esc(T["nombre"])}, NIF {dato(T["nif"], "NIF")}, con domicilio en {dato(T["direccion"], "dirección")} y correo {dato(C.CORREO, "correo")}'
 LEGAL = {
     'aviso-legal': ('Aviso legal', f'<h2>Titular</h2><p>Esta web pertenece a {quien_es}. MOGA Solutions es su nombre comercial.</p><h2>Uso de la web</h2><p>La web informa de los servicios de MOGA Solutions y permite pedir contacto o presupuesto. Quien la visita se compromete a usarla de acuerdo con la ley y sin perjudicar su funcionamiento.</p><h2>Contenido</h2><p>Los textos, diseños, código e imágenes son de su titular o se usan con licencia. No se pueden reproducir con fines comerciales sin permiso. Las pantallas de ejemplo muestran negocios y datos inventados.</p><h2>Responsabilidad</h2><p>La información se revisa con cuidado, pero puede contener errores o quedar anticuada. Las guías son orientativas y no sustituyen al asesoramiento profesional en cada caso.</p><h2>Legislación</h2><p>Se aplica la legislación española. Para consumidores, serán competentes los juzgados de su domicilio.</p>'),
-    'privacidad': ('Política de privacidad', f'<h2>Quién trata tus datos</h2><p>{quien_es}.</p><h2>Qué datos y para qué</h2><p>El formulario de contacto no guarda nada en la web: prepara un mensaje que envías tú desde tu correo o tu WhatsApp. Con lo que nos escribas (nombre, contacto y mensaje) respondemos a tu consulta y preparamos el presupuesto.</p><h2>Base legal</h2><p>La aplicación de medidas previas a un contrato que tú solicitas y, si llegas a ser cliente, el propio contrato y las obligaciones legales.</p><h2>Cuánto tiempo</h2><p>Si no contratas, borramos la conversación al cabo de un año como máximo. Si contratas, conservamos los datos durante la relación y los plazos que exige la ley.</p><h2>Con quién se comparten</h2><p>Con nadie, salvo obligación legal y los proveedores técnicos necesarios, como el del correo, que actúan por nuestra cuenta.</p><h2>Tus derechos</h2><p>Puedes pedir acceso, corrección, supresión, limitación, oposición o portabilidad escribiendo a {dato(C.CORREO, "correo")}. Si crees que no lo hemos hecho bien, puedes reclamar ante la Agencia Española de Protección de Datos.</p>'),
-    'cookies': ('Cookies', '<h2>Esta web no usa cookies</h2><p>No instalamos cookies de análisis ni de publicidad y no cargamos nada de otras empresas: las letras, las imágenes y el código salen de este mismo sitio. Por eso no ves un aviso de cookies.</p><p>Si algún día añadimos una herramienta que las necesite, lo explicaremos aquí y te pediremos permiso antes.</p>'),
+    'privacidad': ('Política de privacidad', f'<h2>Quién trata tus datos</h2><p>{quien_es}.</p><h2>Qué datos y para qué</h2><p>Con lo que nos escribas en el formulario (nombre, correo, teléfono si lo dejas, negocio y mensaje) respondemos a tu consulta y preparamos el presupuesto.</p><h2>Base legal</h2><p>La aplicación de medidas previas a un contrato que tú solicitas y, si llegas a ser cliente, el propio contrato y las obligaciones legales.</p><h2>Cuánto tiempo</h2><p>Si no contratas, borramos la conversación al cabo de un año como máximo. Si contratas, conservamos los datos durante la relación y los plazos que exige la ley.</p><h2>Con quién se comparten</h2><p>Con nadie, salvo obligación legal y los proveedores técnicos necesarios, que actúan por nuestra cuenta: el del correo, el del alojamiento y Web3Forms, el servicio que recibe el formulario y nos lo reenvía por correo. Si alguno trata datos fuera de la Unión Europea, lo hace con las garantías que exige el RGPD.</p><h2>Tus derechos</h2><p>Puedes pedir acceso, corrección, supresión, limitación, oposición o portabilidad escribiendo a {dato(C.CORREO, "correo")}. Si crees que no lo hemos hecho bien, puedes reclamar ante la Agencia Española de Protección de Datos.</p>'),
+    'cookies': ('Cookies', '<h2>Esta web no usa cookies</h2><p>No instalamos cookies de análisis ni de publicidad y no cargamos nada de otras empresas: las letras, las imágenes y el código salen de este mismo sitio. El formulario solo se conecta con Web3Forms cuando pulsas Enviar. Por eso no ves un aviso de cookies.</p><p>Si algún día añadimos una herramienta que las necesite, lo explicaremos aquí y te pediremos permiso antes.</p>'),
 }
 for slug, (t, txt) in LEGAL.items():
     escribe(slug + '/', t, f'{t} de MOGA Solutions.', lambda p, t=t, txt=txt: f'<section class="p-hero blush"><h1>{t}</h1></section><section class="blanco"><div class="texto">{txt}</div></section>', indexar=False, og='inicio')
