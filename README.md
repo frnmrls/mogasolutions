@@ -1,6 +1,24 @@
 # MOGA Solutions
 
-Landing de MOGA Solutions. HTML, CSS y JavaScript sin dependencias ni compilación.
+Web de MOGA Solutions. HTML, CSS y JavaScript sin dependencias.
+
+## La web completa: `web/`
+
+47 páginas: 18 servicios, 10 zonas, 7 guías, precios, preguntas, contacto y textos legales. `web/` se genera, así que los cambios se hacen en `sitio/`:
+
+```sh
+python3 sitio/generar.py      # escribe web/
+node sitio/imagenes.js        # solo si cambian títulos o foto (necesita Playwright); después, generar otra vez
+```
+
+- `sitio/config.py`: dominio, correo, WhatsApp, teléfono, perfiles y precios. Lo vacío no se enseña.
+- `sitio/contenido/`: textos de servicios, zonas y guías.
+- `sitio/paginas.py` y `sitio/generar.py`: plantillas, datos estructurados, `sitemap.xml`, `robots.txt` y `llms.txt`.
+- `sitio/pantallas/`: las pantallas de ejemplo. `sitio/estatico/`: estilos, código, fotos y tipografía (Mona Sans, SIL OFL 1.1).
+
+Antes de publicar: rellenar `DOMINIO` (mientras esté vacío, la web pide a los buscadores que no la indexen), el contacto y los datos del titular en los textos legales.
+
+# Propuestas anteriores
 
 ## Verla en local
 
@@ -16,7 +34,7 @@ y abrir <http://localhost:8000>.
 - `/propuesta-b/`: un edificio en 3D (three.js, incluido en `vendor/`) que se recorre de la azotea al sótano. Textos en `index.html`, escena en `js/edificio.js`. Tipografía Familjen Grotesk, SIL OFL 1.1.
 - `/propuesta-c/`: titulares grandes y paneles que se apilan, uno por servicio, con una pantalla de ejemplo animada hecha en HTML y CSS. Tipografía Mona Sans, SIL OFL 1.1.
 
-## Antes de publicar
+## Antes de publicar una propuesta
 
 - Rellenar `CONTACTO` al principio de `js/main.js` de la propuesta elegida (correo y WhatsApp). Los botones de envío aparecen solos.
 - Añadir aviso legal y política de privacidad con los datos del titular.

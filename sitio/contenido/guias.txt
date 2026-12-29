@@ -1,0 +1,136 @@
+# cuanto-cuesta-una-pagina-web | paginas-web
+T: Cuánto cuesta una página web y de qué depende
+D: Qué hace que una web cueste más o menos, qué gastos quedan después de publicarla y qué preguntar para comparar dos presupuestos.
+L: Una web cuesta según las horas que lleva y lo que tiene que hacer. Dos presupuestos con el mismo título pueden incluir cosas muy distintas, así que antes de comparar precios hay que comparar contenidos.
+## Lo que de verdad mueve el precio
+El número de páginas importa menos de lo que parece. Diez páginas que comparten diseño llevan menos trabajo que cuatro distintas. Lo que pesa es esto:
+- Quién escribe los textos y quién hace las fotos.
+- Si el diseño es propio o parte de una plantilla.
+- Las funciones: reservas, pagos, zona privada, idiomas.
+- Las conexiones con otros programas.
+- El estado de lo que ya tienes, si es un rediseño.
+## Lo que se paga una vez y lo que se paga siempre
+Se paga una vez el diseño, la programación y la puesta en marcha. Se paga cada año el dominio, que suele costar entre diez y veinte euros. Se paga cada mes o cada año el alojamiento, el correo de empresa y, si lo quieres, el mantenimiento. Pide que el presupuesto separe las dos columnas.
+## Cuidado con la cuota eterna
+Hay ofertas con poca entrada y una cuota mensual. Pueden estar bien, siempre que sepas cuánto suman en tres años y qué te queda si dejas de pagar. Si la respuesta es «nada», estás alquilando la web, no comprándola.
+## Seis preguntas antes de firmar
+- ¿El dominio estará a mi nombre?
+- ¿Qué pasa con la web si cambio de proveedor?
+- ¿Cuántas rondas de cambios entran?
+- ¿Quién escribe los textos?
+- ¿Qué incluye el SEO, dicho con ejemplos?
+- ¿Quién contesta si se cae un domingo?
+## Cuándo no gastar todavía
+Si estás probando una idea, una ficha de Google completa y un perfil cuidado pueden servirte los primeros meses. La web tiene sentido cuando ya sabes qué vendes y a quién.
+
+# comparar-presupuestos-web | paginas-web
+T: Cómo comparar dos presupuestos de página web
+D: Una lista para leer presupuestos de webs y software sin ser técnico: qué debe venir escrito, qué frases son una alarma y cómo ponerlos en la misma escala.
+L: Un buen presupuesto se reconoce porque podrías enseñárselo a otra persona y entendería qué vas a recibir. Si necesitas llamar para saber qué incluye, está incompleto.
+## Qué debe venir por escrito
+- Lista de páginas y de funciones, una por una.
+- Quién aporta textos, fotos y traducciones.
+- Fechas, y desde cuándo cuentan.
+- Rondas de cambios incluidas y precio de las siguientes.
+- Propiedad del dominio, del diseño y del código.
+- Garantía: qué errores se corrigen gratis y durante cuánto tiempo.
+- Gastos que siguen después, con su importe.
+## Frases que piden una aclaración
+«SEO incluido» puede ser un trabajo de semanas o un complemento instalado. «Web autogestionable» no dice qué podrás tocar. «Integración con tu programa» debería explicar qué dato pasa, en qué dirección y qué ocurre si falla. «Diseño exclusivo» debería poder demostrarse con un boceto.
+## Ponlos en la misma escala
+Haz una tabla con tres columnas: lo que pides, lo que incluye el primero y lo que incluye el segundo. Suma el coste de los tres primeros años, no solo el de entrada. Muchas veces el barato deja de serlo en la segunda fila.
+## Y mira cómo te contestan
+El trato durante el presupuesto es el mejor que vas a recibir. Si ahora tardan una semana en responder, después no irá más rápido.
+
+# dominio-hosting-correo | dominios-correo-hosting
+T: Dominio, alojamiento y correo explicados sin tecnicismos
+D: Qué es cada cosa, a nombre de quién debe estar, cuánto cuesta y cómo evitar perder tu web o tu correo.
+L: El dominio es tu dirección, el alojamiento es el local y el correo es el buzón. Son tres servicios distintos, se pueden contratar en sitios distintos y los tres deben estar a tu nombre.
+## El dominio
+Es el nombre, por ejemplo tunegocio.es. Se alquila por años. Quien figura como titular manda sobre él, da igual quién lo pague. Entra en tu proveedor y comprueba que el titular eres tú o tu empresa. Activa la renovación automática y el doble factor: perder un dominio es perder la web y el correo a la vez.
+## El alojamiento
+Es el ordenador donde vive tu web. Una web pequeña necesita muy poco. Una tienda con movimiento necesita más. Pide siempre copias fuera del propio alojamiento, porque si falla el proveedor también fallan las copias que guarda él.
+## El correo
+Puede ir con el alojamiento, pero suele dar mejor resultado en un servicio dedicado, como Google Workspace o Microsoft 365. Para que tus mensajes no acaben en spam hay que configurar tres registros:
+- SPF: qué servidores pueden enviar en tu nombre.
+- DKIM: una firma que demuestra que el mensaje no se ha tocado.
+- DMARC: qué hacer con los mensajes que no pasan las dos pruebas anteriores.
+## La hoja que deberías tener
+Un documento con el nombre de cada servicio, dónde está contratado, con qué correo, cuánto cuesta y cuándo se renueva. Sin contraseñas, que van en un gestor. El día que haya un problema te ahorrará horas.
+
+# cambiar-de-web-sin-perder-google | seo
+T: Cómo cambiar de web sin perder posiciones en Google
+D: Pasos para rediseñar o trasladar una web conservando lo ganado en Google: inventario, redirecciones, contenidos y vigilancia.
+L: Una web nueva puede hacerte bajar en Google si cambia las direcciones sin avisar o borra páginas que funcionaban. Se evita con un inventario, redirecciones y unas semanas de atención.
+## Antes de tocar nada
+Saca la lista de páginas que tiene hoy la web y mira en Google Search Console cuáles reciben visitas. Suelen ser pocas, y a veces son las que nadie esperaba: una entrada antigua, una ficha de producto descatalogado.
+## Decide página por página
+- Se queda: misma dirección y contenido igual o mejor.
+- Cambia de sitio: redirección permanente (301) a la nueva.
+- Se junta con otra: redirección a la que la absorbe.
+- Desaparece: solo si no trae visitas ni enlaces.
+No redirijas todo a la portada. Para Google es casi lo mismo que borrar.
+## El día del cambio
+Comprueba que la web nueva no conserva la orden de no aparecer en buscadores que se usa mientras se construye. Es un despiste clásico y puede costar semanas. Envía el mapa del sitio nuevo y prueba a mano las direcciones con más visitas.
+## Las semanas siguientes
+Es normal ver movimiento. Vigila los errores de páginas no encontradas y corrige los que se repitan. Si a las cuatro o seis semanas una página importante sigue lejos de donde estaba, compara su contenido con el antiguo: casi siempre falta algo.
+
+# ficha-de-google-completa | google-maps
+T: Ficha de Google: qué rellenar para salir en el mapa
+D: Lista para completar tu ficha de Google paso a paso, pedir reseñas sin incumplir las normas y contestar a las malas.
+L: La ficha de Google es gratis y decide si apareces cuando alguien busca cerca lo que haces. Con una tarde de trabajo la mayoría de negocios puede mejorarla mucho.
+## Lo que más influye
+- Categoría principal: la más concreta que describa lo que vendes. «Taller de chapa y pintura» mejor que «Taller».
+- Servicios: uno por uno, con una frase y, si puedes, precio desde.
+- Dirección o zona de trabajo correcta.
+- Horario, también el de festivos.
+- Teléfono y web, iguales que en el resto de internet.
+## Fotos que ayudan
+La fachada tal como se ve al llegar, el interior con luz, quién atiende y trabajos terminados. Las de catálogo se notan y restan. Añade alguna cada mes.
+## Reseñas
+Pídelas en el momento en que el cliente está contento, con un enlace directo. No ofrezcas descuentos a cambio y no filtres solo a los satisfechos: las normas de Google prohíben ambas cosas.
+## Cómo contestar una mala
+Responde pronto y corto. Reconoce lo que sea cierto, no des datos del cliente y ofrece seguir hablando por privado. No escribes para quien puso la reseña, sino para los cien que la leerán.
+## Lo que puede costarte la ficha
+Añadir palabras clave al nombre del negocio, usar una dirección en la que no estás, crear varias fichas del mismo negocio o comprar reseñas.
+
+# primer-proceso-que-automatizar | automatizaciones
+T: Qué automatizar primero en tu empresa
+D: Un método sencillo para elegir la primera tarea que automatizar, calcular si compensa y no romper nada por el camino.
+L: Empieza por una tarea aburrida, frecuente y con reglas claras. La que más molesta no siempre es la que más tiempo quita, así que conviene medir una semana antes de decidir.
+## Apunta una semana
+Pide a cada persona que anote lo que repite: qué, cuántas veces y cuántos minutos. Sin juicios. Al final de la semana tendrás una lista corta de sospechosos.
+## Pasa cada tarea por cuatro preguntas
+- ¿Se repite al menos varias veces por semana?
+- ¿Tiene un principio y un final claros?
+- ¿Se puede explicar sin decir «depende» más de dos veces?
+- ¿Los programas implicados permiten conectarse?
+Si contestas que sí a las cuatro, es buena candidata.
+## Haz la cuenta
+Minutos por vez, por veces al mes, por coste de la hora. Ejemplo: seis minutos, veinte veces al día, veintiún días. Son 2.520 minutos, cuarenta y dos horas al mes. Compáralo con lo que cuesta montarlo y mantenerlo.
+## Prueba con red
+Durante unos días deja la forma manual y la automática a la vez y compara. Decide de antemano qué pasa cuando algo falla y a quién le llega el aviso. Sin eso, un error puede tardar semanas en descubrirse.
+## Lo que es mejor no automatizar
+Una queja, una negociación, una mala noticia. Ahí conviene una persona con tiempo, que es justo lo que ganas al automatizar lo demás.
+
+# seguridad-basica-pyme | ciberseguridad
+T: Diez medidas de seguridad para una empresa pequeña
+D: Medidas concretas que puede aplicar cualquier negocio esta semana para evitar los ataques más habituales, ordenadas por lo que protegen.
+L: La mayoría de ataques a empresas pequeñas entra por una contraseña repetida, un correo falso o un programa sin actualizar. Estas diez medidas cubren los tres y casi todas son gratis.
+## Esta tarde
+- Activa el doble factor en el correo, el banco, el dominio y la web. Mejor con aplicación que con SMS.
+- Cambia las contraseñas repetidas y usa un gestor.
+- Quita accesos de quien ya no trabaja contigo.
+## Esta semana
+- Actualiza ordenadores, móviles, router, web y plugins.
+- Comprueba que hay copia fuera de la oficina y restaura un archivo para probarla.
+- Separa la wifi de clientes de la tuya.
+- Revisa las reglas de reenvío del correo: es donde se esconde quien ya ha entrado.
+## Este mes
+- Configura SPF, DKIM y DMARC para que no envíen correos en tu nombre.
+- Trabaja con usuarios sin permisos de administrador.
+- Escribe en una hoja a quién se llama y qué se hace si hay un ataque.
+## La regla que evita el fraude de la factura
+Si un proveedor comunica un cambio de cuenta bancaria, se confirma por teléfono, llamando al número que ya tenías y no al que venga en el correo. Siempre, aunque parezca urgente. Sobre todo si parece urgente.
+## Si ya ha pasado
+Aísla el equipo de la red, cambia claves desde otro, no borres nada y pide ayuda. INCIBE atiende gratis en el 017 a empresas y ciudadanos.
