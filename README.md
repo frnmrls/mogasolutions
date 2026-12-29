@@ -10,10 +10,11 @@ python3 -m http.server 8000
 
 y abrir <http://localhost:8000>.
 
-## Dos propuestas
+## Tres propuestas
 
 - `/`: las piezas del logotipo se transforman en cada servicio.
 - `/propuesta-b/`: un edificio en 3D (three.js, incluido en `vendor/`) que se recorre de la azotea al sótano. Textos en `index.html`, escena en `js/edificio.js`. Tipografía Familjen Grotesk, SIL OFL 1.1.
+- `/propuesta-c/`: titulares grandes y paneles que se apilan, uno por servicio, con una pantalla de ejemplo animada hecha en HTML y CSS. Tipografía Mona Sans, SIL OFL 1.1.
 
 ## Antes de publicar
 
