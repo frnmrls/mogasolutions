@@ -39,7 +39,7 @@ h2{font-size:clamp(42px,5vw,88px)}
 .planta .incluye{font-weight:700;font-size:18px;margin-top:16px}
 .planta .boton{margin-top:28px}
 .camara h2{font-size:clamp(34px,3.4vw,62px)}
-dl{margin-top:28px}dt{font-weight:700;font-size:24px;line-height:1.1;letter-spacing:-.02em;margin-top:20px}dd{margin-top:5px;max-width:38ch}
+dl{margin-top:28px}dt{font-weight:700;font-size:24px;line-height:1.1;letter-spacing:-.02em;margin-top:20px}dd{margin-top:5px;max-width:min(38ch,24vw)}
 
 /* Hojas que tapan el edificio */
 .hojas{position:relative;z-index:4;color:var(--tinta)}
@@ -93,7 +93,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 24px}
   .azotea>div{margin:0}
   h1{font-size:clamp(34px,9.4vw,60px)}h2,.planta h2,.camara h2{font-size:clamp(36px,10vw,64px)}
   .planta p{margin-top:12px;font-size:17px}.planta .incluye{font-size:16px;margin-top:10px}.planta .boton{margin-top:18px}
-  dl{margin-top:14px}dt{font-size:20px;margin-top:12px}dd{font-size:16px}
+  dl{margin-top:14px}dt{font-size:20px;margin-top:12px}dd{font-size:16px;max-width:none}
   .paso{width:84vw}.paso svg{height:auto;width:88%}.paso>div{padding-right:16%}.mueve .ventana{justify-content:space-evenly}
   .dudas{grid-template-columns:minmax(0,1fr)}
   .final{padding:92vh 0 0;min-height:0}
