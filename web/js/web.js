@@ -176,5 +176,6 @@
     if (c) c.checked = true;
   }
   addEventListener('hashchange', marcar);
+  try { $('#negocio').value = sessionStorage.getItem('negocio') || ''; } catch { /* sin almacenamiento */ }
   ir(0, false); marcar();
 })();

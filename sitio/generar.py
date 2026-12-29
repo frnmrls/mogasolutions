@@ -185,8 +185,29 @@ def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, inde
     paginas.append(dict(ruta=ruta, titulo=titulo, desc=desc, indexar=indexar, og=og, prioridad=prioridad))
 
 
-def final(p, h, texto, ancla=''):
-    return f'''<section class="final naranja"><div><h2>{esc(h)}</h2><p>{esc(texto)}</p><a class="boton" href="{p.a('contacto/', ancla)}">Contar mi caso</a></div>{mock('mensaje', True)}</section>'''
+# Foto de cada zona, con la búsqueda que haría un vecino: (foto, búsqueda, negocio inventado, qué es)
+FOTO_ZONA = {
+    'sesena': ('cafeteria-c', 'desayunar en seseña', 'Café Lucera', 'Cafetería, a 300 metros'),
+    'illescas': ('taller-a', 'taller de furgonetas illescas', 'Taller Vega', 'Taller para empresas y flotas'),
+    'esquivias': ('reformas-b', 'reformar cocina esquivias', 'Reformas Alba', 'Oficio con base en casa'),
+    'valdemoro': ('reformas-a', 'reformas de pisos valdemoro', 'Reformas Alba', 'Empresa de reformas'),
+    'ciempozuelos': ('tienda-c', 'cerámica ciempozuelos', 'Casa Tinaja', 'Tienda y taller de cerámica'),
+    'aranjuez': ('cafeteria-a', 'desayunar en aranjuez', 'Café Lucera', 'Cafetería con terraza'),
+    'pinto': ('taller-c', 'cambiar neumáticos pinto', 'Taller Vega', 'Taller mecánico'),
+    'parla': ('cafeteria-b', 'merendar en parla', 'Café Lucera', 'Cafetería de barrio'),
+    'getafe': ('taller-b', 'taller mecánico getafe', 'Taller Vega', 'Taller mecánico'),
+    'toledo': ('tienda-b', 'cerámica artesanal toledo', 'Casa Tinaja', 'Taller y tienda de cerámica'),
+}
+CIERRES = ['cafeteria-c', 'tienda-b', 'taller-b', 'reformas-b', 'cafeteria-b', 'tienda-c', 'taller-c', 'reformas-c']
+CIERRE = {'webs': 'tienda-b', 'google': 'cafeteria-c', 'software': 'taller-b', 'automatizar': 'cafeteria-b', 'seguridad': 'taller-c'}
+
+
+def ancha(f): return f'img/{f}.webp' if f.endswith('-a') else f'img/{f}-ancha.webp'
+
+
+def final(p, h, texto, ancla='', foto=None):
+    f = foto or CIERRES[sum(map(ord, p.ruta)) % len(CIERRES)]
+    return f'''<section class="final t-{f.split('-')[0]}"><img src="{p.r(ancha(f))}" width="1600" height="1000" alt="" loading="lazy" decoding="async"><div><h2>{esc(h)}</h2><p>{esc(texto)}</p><a class="boton" href="{p.a('contacto/', ancla)}">Contar mi caso</a></div></section>'''
 
 
 def formulario(p):

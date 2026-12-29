@@ -70,24 +70,25 @@ def inicio(p):
     tablero = re.sub(r'·(\w+)·', lambda m: esc(d0[m[1]]), MOCKS['_tablero'])
     chips = ''.join(f'<label><input type="radio" name="negocio-demo" value="{k}"{" checked" if k == n0 else ""}><span>{esc(d["chip"])}</span></label>' for k, d in NEGOCIOS.items())
     enl = lambda s: f'<a href="{p.a("servicios/" + s + "/")}">{esc(SERVICIOS[s]["nombre"])}</a>'
-    par = ''.join(f'<div class="parada"><h2>{esc(t).replace("{n}", "<span data-t=nombre>" + esc(d0["nombre"]) + "</span>")}</h2><p>{esc(x)}</p><div class="ls">{"".join(map(enl, l))}</div></div>' for t, x, l in PARADAS)
+    pide = f'<a class="boton pide" href="{p.a("contacto/")}">Quiero algo así</a>'
+    par = ''.join(f'<div class="parada"><h2>{esc(t).replace("{n}", "<span data-t=nombre>" + esc(d0["nombre"]) + "</span>")}</h2><p>{esc(x)}</p><div class="ls">{"".join(map(enl, l))}</div>{pide if l[0] == "ciberseguridad" else ""}</div>' for t, x, l in PARADAS)
     cols = ''.join(f'<div><h3>{esc(n)}</h3>' + ''.join(enl(s['slug']) for s in DE[f]) + '</div>' for f, n, _ in FAMILIAS)
     prob = ''.join(f'<li><a href="{p.a("servicios/" + s + "/")}"><b>{esc(t)}</b><span>{esc(SERVICIOS[s]["nombre"])}</span></a></li>' for t, s in PROBLEMAS)
     fotos = ''.join(f'<i class="i-{x}{" on" if not k else ""}"></i>' for k, x in enumerate(('tb', 'cc', 'wb', 'ra', 'tc', 'wc', 'cb', 'rc')))
+    ruta = ''.join(f'<button type="button"><span>{x}</span></button>' for x in ('Web', 'Móvil', 'Google', 'Pedidos', 'Asistente', 'Panel', 'Seguridad'))
     datos = json.dumps(NEGOCIOS, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     return f"""<section class="viaje" data-n="{n0}"><div class="escena">{tablero}
-<div class="ini"><h1>Montamos tu negocio en internet</h1><p>MOGA es un estudio de diseño web y software en Seseña. Elige un negocio, ponle nombre y baja: lo construimos delante de ti.</p>
-<form class="elige" data-img="{p.r('img/')}"><fieldset aria-label="Tipo de negocio">{chips}</fieldset><label class="pon" for="nombre-negocio"><span>que se llama</span><input id="nombre-negocio" maxlength="22" autocomplete="off" placeholder="{esc(d0['nombre'])}"></label></form></div>
-<div class="paradas">{par}</div></div></section>
+<div class="ini"><h1>La web de tu negocio y todo lo que hay detrás</h1><p>MOGA es un estudio de diseño web y software en Seseña. Elige un negocio, ponle nombre y mira cómo lo montamos.</p>
+<form class="elige" data-img="{p.r('img/')}"><fieldset aria-label="Tipo de negocio">{chips}</fieldset><label class="pon" for="nombre-negocio"><span>que se llama</span><input id="nombre-negocio" maxlength="22" autocomplete="off" placeholder="{esc(d0['nombre'])}"></label><button class="boton" type="submit">Montarlo</button></form></div>
+<div class="paradas">{par}</div><nav class="ruta" aria-label="Recorrido">{ruta}</nav></div></section>
 <script type="application/json" id="negocios">{datos}</script>
 <section class="todo"><h2>Todo lo que hacemos</h2><div>{cols}</div></section>
 <section class="pasa"><div class="fotos" aria-hidden="true">{fotos}</div><div><h2>¿Qué te está pasando?</h2><ul>{prob}</ul></div></section>
 <section class="cuidado naranja"><h2>Hecho con el cuidado que exige un banco</h2><div><p>La seguridad en la nube es nuestro oficio, y lo hemos aprendido en el sector bancario, donde un permiso de más o una copia sin probar se pagan caros. Hacemos webs y programas para negocios con esa misma manera de trabajar.</p><p>Nos cuentas qué necesitas, te decimos qué haríamos y cuánto cuesta. Si algo no te hace falta, también te lo decimos.</p><div class="acc"><a class="boton" href="{p.a('quienes-somos/')}">Quiénes somos</a></div></div></section>
 <section class="metodo vino"><h2>Cómo trabajamos</h2><ol><li><h3>Escuchar</h3><p>Nos cuentas qué pasa, sin tecnicismos. Mejor en tu negocio que en una sala de reuniones.</p></li><li><h3>Proponer</h3><p>Qué se hace, cuándo se entrega y cuánto cuesta. Por escrito y con las dudas resueltas.</p></li><li><h3>Construir</h3><p>Ves cada avance en un enlace privado y opinas cuando cambiar todavía es fácil.</p></li><li><h3>Cuidar</h3><p>Publicamos, te enseñamos a usarlo y seguimos pendientes si quieres que lo estemos.</p></li></ol></section>
-<section class="dos blanco"><h2>Lo que queda por escrito</h2>{dl(COMPROMISOS)}</section>
-<section class="blush"><h2>De Seseña a donde haga falta</h2><p style="margin-top:22px;font-size:21px;max-width:40em">Nos vemos en tu negocio en estos municipios y alrededores. Con el resto de España trabajamos a distancia. El esquema ordena los pueblos por la carretera que nos lleva; no está a escala.</p>{vias(p)}</section>
+<section class="blush"><h2>De Seseña a donde haga falta</h2><p style="margin-top:22px;font-size:21px;max-width:40em">Nos vemos en tu negocio en estos municipios y alrededores. Con el resto de España trabajamos a distancia.</p>{vias(p)}</section>
 <section class="dos blanco"><div class="pega"><h2>Antes de escribirnos</h2><p><a class="enlace" href="{p.a('preguntas/')}">Todas las preguntas</a></p><p class="nota-ej">Los negocios y los datos de las pantallas son ejemplos inventados.</p></div><div>{faqs(PORTADA_FAQ)}</div></section>
-{final(p, 'Cuéntanoslo.', 'Con dos líneas basta: a qué te dedicas y qué te gustaría que funcionara mejor.')}"""
+{final(p, 'Cuéntanoslo.', 'Con dos líneas basta: a qué te dedicas y qué te gustaría que funcionara mejor.', foto='cafeteria-c')}"""
 
 
 PORTADA_FAQ = [GENERALES['Antes de empezar'][0], GENERALES['Antes de empezar'][2], GENERALES['Precio y pagos'][0], GENERALES['Precio y pagos'][1], GENERALES['Propiedad, datos y después'][0], GENERALES['Propiedad, datos y después'][1], GENERALES['Antes de empezar'][4]]
@@ -137,7 +138,7 @@ for s in SERVICIOS.values():
 <section class="mitades"><div class="granate"><h2>Qué hace que cueste más o menos</h2><ul>{''.join(f'<li>{esc(x[0])}</li>' for x in d['E'])}</ul><p>Te damos un precio cerrado y por escrito después de la primera conversación.</p>{lig}</div><div class="naranja"><h2>Cuándo no te lo recomendamos</h2><ul>{''.join(f'<li>{esc(x[0])}</li>' for x in d['N'])}</ul></div></section>
 <section class="dos blanco"><h2>Preguntas sobre {esc(s['nombre'][0].lower() + s['nombre'][1:] if not s['nombre'].startswith(('CRM', 'SaaS', 'WordPress', 'Google')) else s['nombre'])}</h2><div>{faqs(fq)}</div></section>
 <section class="sigue blush"><h2>Suele ir con</h2><ul>{''.join(f'<li><a href="{p.a("servicios/" + r.strip() + "/")}"><b>{esc(SERVICIOS[r.strip()]["nombre"])}</b><span>{esc(SERVICIOS[r.strip()]["corto"])}</span></a></li>' for r in uno(d, 'R').split(','))}</ul></section>
-{final(p, '¿Lo vemos con tu caso?', 'Cuéntanos a qué te dedicas y qué necesitas. Te respondemos con preguntas concretas o con un presupuesto, no con un catálogo.', slug)}'''
+{final(p, '¿Lo vemos con tu caso?', 'Cuéntanos a qué te dedicas y qué necesitas. Te respondemos con preguntas concretas o con un presupuesto, no con un catálogo.', slug, CIERRE[s['fam']])}'''
 
     oferta = {'@type': 'Service', '@id': f'{BASE}/{ruta}#servicio', 'name': s['nombre'], 'serviceType': s['nombre'], 'description': uno(d, 'L'), 'url': f'{BASE}/{ruta}', 'provider': {'@id': ID('negocio')}, 'areaServed': AREAS,
               'hasOfferCatalog': {'@type': 'OfferCatalog', 'name': uno(d, 'V'), 'itemListElement': [{'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': a, 'description': b}} for a, b, _ in d['v']]}}
@@ -225,14 +226,16 @@ for z in ZONAS.values():
     def zona(p, z=z, d=d, ruta=ruta):
         m, _ = migas(p, [('Inicio', ''), ('Zonas', 'zonas/'), (z['nombre'], ruta)])
         x = d['X']
-        return f'''<section class="s-hero naranja" style="min-height:min(100svh,900px)"><div>{m}<h1>{esc(uno(d, 'H'))}</h1><p class="lead">{esc(uno(d, 'L'))}</p><div class="acc"><a class="boton" href="{p.a('contacto/')}">Pedir presupuesto</a><a class="enlace" href="{p.a('servicios/')}">Todos los servicios</a></div></div><div class="poste" aria-hidden="true"><span class="senal">{esc(z['nombre'])}</span></div></section>
+        foto, busca, neg, que = FOTO_ZONA[z['slug']]
+        return f'''<section class="z-hero t-{foto.split('-')[0]}"><img src="{p.r(ancha(foto))}" width="1600" height="1000" alt="" fetchpriority="high"><div>{m}<h1>{esc(uno(d, 'H'))}</h1><p class="lead">{esc(uno(d, 'L'))}</p><div class="acc"><a class="boton" href="{p.a('contacto/')}">Pedir presupuesto</a><a class="enlace" href="{p.a('servicios/')}">Todos los servicios</a></div></div>
+<div class="z-busca" aria-hidden="true"><span class="senal">{esc(z['nombre'])}</span><p class="caja-z"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><span>{esc(busca)}</span></p><p class="res-z"><b>{esc(neg)}</b><span>{esc(que)}</span><span>Abierto ahora</span></p></div></section>
 <section class="mitades"><div class="blanco"><h2>{esc(x[0][0])}</h2><p style="font-size:20px">{esc(x[0][1])}</p></div><div class="rosa"><h2>{esc(x[1][0])}</h2><p style="font-size:20px">{esc(x[1][1])}</p></div></section>
 <section class="sigue vino"><h2>Lo que más encaja en {esc(z['nombre'])}</h2><ul>{''.join(f'<li><a href="{p.a("servicios/" + a + "/")}"><b>{esc(SERVICIOS[a]["nombre"])}</b><span>{esc(b)}</span></a></li>' for a, b in d['S'])}</ul></section>
 <section class="dos blush"><h2>Preguntas desde {esc(z['nombre'])}</h2><div>{faqs(d['Q'] + [GENERALES['Precio y pagos'][0]])}<p style="margin-top:26px">También cerca: {', '.join(f'<a href="{p.a("zonas/" + r.strip() + "/")}">{ZONAS[r.strip()]["nombre"]}</a>' for r in uno(d, 'R').split(','))}.</p></div></section>
-{final(p, f'¿Tienes un negocio en {z["nombre"]}?', 'Cuéntanos qué haces y qué te gustaría que funcionara mejor. La primera conversación es gratis.')}'''
+{final(p, f'¿Tienes un negocio en {z["nombre"]}?', 'Cuéntanos qué haces y qué te gustaría que funcionara mejor. La primera conversación es gratis.', foto=foto)}'''
 
     ld = {'@type': 'Service', 'name': f'Diseño web y soluciones digitales en {z["nombre"]}', 'provider': {'@id': ID('negocio')}, 'description': uno(d, 'L'), 'url': f'{BASE}/{ruta}', 'areaServed': {'@type': 'City', 'name': z['nombre'], 'containedInPlace': {'@type': 'AdministrativeArea', 'name': z['prov']}}}
-    escribe(ruta, uno(d, 'T'), uno(d, 'D'), zona, [migas(Pag(ruta), [('Inicio', ''), ('Zonas', 'zonas/'), (z['nombre'], ruta)])[1], ld, ld_faq(d['Q'])])
+    escribe(ruta, uno(d, 'T'), uno(d, 'D'), zona, [migas(Pag(ruta), [('Inicio', ''), ('Zonas', 'zonas/'), (z['nombre'], ruta)])[1], ld, ld_faq(d['Q'])], clara=True)
 
 
 # ---------- Guías ----------
