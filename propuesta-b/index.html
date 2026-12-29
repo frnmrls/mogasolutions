@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>MOGA Solutions, el edificio</title>
+  <meta name="claude:search" content="Segunda propuesta de landing para MOGA Solutions, consultoría web en español. Un edificio en 3D abierto como una casa de muñecas: al hacer scroll se baja de la azotea al sótano y cada planta es un servicio, mientras el día se hace noche. Incluye método, dudas y formulario de contacto.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Páginas web, tiendas online, software a medida, ciberseguridad y servicio técnico para negocios.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+  <canvas id="edificio" aria-hidden="true"></canvas>
+  <header>
+    <a class="marca" href="#azotea">MOGA Solutions</a>
+    <nav aria-label="Principal"><a href="#web">Servicios</a><a href="#seguridad">Seguridad</a><a href="#metodo">Cómo trabajamos</a><a href="#dudas">Dudas</a></nav>
+  </header>
+  <a class="llamar" href="#contacto">Cuéntanos</a>
+  <nav class="ascensor" aria-label="Plantas"><a href="#azotea" aria-label="Azotea"><b>A</b><span>Azotea</span></a><a href="#web" aria-label="Páginas web"><b>6</b><span>Páginas web</span></a><a href="#tienda" aria-label="Tiendas online"><b>5</b><span>Tiendas online</span></a><a href="#landing" aria-label="Landing pages"><b>4</b><span>Landing pages</span></a><a href="#saas" aria-label="SaaS"><b>3</b><span>SaaS</span></a><a href="#medida" aria-label="Software a medida"><b>2</b><span>Software a medida</span></a><a href="#transformacion" aria-label="Transformación digital"><b>1</b><span>Transformación digital</span></a><a href="#tecnico" aria-label="Servicio técnico"><b>0</b><span>Servicio técnico</span></a><a href="#seguridad" aria-label="Ciberseguridad"><b>−1</b><span>Ciberseguridad</span></a></nav>
+
+  <main>
+    <section class="planta azotea" id="azotea" data-parada>
+      <div>
+        <h1>Todo lo digital de tu negocio, en el mismo edificio</h1>
+        <p>Webs, tiendas, software a medida, ciberseguridad y servicio técnico. Baja y te lo enseñamos planta por planta.</p>
+        <a class="boton" href="#contacto">Cuéntanos qué necesitas</a>
+      </div>
+    </section>
+    <section class="planta" id="web" data-parada>
+      <div>
+        <h2>Páginas web</h2>
+        <p>Webs hechas a la medida de tu negocio, rápidas y fáciles de actualizar. Aquí se diseñan, se escriben y se montan bloque a bloque.</p>
+        <p class="incluye">Diseño propio, textos, SEO técnico y panel para editar.</p>
+        <a class="boton" href="#contacto" data-pedir="Páginas web">Pedir esto</a>
+      </div>
+    </section>
+    <section class="planta" id="tienda" data-parada>
+      <div>
+        <h2>Tiendas online</h2>
+        <p>Del estante al carrito y del carrito al mensajero. Conectamos catálogo, pagos, envíos y stock para que el pedido no se pare en ningún sitio.</p>
+        <p class="incluye">Catálogo, pasarela de pago, envíos y facturación.</p>
+        <a class="boton" href="#contacto" data-pedir="Tiendas online">Pedir esto</a>
+      </div>
+    </section>
+    <section class="planta" id="landing" data-parada>
+      <div>
+        <h2>Landing pages</h2>
+        <p>Todos los focos sobre un solo botón. Para lanzar un producto, llenar un evento o dar sentido a una campaña.</p>
+        <p class="incluye">Mensaje, reserva o formulario, medición y pruebas A/B.</p>
+        <a class="boton" href="#contacto" data-pedir="Landing pages">Pedir esto</a>
+      </div>
+    </section>
+    <section class="planta" id="saas" data-parada>
+      <div>
+        <h2>SaaS</h2>
+        <p>Tu idea convertida en un producto por suscripción, con usuarios, cobros y un panel para ver cómo crece.</p>
+        <p class="incluye">Primera versión, cuentas, suscripciones y métricas.</p>
+        <a class="boton" href="#contacto" data-pedir="SaaS">Pedir esto</a>
+      </div>
+    </section>
+    <section class="planta" id="medida" data-parada>
+      <div>
+        <h2>Software a medida</h2>
+        <p>Cuando ningún programa encaja, fabricamos la pieza. CRM, reservas, almacén o eso que hoy resuelves con tres hojas de cálculo.</p>
+        <p class="incluye">CRM y ERP, automatizaciones, integraciones y apps internas.</p>
+        <a class="boton" href="#contacto" data-pedir="Software a medida">Pedir esto</a>
+      </div>
+    </section>
+    <section class="planta" id="transformacion" data-parada>
+      <div>
+        <h2>Transformación digital</h2>
+        <p>Sacamos el trabajo de las carpetas y lo pasamos a donde todos lo encuentran. Primero miramos cómo trabajáis, luego cambiamos lo que ahorra tiempo.</p>
+        <p class="incluye">Diagnóstico, herramientas, migración de datos y formación.</p>
+        <a class="boton" href="#contacto" data-pedir="Transformación digital">Pedir esto</a>
+      </div>
+    </section>
+    <section class="planta" id="tecnico" data-parada>
+      <div>
+        <h2>Servicio técnico</h2>
+        <p>A pie de calle, para lo urgente. El equipo que no arranca, el correo que no llega o la web que se ha caído.</p>
+        <p class="incluye">Equipos y redes, correo y dominios, copias y mantenimiento.</p>
+        <a class="boton" href="#contacto" data-pedir="Servicio técnico">Pedir esto</a>
+      </div>
+    </section>
+    <section class="planta" id="seguridad" data-parada>
+      <div>
+        <h2>Ciberseguridad</h2>
+        <p>Abajo del todo, lo que sostiene el resto. Auditamos tu web y tus sistemas e intentamos entrar antes de que lo haga otro.</p>
+        <p class="incluye">Auditoría web, pentesting, revisión de accesos y corrección.</p>
+        <a class="boton" href="#contacto" data-pedir="Ciberseguridad">Pedir esto</a>
+      </div>
+    </section>
+    <section class="planta camara" data-parada>
+      <div>
+        <h2>Probamos la cerradura contigo delante</h2>
+        <dl>
+          <dt>Auditoría</dt><dd>Revisamos configuración, versiones, accesos y copias de seguridad.</dd>
+          <dt>Pentesting</dt><dd>Intentamos entrar, con tu permiso por escrito y límites acordados.</dd>
+          <dt>Informe y arreglo</dt><dd>Cada fallo con su gravedad y cómo se corrige. Si quieres, lo corregimos nosotros.</dd>
+        </dl>
+      </div>
+    </section>
+
+    <div class="hojas">
+      <section class="metodo" id="metodo">
+        <div class="ventana">
+          <h2>Cómo trabajamos</h2>
+          <ol class="pista"><li class="paso"><svg viewBox="0 0 480 330" aria-hidden="true"><path pathLength="1" d="M104 322V160"/><path pathLength="1" d="M376 324V162"/><path pathLength="1" d="M92 172H392"/><path pathLength="1" d="M66 202 252 46"/><path pathLength="1" d="M226 48 416 204"/><path pathLength="1" d="M150 310V240H200V310"/><path pathLength="1" d="M250 230H320V280H250Z"/><path pathLength="1" d="M285 222V290"/></svg><div><h3>Nos cuentas qué pasa</h3><p>Una conversación, sin tecnicismos. Si no somos la solución, te lo decimos.</p></div></li><li class="paso"><svg viewBox="0 0 480 330" aria-hidden="true"><path pathLength="1" d="M110 310V170H370V310"/><path pathLength="1" d="M80 190 240 60 400 190"/><path pathLength="1" d="M150 310V235H205V310"/><path pathLength="1" d="M255 220H330V275H255Z"/><g class="cota"><path pathLength="1" d="M110 30H370"/><path pathLength="1" d="M110 20V40"/><path pathLength="1" d="M370 20V40"/><path pathLength="1" d="M440 60V310"/><path pathLength="1" d="M430 60H450"/><path pathLength="1" d="M430 310H450"/></g><text x="240" y="22">qué</text><text x="462" y="190" class="v">cuánto</text></svg><div><h3>Te mandamos el plano</h3><p>Una propuesta por escrito: qué se hace, cuándo se entrega y cuánto cuesta.</p></div></li><li class="paso"><svg viewBox="0 0 480 330" aria-hidden="true"><path pathLength="1" d="M110 310V200H190V170H370V310"/><path pathLength="1" d="M110 230H370"/><path pathLength="1" d="M110 270H370"/><path pathLength="1" d="M160 200V230"/><path pathLength="1" d="M230 170V230"/><path pathLength="1" d="M300 170V230"/><path pathLength="1" d="M140 230V270"/><path pathLength="1" d="M200 230V270"/><path pathLength="1" d="M260 230V270"/><path pathLength="1" d="M320 230V270"/><path pathLength="1" d="M170 270V310"/><path pathLength="1" d="M240 270V310"/><path pathLength="1" d="M310 270V310"/><path pathLength="1" d="M60 310V20H330"/><path pathLength="1" d="M60 60 110 20"/><path pathLength="1" d="M280 20V90"/><path pathLength="1" d="M262 90H298V120H262Z"/><path pathLength="1" d="M50 310H70"/></svg><div><h3>Lo levantamos</h3><p>Tienes un enlace para ver cómo avanza y opinas cuando aún es fácil cambiarlo.</p></div></li><li class="paso"><svg viewBox="0 0 480 330" aria-hidden="true"><rect class="luz" x="255" y="220" width="75" height="55"/><circle class="luz" cx="240" cy="135" r="17"/><path pathLength="1" d="M110 310V170H370V310"/><path pathLength="1" d="M80 190 240 60 400 190"/><path pathLength="1" d="M150 310V235H205V310"/><path pathLength="1" d="M255 220H330V275H255Z"/><path pathLength="1" d="M292 220V275"/><path pathLength="1" d="M223 135a17 17 0 1 0 34 0a17 17 0 1 0-34 0"/><path pathLength="1" d="M320 125V80H346V146"/><path pathLength="1" d="M333 66c-14-14 14-22 0-40"/><path pathLength="1" d="M430 310V250"/><path pathLength="1" d="M430 256c-34 0-34-56 0-60c34 4 34 60 0 60"/></svg><div><h3>Te damos las llaves</h3><p>Publicamos, comprobamos que todo va bien y te enseñamos a usarlo. Después, el mantenimiento que necesites.</p></div></li></ol>
+        </div>
+      </section>
+      <section class="dudas" id="dudas">
+        <h2>Dudas antes de entrar</h2>
+        <div><details><summary>¿Cuánto cuesta una web?</summary><p>Depende de lo que tenga que hacer. Cuéntanos qué necesitas y te damos un precio por escrito antes de empezar.</p></details><details><summary>Ya tengo web. ¿Hay que tirarla?</summary><p>Casi nunca es lo primero que proponemos. La revisamos y te decimos si compensa mejorarla, asegurarla o rehacerla.</p></details><details><summary>¿Qué diferencia hay entre una auditoría y un pentesting?</summary><p>La auditoría revisa de forma ordenada configuración, versiones, accesos y copias. En el pentesting intentamos entrar como lo haría un atacante, para ver hasta dónde llegaría.</p></details><details><summary>¿Un pentesting puede tumbar mi web?</summary><p>Se acuerda antes qué se prueba, cuándo y con qué límites. Lo delicado se hace en una copia o en horas de poco uso.</p></details><details><summary>¿Y si solo tengo un problema puntual?</summary><p>También. Para eso está la planta de calle.</p></details></div>
+      </section>
+    </div>
+
+    <section class="final" id="contacto" data-parada>
+      <form id="formulario">
+        <h2>¿A qué planta vas?</h2>
+        <fieldset><legend>Marca lo que necesitas, o nada si no lo tienes claro.</legend><div class="opciones"><label><input type="checkbox" name="servicio" value="Páginas web"><span>Páginas web</span></label><label><input type="checkbox" name="servicio" value="Tiendas online"><span>Tiendas online</span></label><label><input type="checkbox" name="servicio" value="Landing pages"><span>Landing pages</span></label><label><input type="checkbox" name="servicio" value="SaaS"><span>SaaS</span></label><label><input type="checkbox" name="servicio" value="Software a medida"><span>Software a medida</span></label><label><input type="checkbox" name="servicio" value="Transformación digital"><span>Transformación digital</span></label><label><input type="checkbox" name="servicio" value="Servicio técnico"><span>Servicio técnico</span></label><label><input type="checkbox" name="servicio" value="Ciberseguridad"><span>Ciberseguridad</span></label></div></fieldset>
+        <label for="nombre">Tu nombre<input id="nombre" name="nombre" autocomplete="name"></label>
+        <label for="mensaje">Tu mensaje, listo para enviar<textarea id="mensaje" name="mensaje" rows="3"></textarea></label>
+        <div class="envio">
+          <button class="boton" type="button" id="por-whatsapp" hidden>Enviar por WhatsApp</button>
+          <button class="boton" type="button" id="por-correo" hidden>Enviar por correo</button>
+          <button class="boton" type="button" id="copiar">Copiar mensaje</button>
+          <span id="aviso" role="status"></span>
+        </div>
+      </form>
+    </section>
+  </main>
+  <footer><span>© 2026 MOGA Solutions</span><nav aria-label="Pie"><a href="#web">Servicios</a><a href="#metodo">Cómo trabajamos</a><a href="#dudas">Dudas</a></nav></footer>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

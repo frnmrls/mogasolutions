@@ -10,9 +10,14 @@ python3 -m http.server 8000
 
 y abrir <http://localhost:8000>.
 
+## Dos propuestas
+
+- `/`: las piezas del logotipo se transforman en cada servicio.
+- `/propuesta-b/`: un edificio en 3D (three.js, incluido en `vendor/`) que se recorre de la azotea al sótano. Textos en `index.html`, escena en `js/edificio.js`. Tipografía Familjen Grotesk, SIL OFL 1.1.
+
 ## Antes de publicar
 
-- Rellenar `CONTACTO` al principio de `js/main.js` (correo y WhatsApp). Los botones de envío aparecen solos.
+- Rellenar `CONTACTO` al principio de `js/main.js` de la propuesta elegida (correo y WhatsApp). Los botones de envío aparecen solos.
 - Añadir aviso legal y política de privacidad con los datos del titular.
 
 ## Dónde está cada cosa
