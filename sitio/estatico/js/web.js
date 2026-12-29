@@ -152,7 +152,7 @@
   function redactar() {
     if (tocado) return;
     const d = new FormData(form), pide = d.getAll('servicio'), nombre = d.get('nombre').trim(), negocio = d.get('negocio').trim();
-    mensaje.value = `Hola, Francisco. ${nombre ? `Soy ${nombre}${negocio ? `, de ${negocio}` : ''}` : 'Te escribo desde la web'}. ${pide.length ? `Me interesa: ${lista(pide)}.` : 'Quiero contarte un proyecto.'}`;
+    mensaje.value = `Hola, MOGA. ${nombre ? `Soy ${nombre}${negocio ? `, de ${negocio}` : ''}` : 'Te escribo desde la web'}. ${pide.length ? `Me interesa: ${lista(pide)}.` : 'Quiero contarte un proyecto.'}`;
   }
   form.addEventListener('input', (e) => { if (e.target === mensaje) tocado = mensaje.value.trim() !== ''; redactar(); });
   form.addEventListener('submit', (e) => e.preventDefault());

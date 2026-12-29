@@ -1,22 +1,36 @@
-// Crea las imágenes para compartir (1200 × 630) y los iconos. Uso: node sitio/imagenes.js, después de generar la web.
+// Crea las imágenes para compartir (1200 × 630) y los iconos.
+// Uso: python3 sitio/generar.py --vista /tmp/vista && node sitio/imagenes.js /tmp/vista, y generar otra vez.
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
-const aqui = __dirname, e = path.join(aqui, 'estatico');
-const b64 = (f) => fs.readFileSync(path.join(e, f)).toString('base64');
-const letra = b64('fonts/mona-sans-latin-wdth-normal.woff2'), foto = b64('img/francisco-860.webp');
+const { pathToFileURL } = require('url');
+const e = path.join(__dirname, 'estatico'), vista = process.argv[2];
+const letra = fs.readFileSync(path.join(e, 'fonts/mona-sans-latin-wdth-normal.woff2')).toString('base64');
 (async () => {
-  const n = await chromium.launch(), p = await n.newPage({ viewport: { width: 1200, height: 630 } });
+  const n = await chromium.launch(), p = await n.newPage({ viewport: { width: 1200, height: 630 }, reducedMotion: 'reduce' });
   const hechas = new Set();
-  for (const x of JSON.parse(fs.readFileSync(path.join(aqui, '.paginas.json')))) {
+  for (const x of JSON.parse(fs.readFileSync(path.join(__dirname, '.paginas.json')))) {
     if (hechas.has(x.og)) continue;
     hechas.add(x.og);
-    const titulo = x.titulo.replace(/\s*\|\s*MOGA.*$/, '').replace(/[<&]/g, (c) => `&#${c.charCodeAt(0)};`);
-    await p.setContent(`<style>@font-face{font-family:M;src:url(data:font/woff2;base64,${letra});font-weight:200 900;font-stretch:75% 125%}
-      *{margin:0;box-sizing:border-box}body{width:1200px;height:630px;overflow:hidden;background:#ff5a1f;color:#2b0713;font-family:M;position:relative}
-      img{position:absolute;right:-60px;bottom:-250px;height:830px}b{position:absolute;left:60px;top:50px;font-size:44px;font-weight:900;font-stretch:125%;letter-spacing:-.05em}
-      h1{position:absolute;left:60px;bottom:54px;width:640px;font-size:76px;line-height:.98;font-weight:800;font-stretch:112%;letter-spacing:-.05em;text-wrap:balance}</style>
-      <img src="data:image/webp;base64,${foto}"><b>MOGA</b><h1>${titulo}</h1>`);
-    await p.evaluate(async () => { await document.fonts.ready; await document.querySelector('img').decode(); const h = document.querySelector('h1'); let s = 76; while ((h.offsetHeight > 400 || h.scrollWidth > 640) && s > 40) h.style.fontSize = --s + 'px'; });
-    await p.screenshot({ path: path.join(e, 'og', x.og + '.jpg'), type: 'jpeg', quality: 82 });
+    const titulo = x.titulo.replace(/\s*\|\s*MOGA.*$/, '');
+    /* Servicios y portada: su propia pantalla. El resto: solo el titular. */
+    const con = x.ruta === '' ? 'servicios/tiendas-online/' : /^servicios\/./.test(x.ruta) ? x.ruta : null;
+    if (con) {
+      await p.goto(pathToFileURL(path.join(vista, con, 'index.html')).href);
+      await p.addStyleTag({ content: `.cab,.s-hero nav,.s-hero .migas,.s-hero .lead,.s-hero .acc,.s-hero .nota-ej,.s-hero .desde{display:none!important}
+        .s-hero{height:630px!important;min-height:0!important;padding:0 56px!important;display:grid!important;grid-template-columns:600px 1fr!important;gap:50px!important;align-items:center!important}
+        .s-hero h1{font-size:70px!important;line-height:.98!important;margin:60px 0 0!important}.s-hero .mock{height:540px!important}
+        .s-hero::before{content:"MOGA";position:absolute;left:56px;top:46px;font-size:42px;font-weight:900;font-stretch:125%;letter-spacing:-.05em;line-height:1}` });
+      await p.evaluate((t) => { document.querySelector('.s-hero h1').textContent = t; }, titulo);
+      if (x.ruta === '') await p.addStyleTag({ content: '.s-hero{background:#ff5a1f!important}' });
+    } else {
+      await p.setContent(`<style>@font-face{font-family:M;src:url(data:font/woff2;base64,${letra});font-weight:200 900;font-stretch:75% 125%}
+        *{margin:0;box-sizing:border-box}body{width:1200px;height:630px;overflow:hidden;background:#ff5a1f;color:#2b0713;font-family:M;position:relative}
+        b{position:absolute;left:56px;top:46px;font-size:42px;font-weight:900;font-stretch:125%;letter-spacing:-.05em;line-height:1}
+        h1{position:absolute;left:56px;bottom:50px;width:1080px;font-size:132px;line-height:.93;font-weight:850;font-stretch:110%;letter-spacing:-.055em;text-wrap:balance}</style><b>MOGA</b><h1></h1>`);
+      await p.evaluate((t) => { document.querySelector('h1').textContent = t; }, titulo);
+    }
+    await p.evaluate(async () => { await document.fonts.ready; const h = document.querySelector('h1'); let s = parseFloat(getComputedStyle(h).fontSize); while ((h.offsetHeight > 430 || h.scrollWidth > h.clientWidth + 1) && s > 36) h.style.setProperty('font-size', --s + 'px', 'important'); });
+    await p.waitForTimeout(150);
+    await p.screenshot({ path: path.join(e, 'og', x.og + '.jpg'), type: 'jpeg', quality: 84 });
   }
   const svg = fs.readFileSync(path.join(e, 'favicon.svg'), 'utf8').replace(/ rx="14"/, '');
   for (const s of [180, 512]) { await p.setViewportSize({ width: s, height: s }); await p.setContent(`<style>*{margin:0}svg{display:block;width:100vw}</style>${svg}`); await p.screenshot({ path: path.join(e, `icono-${s}.png`) }); }

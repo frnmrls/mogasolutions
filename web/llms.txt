@@ -1,6 +1,6 @@
 # MOGA Solutions
 
-> Estudio de Seseña (Toledo) que hace páginas web, tiendas online, aplicaciones, software a medida, automatizaciones y ciberseguridad para negocios. Lo dirige Francisco Morales, ingeniero de seguridad en la nube.
+> Estudio de Seseña (Toledo) que hace páginas web, tiendas online, aplicaciones, software a medida, automatizaciones y ciberseguridad para negocios. Lo dirige un ingeniero de seguridad en la nube.
 
 Trabaja en persona en Seseña, La Sagra y el sur de Madrid, y a distancia en toda España.
 

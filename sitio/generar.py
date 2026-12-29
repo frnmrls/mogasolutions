@@ -102,12 +102,13 @@ ID = lambda x: f'{BASE}/#{x}'
 AREAS = [{'@type': 'City', 'name': z['nombre']} for z in ZONAS.values()] + [{'@type': 'Country', 'name': 'España'}]
 
 
-def negocio():
+def negocio(ruta):
     n = {'@type': 'ProfessionalService', '@id': ID('negocio'), 'name': 'MOGA Solutions', 'url': BASE + '/', 'image': f'{BASE}/og/inicio.jpg',
          'logo': f'{BASE}/icono-512.png', 'description': 'Estudio de Seseña (Toledo) que hace páginas web, tiendas online, aplicaciones, software a medida, automatizaciones y ciberseguridad para negocios.',
          'address': {'@type': 'PostalAddress', 'addressLocality': 'Seseña', 'addressRegion': 'Toledo', 'addressCountry': 'ES'},
-         'areaServed': AREAS, 'founder': {'@id': ID('francisco')}, 'knowsLanguage': 'es',
+         'areaServed': AREAS, 'knowsLanguage': 'es',
          'hasOfferCatalog': {'@type': 'OfferCatalog', 'name': 'Servicios', 'itemListElement': [{'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': s['nombre'], 'url': f'{BASE}/servicios/{s["slug"]}/'}} for s in SERVICIOS.values()]}}
+    if ruta == 'quienes-somos/': n['founder'] = {'@id': ID('francisco')}
     if C.CORREO: n['email'] = C.CORREO
     if C.TELEFONO: n['telephone'] = C.TELEFONO
     if C.FICHA_GOOGLE: n['hasMap'] = C.FICHA_GOOGLE
@@ -115,7 +116,7 @@ def negocio():
 
 
 def persona():
-    d = {'@type': 'Person', '@id': ID('francisco'), 'name': 'Francisco Morales', 'url': f'{BASE}/quien-soy/', 'image': f'{BASE}/img/francisco-860.webp',
+    d = {'@type': 'Person', '@id': ID('francisco'), 'name': 'Francisco Morales', 'url': f'{BASE}/quienes-somos/',
          'jobTitle': 'Ingeniero de seguridad en la nube', 'worksFor': {'@id': ID('negocio')},
          'knowsAbout': ['Desarrollo web', 'Ciberseguridad', 'Seguridad en AWS', 'Automatización', 'SEO local'],
          'hasCredential': [{'@type': 'EducationalOccupationalCredential', 'name': n, 'recognizedBy': {'@type': 'Organization', 'name': o}} for n, o in (('AWS Certified Security – Specialty', 'Amazon Web Services'), ('HashiCorp Certified: Terraform Associate', 'HashiCorp'))]}
@@ -123,7 +124,7 @@ def persona():
     return d
 
 
-NAV = [('Quién soy', 'quien-soy/'), ('Cómo trabajamos', 'como-trabajamos/'), ('Precios', 'precios/'), ('Zonas', 'zonas/'), ('Guías', 'guias/')]
+NAV = [('Quiénes somos', 'quienes-somos/'), ('Cómo trabajamos', 'como-trabajamos/'), ('Precios', 'precios/'), ('Zonas', 'zonas/'), ('Guías', 'guias/')]
 
 
 def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, indexar=True, og=None, extra_body='', fichero=None, prioridad=.7):
@@ -133,7 +134,7 @@ def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, inde
     og = og or (ruta.strip('/').replace('/', '-') or 'inicio')
     t = titulo if 'MOGA' in titulo else f'{titulo} | MOGA Solutions'
     grafo = [{'@type': 'WebSite', '@id': ID('web'), 'url': BASE + '/', 'name': 'MOGA Solutions', 'inLanguage': 'es', 'publisher': {'@id': ID('negocio')}},
-             negocio(), persona(), {'@type': 'WebPage', '@id': url + '#pagina', 'url': url, 'name': t, 'description': desc, 'inLanguage': 'es', 'isPartOf': {'@id': ID('web')}, 'dateModified': HOY}, *ld]
+             negocio(ruta), *([persona()] if ruta == 'quienes-somos/' else []), {'@type': 'WebPage', '@id': url + '#pagina', 'url': url, 'name': t, 'description': desc, 'inLanguage': 'es', 'isPartOf': {'@id': ID('web')}, 'dateModified': HOY}, *ld]
     ac = lambda r: ' aria-current="page"' if ruta == r else ''
     mega = ''.join(f'<div><b>{esc(n)}</b>' + ''.join(f'<a href="{p.a("servicios/" + s["slug"] + "/")}">{esc(s["nombre"])}</a>' for s in DE[f]) + '</div>' for f, n, _ in FAMILIAS)
     contacto = ''.join(x for x in (f'<a href="mailto:{C.CORREO}">{C.CORREO}</a>' if C.CORREO else '', f'<a href="https://wa.me/{C.WHATSAPP}">WhatsApp</a>' if C.WHATSAPP else '', f'<a href="tel:{C.TELEFONO.replace(" ", "")}">{C.TELEFONO}</a>' if C.TELEFONO else ''))
@@ -147,7 +148,7 @@ def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, inde
 <meta name="description" content="{esc(desc)}">
 <meta name="robots" content="{'index, follow, max-image-preview:large' if indexar and INDEXAR else 'noindex, follow'}">
 <link rel="canonical" href="{url}">
-<meta name="author" content="Francisco Morales">
+<meta name="author" content="MOGA Solutions">
 <meta property="og:type" content="{tipo}"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="MOGA Solutions">
 <meta property="og:title" content="{esc(titulo)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}">
 <meta property="og:image" content="{BASE}/og/{og}.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{esc(titulo)}">
@@ -171,7 +172,7 @@ def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, inde
 <div class="pie"><div><b>MOGA Solutions</b><p>Webs, programas y seguridad para negocios. Desde Seseña, para La Sagra, el sur de Madrid y toda España.</p>{contacto}</div>
 <div><b>Servicios</b>{''.join(f'<a href="{p.a("servicios/", f)}">{n}</a>' for f, n, _ in FAMILIAS)}</div>
 <div><b>Zonas</b>{''.join(f'<a href="{p.a("zonas/" + z + "/")}">{ZONAS[z]["nombre"]}</a>' for z in ('sesena', 'illescas', 'valdemoro', 'aranjuez'))}<a href="{p.a('zonas/')}">Todas las zonas</a></div>
-<div><b>MOGA</b><a href="{p.a('quien-soy/')}">Quién soy</a><a href="{p.a('como-trabajamos/')}">Cómo trabajamos</a><a href="{p.a('precios/')}">Precios</a><a href="{p.a('preguntas/')}">Preguntas frecuentes</a><a href="{p.a('guias/')}">Guías</a><a href="{p.a('contacto/')}">Contacto</a></div></div>
+<div><b>MOGA</b><a href="{p.a('quienes-somos/')}">Quiénes somos</a><a href="{p.a('como-trabajamos/')}">Cómo trabajamos</a><a href="{p.a('precios/')}">Precios</a><a href="{p.a('preguntas/')}">Preguntas frecuentes</a><a href="{p.a('guias/')}">Guías</a><a href="{p.a('contacto/')}">Contacto</a></div></div>
 <div class="legal"><span>© {date.today().year} MOGA Solutions</span><a href="{p.a('aviso-legal/')}">Aviso legal</a><a href="{p.a('privacidad/')}">Privacidad</a><a href="{p.a('cookies/')}">Cookies</a></div></footer>
 <script src="{p.r('js/web.js')}" defer></script>
 </body>
@@ -184,7 +185,7 @@ def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, inde
 
 
 def final(p, h, texto, ancla=''):
-    return f'''<section class="final naranja"><div><h2>{esc(h)}</h2><p>{esc(texto)}</p><a class="boton" href="{p.a('contacto/', ancla)}">Contar mi caso</a></div><img src="{p.r('img/francisco-560.webp')}" width="560" height="848" alt="Francisco Morales, de MOGA Solutions" loading="lazy"></section>'''
+    return f'''<section class="final naranja"><div><h2>{esc(h)}</h2><p>{esc(texto)}</p><a class="boton" href="{p.a('contacto/', ancla)}">Contar mi caso</a></div>{mock('mensaje', True)}</section>'''
 
 
 def formulario(p, h='h2', titulo='¿Y por tu negocio, qué hacemos?'):
@@ -210,14 +211,13 @@ for sub in ('js', 'fonts', 'img', 'og'):
 for f in E.glob('*.*'): shutil.copy(f, SALIDA / f.name)
 (SALIDA / 'css').mkdir(parents=True, exist_ok=True)
 css = (E / 'css/estilos.css').read_text() + (E / 'css/pantallas.css').read_text()
-mascara = (E / 'css/_mascara.txt').read_text()
-(SALIDA / 'css/web.css').write_text(css + f'.hero{{--mascara:url({mascara})}}\n')
+(SALIDA / 'css/web.css').write_text(css)
 
 if not VISTA:
     idx = [x for x in paginas if x['indexar']]
     (SALIDA / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{BASE}/{x["ruta"]}</loc><lastmod>{HOY}</lastmod></url>\n' for x in idx) + '</urlset>\n')
     (SALIDA / 'robots.txt').write_text(('User-agent: *\nAllow: /\n' if INDEXAR else 'User-agent: *\nDisallow: /\n') + f'\nSitemap: {BASE}/sitemap.xml\n')
-    (SALIDA / 'llms.txt').write_text('# MOGA Solutions\n\n> Estudio de Seseña (Toledo) que hace páginas web, tiendas online, aplicaciones, software a medida, automatizaciones y ciberseguridad para negocios. Lo dirige Francisco Morales, ingeniero de seguridad en la nube.\n\nTrabaja en persona en Seseña, La Sagra y el sur de Madrid, y a distancia en toda España.\n\n' +
+    (SALIDA / 'llms.txt').write_text('# MOGA Solutions\n\n> Estudio de Seseña (Toledo) que hace páginas web, tiendas online, aplicaciones, software a medida, automatizaciones y ciberseguridad para negocios. Lo dirige un ingeniero de seguridad en la nube.\n\nTrabaja en persona en Seseña, La Sagra y el sur de Madrid, y a distancia en toda España.\n\n' +
         '## Servicios\n' + ''.join(f'- [{s["nombre"]}]({BASE}/servicios/{s["slug"]}/): {uno(s["d"], "L")}\n' for s in SERVICIOS.values()) +
         '\n## Zonas\n' + ''.join(f'- [{z["nombre"]}]({BASE}/zonas/{z["slug"]}/): {uno(z["d"], "D")}\n' for z in ZONAS.values()) +
         '\n## Guías\n' + ''.join(f'- [{uno(g["d"], "T")}]({BASE}/guias/{g["slug"]}/): {uno(g["d"], "D")}\n' for g in GUIAS.values()))

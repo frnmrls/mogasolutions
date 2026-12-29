@@ -1,9 +1,9 @@
 # Plantillas de cada página. Lo carga generar.py, que define SERVICIOS, ZONAS, escribe()...
-BUSCA = 'Web completa de MOGA Solutions, estudio de Seseña que hace páginas web, tiendas, aplicaciones, software, automatizaciones y ciberseguridad. Portada naranja con el retrato de Francisco Morales y titulares enormes que cambian de color al cruzarlo. Se navega por servicios, zonas, guías, precios y contacto.'
+BUSCA = 'Web completa de MOGA Solutions, estudio de Seseña que hace páginas web, tiendas, aplicaciones, software, automatizaciones y ciberseguridad. Portada naranja con titulares enormes y un móvil que hace una compra de ejemplo. Se navega por servicios, zonas, guías, precios y contacto.'
 
 GENERALES = {
     'Antes de empezar': [
-        ('¿Con quién voy a hablar?', 'Con Francisco, que es quien estudia tu caso, prepara el presupuesto y responde del trabajo. Si en algún proyecto hace falta otro especialista, te lo decimos antes y sigues teniendo una sola persona de contacto.'),
+        ('¿Con quién voy a hablar?', 'Con la misma persona de principio a fin: quien estudia tu caso prepara el presupuesto y responde del trabajo. Si en algún proyecto hace falta otro especialista, te lo decimos antes y sigues teniendo una sola persona de contacto.'),
         ('¿La primera reunión se paga?', 'No. Sirve para saber si podemos ayudarte y si encajamos. Puede ser en tu negocio, por teléfono o por videollamada.'),
         ('No sé qué necesito. ¿Os puedo escribir igual?', 'Sí, es lo más habitual. Cuéntanos qué te está dando problemas y nosotros le ponemos nombre.'),
         ('¿Trabajáis con autónomos y negocios pequeños?', 'Sí. Hay proyectos de una página y proyectos de meses. Lo importante es que te compense.'),
@@ -66,25 +66,23 @@ def inicio(p):
     return f'''<section class="hero"><div class="hero-f">
 <div class="fondo" aria-hidden="true">MOGA</div>
 <div class="capa"><h1>{lineas}</h1></div>
-<img class="fran" src="{p.r('img/francisco-860.webp')}" srcset="{p.r('img/francisco-560.webp')} 560w, {p.r('img/francisco-860.webp')} 860w" sizes="(max-width:860px) 90vw, 45vw" width="860" height="1302" alt="Francisco Morales, al frente de MOGA Solutions" fetchpriority="high">
-<div class="capa sobre" aria-hidden="true"><div class="h1">{lineas}</div></div>
+<div class="estrella" aria-hidden="true" inert><div class="mock m-tienda" data-solo>{MOCKS['tienda']}</div></div>
 <div class="hero-i"><p>Páginas web, tiendas, aplicaciones, programas a medida y ciberseguridad para negocios de Seseña, el sur de Madrid y toda España.</p><div><a class="boton" href="{p.a('contacto/')}">Contar mi caso</a><a class="enlace" href="{p.a('servicios/')}">Ver servicios</a></div></div>
-<p class="quien">Francisco Morales, MOGA Solutions</p>
 <div class="vuela v-i" aria-hidden="true" inert>{MOCKS['landing']}</div><div class="vuela v-d" aria-hidden="true" inert>{MOCKS['informe']}</div>
 </div></section>
 <section class="frase"><p>{frase}</p></section>
 <div class="familias">{fams}</div>
 <section class="problemas vino"><p class="nota-ej">Los negocios y los datos de las pantallas son ejemplos inventados.</p><h2 style="margin-top:9vh">¿Qué te está pasando?</h2><ul>{prob}</ul></section>
-<section class="persona rosa"><img src="{p.r('img/francisco-860.webp')}" width="860" height="1302" alt="Retrato de Francisco Morales con camisa negra y los brazos cruzados" loading="lazy"><div><h2>Soy Francisco. Tu proyecto lo llevo yo.</h2><p>Trabajo en seguridad en la nube en el sector bancario, donde un permiso de más o una copia sin probar se pagan caros. En MOGA hago webs y programas para negocios con esa misma manera de trabajar.</p><p>Me cuentas qué necesitas, te digo qué haría yo y cuánto cuesta. Si algo no te hace falta, también te lo digo.</p><div class="acc"><a class="boton" href="{p.a('quien-soy/')}">Quién soy</a></div></div></section>
+<section class="cuidado rosa"><h2>Hecho con el cuidado que exige un banco</h2><div><p>La seguridad en la nube es nuestro oficio, y lo hemos aprendido en el sector bancario, donde un permiso de más o una copia sin probar se pagan caros. Hacemos webs y programas para negocios con esa misma manera de trabajar.</p><p>Nos cuentas qué necesitas, te decimos qué haríamos y cuánto cuesta. Si algo no te hace falta, también te lo decimos.</p><div class="acc"><a class="boton" href="{p.a('quienes-somos/')}">Quiénes somos</a></div></div></section>
 <section class="metodo vino"><h2>Cómo trabajamos</h2><ol><li><h3>Escuchar</h3><p>Nos cuentas qué pasa, sin tecnicismos. Mejor en tu negocio que en una sala de reuniones.</p></li><li><h3>Proponer</h3><p>Qué se hace, cuándo se entrega y cuánto cuesta. Por escrito y con las dudas resueltas.</p></li><li><h3>Construir</h3><p>Ves cada avance en un enlace privado y opinas cuando cambiar todavía es fácil.</p></li><li><h3>Cuidar</h3><p>Publicamos, te enseñamos a usarlo y seguimos pendientes si quieres que lo estemos.</p></li></ol></section>
 <section class="dos blanco"><h2>Lo que queda por escrito</h2>{dl(COMPROMISOS)}</section>
 <section class="blush"><h2>De Seseña a donde haga falta</h2><p style="margin-top:22px;font-size:21px;max-width:40em">Nos vemos en tu negocio en estos municipios y alrededores. Con el resto de España trabajamos a distancia. El esquema ordena los pueblos por la carretera que nos lleva; no está a escala.</p>{vias(p)}</section>
 <section class="dos rosa"><div class="pega"><h2>Antes de escribirnos</h2><p><a class="enlace" href="{p.a('preguntas/')}">Todas las preguntas</a></p></div><div>{faqs(PORTADA_FAQ)}</div></section>
-{final(p, 'Cuéntaselo a Francisco.', 'Con dos líneas basta: a qué te dedicas y qué te gustaría que funcionara mejor.')}'''
+{final(p, 'Cuéntanoslo.', 'Con dos líneas basta: a qué te dedicas y qué te gustaría que funcionara mejor.')}'''
 
 
 PORTADA_FAQ = [GENERALES['Antes de empezar'][0], GENERALES['Antes de empezar'][2], GENERALES['Precio y pagos'][0], GENERALES['Precio y pagos'][1], GENERALES['Propiedad, datos y después'][0], GENERALES['Propiedad, datos y después'][1], GENERALES['Antes de empezar'][4]]
-escribe('', 'Diseño web, software y ciberseguridad en Seseña | MOGA', 'Páginas web, tiendas online, aplicaciones y ciberseguridad para negocios de Seseña, La Sagra y el sur de Madrid. Trato directo con Francisco Morales.', inicio, [ld_faq(PORTADA_FAQ)], prioridad=1)
+escribe('', 'Diseño web, software y ciberseguridad en Seseña | MOGA', 'Páginas web, tiendas online, aplicaciones y ciberseguridad para negocios de Seseña, La Sagra y el sur de Madrid. Trato directo y precio por escrito.', inicio, [ld_faq(PORTADA_FAQ)], prioridad=1)
 
 
 # ---------- Servicios ----------
@@ -135,9 +133,9 @@ for s in SERVICIOS.values():
     escribe(ruta, uno(d, 'T'), uno(d, 'D'), servicio, [migas(Pag(ruta), [('Inicio', ''), ('Servicios', 'servicios/'), (s['nombre'], ruta)])[1], oferta, ld_faq(fq)], clara=c in ('granate', 'oscuro'), prioridad=.8)
 
 
-# ---------- Quién soy ----------
+# ---------- Quiénes somos ----------
 def quien(p):
-    m, _ = migas(p, [('Inicio', ''), ('Quién soy', 'quien-soy/')])
+    m, _ = migas(p, [('Inicio', ''), ('Quiénes somos', 'quienes-somos/')])
     return f'''<section class="persona naranja" style="padding-top:120px"><img src="{p.r('img/francisco-860.webp')}" width="860" height="1302" alt="Francisco Morales, fundador de MOGA Solutions" fetchpriority="high"><div>{m}<h1 style="font-size:clamp(46px,6.6vw,128px)">Soy Francisco Morales</h1><p>Soy ingeniero de seguridad y vivo pegado a un teclado desde Seseña. MOGA Solutions es mi manera de llevar a negocios de aquí el cuidado con el que se trabaja en sitios donde un fallo sale muy caro.</p>
 <dl class="datos-p"><div><dt>Desde 2021</dt><dd>Seguridad en la nube y desarrollo seguro en el sector bancario</dd></div><div><dt>Antes</dt><dd>Sistemas y soporte técnico en una empresa de protección de marcas en internet</dd></div><div><dt>Certificaciones</dt><dd>AWS Certified Security – Specialty<br>HashiCorp Certified: Terraform Associate</dd></div><div><dt>Base</dt><dd>Seseña, Toledo</dd></div></dl>
 {f'<a class="enlace" href="{C.LINKEDIN}" rel="me">Mi perfil en LinkedIn</a>' if C.LINKEDIN else ''}</div></section>
@@ -157,7 +155,7 @@ def quien(p):
 {final(p, '¿Nos tomamos un café?', 'Si estás en Seseña o cerca, me acerco. Si no, una videollamada de media hora nos sirve igual.')}'''
 
 
-escribe('quien-soy/', 'Francisco Morales, quién está detrás de MOGA', 'Francisco Morales, ingeniero de seguridad en la nube con experiencia en banca y certificación AWS Security Specialty, dirige MOGA Solutions desde Seseña.', quien, [migas(Pag('quien-soy/'), [('Inicio', ''), ('Quién soy', 'quien-soy/')])[1], {'@type': 'ProfilePage', 'mainEntity': {'@id': ID('francisco')}}], tipo='profile')
+escribe('quienes-somos/', 'Quiénes somos: Francisco Morales y MOGA', 'Francisco Morales, ingeniero de seguridad en la nube con experiencia en banca y certificación AWS Security Specialty, dirige MOGA Solutions desde Seseña.', quien, [migas(Pag('quienes-somos/'), [('Inicio', ''), ('Quiénes somos', 'quienes-somos/')])[1], {'@type': 'ProfilePage', 'mainEntity': {'@id': ID('francisco')}}], tipo='profile')
 
 
 # ---------- Cómo trabajamos ----------
@@ -256,10 +254,10 @@ for g in GUIAS.values():
         m, _ = migas(p, [('Inicio', ''), ('Guías', 'guias/'), (uno(d, 'T'), ruta)])
         s = SERVICIOS[g['serv']]
         return f'''<article><section class="p-hero blush"><div>{m}</div><h1 style="font-size:clamp(38px,5.6vw,104px)">{esc(uno(d, 'T'))}</h1><p class="lead">{esc(uno(d, 'L'))}</p></section>
-<section class="blanco"><div class="texto">{cuerpo_guia(g['cuerpo'])}<div class="firma"><img src="{p.r('img/francisco-cara.webp')}" width="500" height="560" alt="" loading="lazy"><p>Escrito por <a href="{p.a('quien-soy/')}">Francisco Morales</a>.<br>Si quieres que lo hagamos nosotros, mira <a href="{p.a('servicios/' + s['slug'] + '/')}">{esc(s['nombre'])}</a>.</p></div></div></section></article>
+<section class="blanco"><div class="texto">{cuerpo_guia(g['cuerpo'])}<div class="firma"><p>Escrito por MOGA. <a href="{p.a('quienes-somos/')}">Quiénes somos</a>.<br>Si quieres que lo hagamos nosotros, mira <a href="{p.a('servicios/' + s['slug'] + '/')}">{esc(s['nombre'])}</a>.</p></div></div></section></article>
 {final(p, '¿Lo aplicamos a tu caso?', 'Cuéntanos en qué punto estás y te decimos por dónde empezaríamos.', s['slug'])}'''
 
-    escribe(ruta, uno(d, 'T'), uno(d, 'D'), guia, [migas(Pag(ruta), [('Inicio', ''), ('Guías', 'guias/'), (uno(d, 'T'), ruta)])[1], {'@type': 'Article', 'headline': uno(d, 'T'), 'description': uno(d, 'D'), 'author': {'@id': ID('francisco')}, 'publisher': {'@id': ID('negocio')}, 'datePublished': HOY, 'dateModified': HOY, 'inLanguage': 'es', 'image': f'{BASE}/og/guias-{g["slug"]}.jpg', 'mainEntityOfPage': f'{BASE}/{ruta}'}], tipo='article')
+    escribe(ruta, uno(d, 'T'), uno(d, 'D'), guia, [migas(Pag(ruta), [('Inicio', ''), ('Guías', 'guias/'), (uno(d, 'T'), ruta)])[1], {'@type': 'Article', 'headline': uno(d, 'T'), 'description': uno(d, 'D'), 'author': {'@id': ID('negocio')}, 'publisher': {'@id': ID('negocio')}, 'datePublished': HOY, 'dateModified': HOY, 'inLanguage': 'es', 'image': f'{BASE}/og/guias-{g["slug"]}.jpg', 'mainEntityOfPage': f'{BASE}/{ruta}'}], tipo='article')
 
 
 # ---------- Preguntas y contacto ----------
@@ -274,11 +272,11 @@ escribe('preguntas/', 'Preguntas frecuentes', 'Precios, pagos, plazos, cambios, 
 
 def contacto(p):
     m, _ = migas(p, [('Inicio', ''), ('Contacto', 'contacto/')])
-    return f'''<section class="p-hero contacto naranja">{m}<h1>¿Qué te gustaría que funcionara mejor?</h1><p class="lead">Escribe a Francisco. Con dos líneas basta para empezar: a qué te dedicas y qué te está dando problemas.</p>{formulario(p)}</section>
-<section class="blush"><h2>Qué pasa después</h2><ol class="pasos" style="--k:3"><li><h3>Te contesta Francisco</h3><p>Con preguntas concretas o proponiendo día para hablar.</p></li><li><h3>Hablamos media hora</h3><p>En tu negocio, por teléfono o por videollamada. Gratis.</p></li><li><h3>Recibes la propuesta</h3><p>Por escrito, con precio, plazo y lo que no entra.</p></li></ol></section>'''
+    return f'''<section class="p-hero contacto naranja">{m}<h1>¿Qué te gustaría que funcionara mejor?</h1><p class="lead">Con dos líneas basta para empezar: a qué te dedicas y qué te está dando problemas.</p>{formulario(p)}</section>
+<section class="blush"><h2>Qué pasa después</h2><ol class="pasos" style="--k:3"><li><h3>Te contestamos</h3><p>Con preguntas concretas o proponiendo día para hablar.</p></li><li><h3>Hablamos media hora</h3><p>En tu negocio, por teléfono o por videollamada. Gratis.</p></li><li><h3>Recibes la propuesta</h3><p>Por escrito, con precio, plazo y lo que no entra.</p></li></ol></section>'''
 
 
-escribe('contacto/', 'Contacto', 'Cuéntale a Francisco Morales qué necesita tu negocio. Primera conversación gratis, en persona en Seseña y alrededores o por videollamada.', contacto, [migas(Pag('contacto/'), [('Inicio', ''), ('Contacto', 'contacto/')])[1], {'@type': 'ContactPage', 'url': f'{BASE}/contacto/'}])
+escribe('contacto/', 'Contacto', 'Cuéntanos qué necesita tu negocio. Primera conversación gratis, en persona en Seseña y alrededores o por videollamada.', contacto, [migas(Pag('contacto/'), [('Inicio', ''), ('Contacto', 'contacto/')])[1], {'@type': 'ContactPage', 'url': f'{BASE}/contacto/'}])
 
 
 # ---------- Textos legales (borradores: faltan los datos del titular) ----------

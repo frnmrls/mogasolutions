@@ -174,7 +174,7 @@ Q: Soy pequeño. ¿A quién le interesa atacarme? :: A programas que recorren in
 Q: ¿Con qué frecuencia hay que hacerlo? :: Una revisión al año es un buen punto de partida, y siempre después de un cambio grande: web nueva, programa nuevo o cambio de proveedor.
 Q: ¿Qué hago si he sufrido un ataque? :: Desconecta de la red el equipo afectado sin apagarlo, cambia las claves desde otro equipo y no borres nada. Escríbenos. Si hay datos personales afectados puede haber un plazo de 72 horas para notificarlo a la Agencia Española de Protección de Datos, y tu asesor debe saberlo ya. INCIBE atiende dudas gratis en el 017.
 Q: ¿Guardáis la información que encontráis? :: Solo lo necesario para el informe, cifrado, y se borra en el plazo que acordemos. Firmamos confidencialidad.
-Q: ¿Quién hace las pruebas? :: Francisco Morales, que trabaja en seguridad en la nube en el sector bancario desde 2021. Puedes leer más en la página «Quién soy».
+Q: ¿Quién hace las pruebas? :: Un ingeniero de seguridad en la nube con experiencia en el sector bancario desde 2021. Puedes leer más en la página «Quiénes somos».
 R: mantenimiento-web, servicio-tecnico, software-a-medida
 
 # servicio-tecnico | Servicio técnico informático | seguridad | soporte

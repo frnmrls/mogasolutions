@@ -8,7 +8,8 @@ Web de MOGA Solutions. HTML, CSS y JavaScript sin dependencias.
 
 ```sh
 python3 sitio/generar.py      # escribe web/
-node sitio/imagenes.js        # solo si cambian títulos o foto (necesita Playwright); después, generar otra vez
+# solo si cambian títulos o pantallas (necesita Playwright); después, generar otra vez:
+python3 sitio/generar.py --vista /tmp/vista && node sitio/imagenes.js /tmp/vista
 ```
 
 - `sitio/config.py`: dominio, correo, WhatsApp, teléfono, perfiles y precios. Lo vacío no se enseña.
