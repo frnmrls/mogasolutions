@@ -1,6 +1,6 @@
 {
   // Publica la carpeta web/ tal cual: no hay nada que compilar.
-  "name": "mogasolutions",
+  "name": "web",
   "compatibility_date": "2026-12-29",
   "assets": {
     "directory": "./web",
