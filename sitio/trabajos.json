@@ -1,0 +1,51 @@
+{
+  "recovain": {
+    "nombre": "Recovain", "web": "recovain.es", "tipo": "Tienda online", "fondo": "#2a6431", "luz": "#ffffff",
+    "corta": "Un recogevainas para escopetas, con su tienda en cinco idiomas y un buscador de armerías.",
+    "h1": "Recovain: una tienda que primero te ayuda a elegir",
+    "lead": "Recovain es un recogevainas para escopetas semiautomáticas, fabricado en España. Su web explica cómo funciona, vende cada modelo y dice en qué armería encontrarlo.",
+    "t": "Recovain, tienda online en cinco idiomas", "d": "La tienda online de Recovain por dentro: ayuda para elegir modelo, venta en cinco idiomas y buscador de armerías por provincia. Con capturas reales.",
+    "alt": "Portada de recovain.es, con el titular «Recoge las vainas antes de que caigan al suelo» y tres botones para elegir modelo",
+    "moviles": ["Portada de recovain.es en un móvil", "Lista de modelos con su precio en un móvil"],
+    "movil": ["En el móvil, el producto va primero", "La foto ocupa el ancho entero y debajo está la pregunta que decide la compra. La lista de modelos pone cada foto junto a su descripción y su precio, y el WhatsApp queda siempre a mano."],
+    "piezas": [
+      ["recovain-tienda", 1280, 664, "Cada modelo dice para quién es", "Los tres modelos se parecen, así que la ficha empieza por lo que los distingue: por qué lado expulsa el arma y para qué uso está pensado. El precio va justo debajo.", "Tres modelos de Recovain con foto, descripción y precio"],
+      ["recovain-caja", 1280, 716, "Lo que viene en la caja, numerado", "Una foto con cuatro números y cuatro explicaciones cortas. Quien no conoce el producto entiende las piezas antes de comprar.", "Contenido de la caja de Recovain, con cuatro piezas numeradas"],
+      ["recovain-armerias", 1280, 720, "También ayuda a comprar fuera de la web", "Hay quien prefiere verlo en la mano. El buscador reúne 179 armerías en 43 provincias y las ordena para encontrar la más cercana.", "Buscador de armerías que venden Recovain, por provincia"]
+    ],
+    "tiene": [["Cinco idiomas", "Español, inglés, francés, italiano y portugués, cada uno con sus páginas."], ["Tienda completa", "Fichas, carrito, condiciones de compra y una página para desistir del contrato."], ["Cómo se monta y cómo se usa", "Dos guías con fotos y vídeo, separadas de la venta."], ["Preguntas antes de comprar", "Compatibilidad, zurdos, adhesivo y envío, en la propia portada."], ["Cookies con permiso", "La analítica solo se activa si la persona la acepta."], ["Sobre WordPress", "Con un tema propio para la marca."]],
+    "servicios": ["tiendas-online", "wordpress", "seo"], "foto": "tienda-b"
+  },
+  "taxi-sesena": {
+    "nombre": "Taxi Seseña", "web": "sesenataxi.es", "tipo": "Página web de un negocio local", "fondo": "#f6c636", "luz": "#111628", "tinta": "#111628", "boton": "#fff",
+    "corta": "Una sola página para pedir un taxi en Seseña: el teléfono arriba, el WhatsApp al lado.",
+    "h1": "Taxi Seseña: el teléfono, antes que nada",
+    "lead": "Quien busca un taxi quiere llamar ya. Esta web de una sola página pone los dos teléfonos arriba, un botón de WhatsApp en la portada y, debajo, todos los trayectos que hacen.",
+    "t": "Taxi Seseña, web para un negocio local", "d": "La web de Taxi Seseña por dentro: una sola página con los teléfonos siempre a la vista, WhatsApp, servicios y extras. Con capturas reales.",
+    "alt": "Portada de sesenataxi.es, con los teléfonos, el botón de WhatsApp y un vehículo delante del Ayuntamiento de Seseña",
+    "moviles": ["Portada de sesenataxi.es en un móvil, con los dos teléfonos arriba", "Servicios de taxi al aeropuerto y a estaciones en un móvil"],
+    "movil": ["En el móvil, llamar cuesta un toque", "Los dos teléfonos se quedan fijos arriba mientras lees, como botones del ancho de la pantalla. Da igual hasta dónde bajes: siempre puedes llamar."],
+    "piezas": [
+      ["taxi-sesena-servicios", 1280, 544, "Cada trayecto tiene su sitio", "Aeropuerto, estaciones, hospitales, bodas, viajes de empresa, paquetería, turismo y remolque. Cada uno en su tarjeta y con una frase que nombra lugares concretos.", "Tarjetas con los servicios de Taxi Seseña: aeropuerto, estaciones, urgencias, bodas, clase ejecutiva y paquetería"],
+      ["taxi-sesena-extras", 1280, 448, "Las dudas de última hora, resueltas", "Si se puede pagar con tarjeta, si dan factura, si cabe la maleta, si llevan silla para el niño o si puede ir el perro.", "Extras de Taxi Seseña: pago, facturas, equipaje, mascotas y sillas infantiles"]
+    ],
+    "tiene": [["Una sola página", "Todo se encuentra bajando, sin menús que aprenderse."], ["Dos formas de contacto", "Llamada directa y WhatsApp."], ["Los nombres del pueblo", "Seseña Viejo, Seseña Nuevo, El Quiñón y Vallegrande, como los busca un vecino."], ["Fotos del vehículo", "Delante del Ayuntamiento, que aquí reconoce cualquiera."], ["Datos para buscadores", "La página le dice a Google que es un servicio de taxi y qué zonas cubre."], ["Hasta siete plazas", "Avisado en la portada, para grupos y equipaje."]],
+    "servicios": ["paginas-web", "google-maps", "seo"], "foto": "cafeteria-c"
+  },
+  "relevy": {
+    "nombre": "Relevy", "web": "relevy.es", "tipo": "Plataforma web", "fondo": "#5a28cc", "luz": "#ffffff",
+    "corta": "Una plataforma para conciertos: una persona hace la cola y otra le paga por su sitio.",
+    "h1": "Relevy: ceder un sitio en la cola, con el pago protegido",
+    "lead": "Relevy pone en contacto a quien va a hacer cola en un concierto con quien prefiere llegar más tarde. La web lleva la búsqueda, la reserva, el pago retenido y el código que cierra el cambio.",
+    "t": "Relevy, plataforma web con pagos y cuentas", "d": "La plataforma Relevy por dentro: dos tipos de usuario, búsqueda de conciertos, pago retenido y un código para cerrar el cambio. Con capturas reales.",
+    "alt": "Portada de relevy.es, con el titular «Haz cola y cobra. O paga y sáltatela» y un buscador de conciertos",
+    "moviles": ["Portada de relevy.es en un móvil", "Recibo de ejemplo de Relevy en un móvil"],
+    "movil": ["En el móvil funciona como una aplicación", "Explorar, publicar, actividad y mensajes están en una barra al alcance del pulgar. Es lo que necesitas cuando estás de pie en una cola."],
+    "piezas": [
+      ["relevy-dinero", 1280, 680, "El dinero, explicado con un recibo", "Pagar a un desconocido da reparo. La web enseña un recibo de ejemplo con el precio, la comisión y el total, y al lado cuenta cuándo cobra la otra persona y qué pasa si no aparece.", "Recibo de ejemplo de Relevy junto a la explicación del pago retenido"],
+      ["relevy-como", 1280, 800, "La misma tarde, contada desde los dos lados", "Quien paga y quien hace la cola tienen dudas distintas. Dos pestañas cuentan la tarde hora a hora, cada una desde su punto de vista.", "Página «Cómo funciona» de Relevy, con una pestaña para cada tipo de usuario"]
+    ],
+    "tiene": [["Dos caminos desde la portada", "«Quiero saltármela» y «Voy a hacer cola». Cada persona entra por su puerta."], ["Buscador de conciertos", "Por artista, recinto o ciudad, con filtros de fecha y cercanía."], ["Pago retenido", "Quien hace la cola cobra días después de cerrar el cambio."], ["Código de seis dígitos", "Lo tiene quien paga y lo entrega al ocupar el sitio."], ["Cuentas y mensajes", "Registro, actividad y conversación dentro de la web."], ["Reglas a la vista", "Garantía, cancelaciones y centro de ayuda, enlazados desde donde surge la duda."]],
+    "servicios": ["saas", "software-a-medida", "aplicaciones-moviles"], "foto": "taller-b"
+  }
+}

@@ -24,6 +24,11 @@ Trabaja en persona en Seseña, La Sagra y el sur de Madrid, y a distancia en tod
 - [Ciberseguridad y pentesting](https://mogasolutions.example/servicios/ciberseguridad/): Revisamos la seguridad de tu web, tus aplicaciones, tu red y tu nube, y te entregamos un informe que dice qué arreglar primero. Lo hace un ingeniero de seguridad con experiencia en banca y certificación AWS Security Specialty, y si quieres también lo corregimos.
 - [Servicio técnico informático](https://mogasolutions.example/servicios/servicio-tecnico/): Damos soporte informático a negocios de Seseña, La Sagra y el sur de Madrid: equipos, redes, wifi, impresoras, correo y copias. En remoto lo resolvemos casi todo; cuando no, vamos.
 
+## Trabajos
+- [Recovain](https://mogasolutions.example/trabajos/recovain/): Un recogevainas para escopetas, con su tienda en cinco idiomas y un buscador de armerías.
+- [Taxi Seseña](https://mogasolutions.example/trabajos/taxi-sesena/): Una sola página para pedir un taxi en Seseña: el teléfono arriba, el WhatsApp al lado.
+- [Relevy](https://mogasolutions.example/trabajos/relevy/): Una plataforma para conciertos: una persona hace la cola y otra le paga por su sitio.
+
 ## Zonas
 - [Seseña](https://mogasolutions.example/zonas/sesena/): MOGA Solutions está en Seseña. Páginas web, tiendas online, software a medida, SEO local, ciberseguridad y servicio técnico para negocios del pueblo.
 - [Illescas](https://mogasolutions.example/zonas/illescas/): Páginas web, software a medida, automatización y soporte informático para empresas de Illescas: industria, logística, comercio y servicios de La Sagra.
