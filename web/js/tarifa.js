@@ -1,4 +1,4 @@
-/* Tarifa: buscar, marcar servicios, sumar con o sin IVA y pasarlos al formulario.
+/* Tarifa: buscar, marcar servicios, sumar y pasarlos al formulario.
  * Los precios vienen escritos en la página desde sitio/tarifa.txt. */
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
@@ -7,51 +7,53 @@
     lee(k) { try { return sessionStorage.getItem(k) || ''; } catch { return ''; } },
     pon(k, v) { try { sessionStorage.setItem(k, v); } catch { /* sin almacenamiento */ } },
   };
-  const IVA = 1.21;
   const euros = (n) => {
     const v = Math.round(n * 100) / 100, [e, d] = v.toFixed(2).split('.');
     return e.replace(/\B(?=(\d{3})+$)/g, '.') + (d === '00' ? '' : ',' + d) + ' €';
   };
-  /* Cada ficha es [nombre, pago único, al mes, desde, precio escrito] */
-  function suma(fichas, iva) {
-    const k = iva ? IVA : 1, u = fichas.reduce((s, f) => s + f[1], 0), m = fichas.reduce((s, f) => s + f[2], 0);
-    const partes = [u && euros(u * k), m && `${euros(m * k)} al mes`].filter(Boolean);
-    const horas = fichas.some((f) => f[4].includes('/hora'));
-    const equipos = fichas.some((f) => f[4].includes('/equipo'));
+  /* Cada opción de un servicio es [nombre, pago único, al mes, desde, precio escrito, nombre de la opción] */
+  const titulo = (f) => f[0] + (f[5] ? `, ${f[5][0].toLowerCase()}${f[5].slice(1)}` : '');
+  function suma(fichas) {
+    const u = fichas.reduce((s, f) => s + f[1], 0), m = fichas.reduce((s, f) => s + f[2], 0);
+    const escribe = (k) => [u && euros(u * k), m && `${euros(m * k)} al mes`].filter(Boolean).join(' y ');
+    const horas = fichas.some((f) => f[4].includes('/hora')), hay = u || m;
     return {
-      total: partes.length ? (fichas.some((f) => f[3]) ? 'desde ' : '') + partes.join(' y ') : horas ? 'por horas' : 'gratis',
-      notas: [partes.length && horas && 'más las horas de servicio técnico', equipos && 'contando 4 equipos'].filter(Boolean).join(', '),
+      total: hay ? (fichas.some((f) => f[3]) ? 'desde ' : '') + escribe(1) : horas ? 'por horas' : 'gratis',
+      iva: hay ? `${escribe(1.21)} con IVA` : '',
+      notas: [hay && horas && 'más las horas sueltas', fichas.some((f) => f[4].includes('/equipo')) && 'contando 4 equipos'].filter(Boolean).join(', '),
     };
   }
 
   /* ---------- Marcar y sumar ---------- */
   const casillas = $$('[data-t]'), barra = $('.tf-barra');
   if (barra) {
-    const fichas = new Map(casillas.map((c) => [c.dataset.t, JSON.parse(c.dataset.v)]));
-    /* Lo marcado en otra página se conserva aunque aquí no salga */
-    const elegidos = new Map(JSON.parse(guarda.lee('tarifa') || '[]'));
-    const ivas = $$('[data-iva]');
+    const fichas = new Map(casillas.map((c) => [c.dataset.t, JSON.parse(c.closest('li').dataset.v)]));
+    /* Lo marcado en otra página se conserva aunque aquí no salga: id → [opción, ficha] */
+    let elegidos = new Map();
+    try { elegidos = new Map(JSON.parse(guarda.lee('tarifa-2') || '[]')); } catch { /* datos de otra versión */ }
     const pinta = () => {
-      const iva = ivas[0].checked, n = elegidos.size;
-      casillas.forEach((c) => { c.checked = elegidos.has(c.dataset.t); });
-      $$('[data-n]').forEach((b) => { b.textContent = euros(b.dataset.n * (iva ? IVA : 1)); });
+      const n = elegidos.size;
+      casillas.forEach((c) => {
+        const id = c.dataset.t; c.checked = elegidos.has(id);
+        const r = c.checked && $(`[name="op-${id}"][value="${elegidos.get(id)[0]}"]`); if (r) r.checked = true;
+      });
       barra.hidden = !n;
       document.documentElement.classList.toggle('con-barra', !!n);
       if (n) {
-        const s = suma([...elegidos.values()], iva), p = $('p', barra), b = document.createElement('b');
+        const s = suma([...elegidos.values()].map((x) => x[1])), p = $('p', barra), b = document.createElement('b');
         b.textContent = s.total[0].toUpperCase() + s.total.slice(1);
-        p.replaceChildren(b, ` ${n === 1 ? '1 servicio' : `${n} servicios`}, ${s.total === 'gratis' ? 'sin compromiso' : iva ? 'IVA incluido' : 'sin IVA'}${s.notas ? `, ${s.notas}` : ''}`);
-        $('a', barra).href = `${barra.dataset.ir}#pide=${[...elegidos.keys()].join(',')}`;
+        p.replaceChildren(b, ` ${[n === 1 ? '1 servicio' : `${n} servicios`, s.iva, s.notas].filter(Boolean).join(', ')}`);
+        $('a', barra).href = `${barra.dataset.ir}#pide=${[...elegidos].map(([id, [k]]) => id + (+k ? `:${+k + 1}` : '')).join(',')}`;
       }
-      guarda.pon('tarifa', JSON.stringify([...elegidos]));
+      guarda.pon('tarifa-2', JSON.stringify([...elegidos]));
     };
-    casillas.forEach((c) => c.addEventListener('change', () => {
-      if (c.checked) elegidos.set(c.dataset.t, fichas.get(c.dataset.t)); else elegidos.delete(c.dataset.t);
-      pinta();
-    }));
-    ivas.forEach((i) => i.addEventListener('change', () => { ivas.forEach((x) => { x.checked = i.checked; }); guarda.pon('iva', i.checked ? '1' : ''); pinta(); }));
+    casillas.forEach((c) => {
+      const id = c.dataset.t, ops = $$(`[name="op-${id}"]`);
+      const pon = () => { const k = +(ops.find((o) => o.checked)?.value || 0); elegidos.set(id, [k, fichas.get(id)[k]]); };
+      c.addEventListener('change', () => { if (c.checked) pon(); else elegidos.delete(id); pinta(); });
+      ops.forEach((o) => o.addEventListener('change', () => { pon(); pinta(); }));
+    });
     $('.tf-quita', barra).addEventListener('click', () => { elegidos.clear(); pinta(); (casillas.find((c) => c.offsetParent) || casillas[0]).focus({ preventScroll: true }); });
-    ivas.forEach((i) => { i.checked = !!guarda.lee('iva'); });
     pinta();
   }
 
@@ -59,10 +61,10 @@
   const busca = $('.tf-busca');
   if (busca) {
     const q = $('#tf-q'), radios = $$('[name=tf-grupo]'), grupos = $$('.tf-g'), nada = $('.tf-nada'), todo = $('.tf-todo');
-    const llano = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    const llano = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
     /* Cómo lo llama la gente, y con qué palabra sale en la tarifa */
-    const IGUAL = { hacker: 'hackeada', hackeo: 'hackeada', virus: 'hackeada', backup: 'copias', antivirus: 'equipos', email: 'correo', mail: 'correo', ecommerce: 'tienda', chatbot: 'asistente', bot: 'asistente', chat: 'asistente', landing: 'una pagina', app: 'aplicacion', movil: 'movil', ordenador: 'equipos', pc: 'equipos', router: 'wifi', telefono: 'centralita', nube: 'aws', cloud: 'aws', hosting: 'alojamiento', excel: 'panel', empleados: 'plantilla', estafa: 'phishing', reservas: 'citas', logo: 'logotipo', maps: 'ficha de google', posicionamiento: 'seo', factura: 'correo protegido' };
-    const filas = grupos.flatMap((g) => $$('li', g).map((li) => ({ li, g, t: llano(`${$('.tf-x b', li).textContent} ${$('.tf-x span', li).textContent} ${g.dataset.g}`) })));
+    const IGUAL = { hacker: 'hackeada', hackeo: 'hackeada', hackeado: 'hackeada', virus: 'hackeada', malware: 'hackeada', backup: 'copias', antivirus: 'equipos', email: 'correo', mail: 'correo', ecommerce: 'tienda', chatbot: 'asistente', bot: 'asistente', chat: 'asistente', landing: 'una pagina', app: 'aplicacion', ordenador: 'ordenadores', pc: 'ordenadores', informatico: 'ordenadores', router: 'wifi', nube: 'aws', cloud: 'aws', excel: 'programa', crm: 'gestion', erp: 'programa', empleados: 'equipo', estafa: 'phishing', reserva: 'citas', logo: 'logotipo', maps: 'ficha', posicionamiento: 'seo', factura: 'correo protegido', hosting: 'dominio', alojamiento: 'dominio', velocidad: 'velocidad', rediseno: 'redisenada', cuota: 'cuotas', soporte: 'hora' };
+    const filas = grupos.flatMap((g) => $$('.tf-l>li', g).map((li) => ({ li, g, t: llano(`${$('.tf-x', li).textContent} ${$$('.tf-ops label', li).map((x) => x.textContent).join(' ')} ${$('dd', li).textContent} ${g.dataset.g}`) })));
     busca.hidden = false;
     const filtra = () => {
       const txt = llano(q.value.trim()), sel = radios.find((r) => r.checked)?.value ?? '';
@@ -95,23 +97,24 @@
   if (caja && json) {
     const T = JSON.parse(json.textContent);
     const llega = () => {
-      const m = location.hash.match(/^#pide=([\w,-]+)/);
+      const m = location.hash.match(/^#pide=([\w,:-]+)/);
       if (!m) { caja.hidden = true; caja.replaceChildren(); $('.sobra')?.classList.remove('sobra'); return; }
-      const ids = [...new Set(m[1].split(','))].filter((x) => Object.hasOwn(T, x));
+      const ids = [...new Set(m[1].split(','))].filter((x) => { const [id, k = 1] = x.split(':'); return Object.hasOwn(T, id) && T[id][k - 1]; });
+      const de = (x) => { const [id, k = 1] = x.split(':'); return T[id][k - 1]; };
       const dibuja = () => {
         caja.hidden = !ids.length;
-        const h = document.createElement('h2'), ul = document.createElement('ul'), p = document.createElement('p'), s = suma(ids.map((x) => T[x]), false);
+        const h = document.createElement('h2'), ul = document.createElement('ul'), p = document.createElement('p'), s = suma(ids.map(de));
         h.textContent = 'Lo que has elegido'; h.tabIndex = -1;
         ids.forEach((id) => {
-          const f = T[id], li = document.createElement('li'), n = document.createElement('b'), pr = document.createElement('span'), x = document.createElement('button'), i = document.createElement('input');
-          n.textContent = f[0]; pr.textContent = (f[3] ? 'desde ' : '') + f[4];
-          x.type = 'button'; x.textContent = 'Quitar'; x.setAttribute('aria-label', `Quitar ${f[0]}`);
+          const f = de(id), li = document.createElement('li'), n = document.createElement('b'), pr = document.createElement('span'), x = document.createElement('button'), i = document.createElement('input');
+          n.textContent = titulo(f); pr.textContent = (f[3] ? 'desde ' : '') + f[4];
+          x.type = 'button'; x.textContent = 'Quitar'; x.setAttribute('aria-label', `Quitar ${titulo(f)}`);
           x.addEventListener('click', () => { ids.splice(ids.indexOf(id), 1); dibuja(); ($('button', caja) || $('#mensaje')).focus(); });
           /* Oculta y marcada: así entra en el mensaje como cualquier otra opción */
-          i.type = 'checkbox'; i.name = 'servicio'; i.checked = true; i.hidden = true; i.value = `${f[0]} (${pr.textContent})`;
+          i.type = 'checkbox'; i.name = 'servicio'; i.checked = true; i.hidden = true; i.value = `${titulo(f)} (${pr.textContent})`;
           li.append(n, pr, x, i); ul.append(li);
         });
-        p.textContent = `Total: ${s.total}${s.total === 'gratis' ? '' : ', sin IVA'}${s.notas ? `, ${s.notas}` : ''}.`;
+        p.textContent = `Total: ${s.total}${s.iva ? ` sin IVA (${s.iva})` : ''}${s.notas ? `, ${s.notas}` : ''}.`;
         caja.replaceChildren(h, ul, p);
         $('.opciones').closest('fieldset').classList.toggle('sobra', !!ids.length);
       };

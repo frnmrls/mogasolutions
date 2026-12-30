@@ -2,21 +2,21 @@
 T: Diseño de páginas web en Seseña y sur de Madrid
 D: Diseñamos páginas web a medida para negocios: de una landing para una campaña a webs con una página por servicio. Rápidas, seguras y listas para Google.
 H: Páginas web que se entienden a la primera y te traen llamadas
-L: Diseñamos y programamos webs a medida para negocios, desde una sola página hasta una web con todos tus servicios. Escribimos los textos contigo, la preparamos para Google y la entregamos a tu nombre, con el dominio y el código incluidos.
+L: Diseñamos y programamos webs a medida para negocios, desde una sola página hasta una web con todos tus servicios. La preparamos para Google y te la entregamos con su código y con el dominio a tu nombre.
 C: Una web con tu forma de hablar y de trabajar. Quien entra entiende qué haces, se fía y sabe cómo llamarte.
 I: Diseño propio :: Dibujamos tu web desde cero a partir de tu negocio. Ves el diseño antes de que se programe una sola línea y lo corriges cuando todavía es fácil.
-I: Textos escritos contigo :: Tú nos cuentas cómo trabajas y nosotros lo ponemos por escrito. Es la parte que más se atasca en una web, así que no te dejamos solo con ella.
+I: Textos, si los necesitas :: Puedes traerlos tú. Si se te atascan, los escribimos a partir de una llamada contigo. Es un extra con su propio precio.
 I: Versión para móvil :: Se diseña a la vez que la de ordenador. Botón de llamada a mano, letra legible y formularios que se rellenan con el pulgar.
 I: Base de SEO :: Títulos, direcciones limpias, datos estructurados, mapa del sitio y alta en Google Search Console. Cada servicio importante tiene su propia página.
 I: Carga rápida :: Imágenes a su tamaño, tipografías propias y nada de código que no se use. Medimos la velocidad antes de entregar y te damos el resultado.
 I: Formularios que llegan :: Probamos cada envío, filtramos el correo basura y te avisamos donde lo vayas a ver: correo o WhatsApp.
 I: Seguridad de serie :: Certificado, cabeceras de seguridad, copias y accesos con doble factor. Lo revisa un ingeniero de seguridad.
-I: Textos legales y cookies :: Dejamos montadas las páginas de aviso legal, privacidad y cookies. El contenido jurídico lo valida tu asesor si tu actividad lo necesita.
+I: Textos legales y cookies :: Dejamos montadas las páginas de aviso legal, privacidad y cookies. El texto lo pones tú o tu asesor.
 V: Qué tipo de web te hace falta
 v: Landing page :: Una sola página con un objetivo: que reserven, llamen o compren. Va bien para campañas, lanzamientos, eventos y negocios con un único servicio. :: 7 días
 v: Web de empresa :: Inicio, una página por servicio, quiénes sois y contacto. Es la que mejor funciona en Google, porque cada servicio compite por su propia búsqueda. :: 15 días
-v: Rediseño :: Ya tienes web y se ha quedado vieja. Conservamos lo que Google valora, redirigimos las direcciones antiguas y cambiamos lo demás. :: 3 a 5 semanas
-v: Web con funciones :: Reservas, zona de clientes, varios idiomas, buscador de productos o calculadora de precios. :: Desde 5 semanas
+v: Rediseño :: Ya tienes web y se ha quedado vieja. Conservamos lo que Google valora, redirigimos las direcciones antiguas y cambiamos lo demás. Hasta 5 páginas cuesta lo mismo que una web nueva. :: 15 días
+v: Web con funciones :: Zona de clientes, buscador de productos o calculadora de precios. Se presupuesta según lo que tenga que hacer. :: Desde 5 semanas
 P: Te escuchamos :: Media hora para saber qué vendes, a quién y qué preguntan tus clientes antes de decidirse.
 P: Estructura y textos :: Decidimos qué páginas hacen falta y qué dice cada una. Aquí se gana o se pierde una web.
 P: Diseño :: Ves la portada y una página interior. Corriges, y cuando te convence seguimos con el resto.
@@ -28,7 +28,7 @@ E: Las funciones: reservas, pagos, zona privada, idiomas
 E: Las conexiones con otros programas que ya uses
 N: Necesitas estar en internet mañana y con el menor gasto posible. Una ficha de Google bien rellena te sirve mientras tanto, y podemos empezar por ahí.
 N: Solo quieres vender productos. En ese caso lo tuyo es una tienda online.
-Q: ¿Cuánto cuesta una página web? :: Una web de una página cuesta {p:Web de una página} y una de hasta 5 páginas, {p:Web de hasta 5 páginas}, sin IVA. También puedes pagarlas en cuotas de {p:Web de una página en cuota} o {p:Web de hasta 5 páginas en cuota}, y tras 12 cuotas son tuyas. Si necesitas reservas, idiomas o pagos, se suma aparte. Tras la primera conversación te damos un precio cerrado y por escrito, con lo que entra y lo que no.
+Q: ¿Cuánto cuesta una página web? :: Una web de una página cuesta {p:Web de una página}. Una de hasta 5 páginas, {p:Web de hasta 5 páginas}. Los textos, las fotos, el dominio y el alojamiento van aparte. Si pides más páginas, reservas u otro idioma, se suma y lo sabes antes de empezar.
 Q: ¿Qué diferencia hay entre una landing y una web completa? :: La landing es una sola página pensada para una acción concreta, como reservar una clase. La web completa reparte cada servicio en su propia página, y por eso puede aparecer en muchas más búsquedas. Si empiezas con una landing, se puede ampliar después sin tirar nada.
 Q: Ya tengo web. ¿Hay que hacerla de cero? :: No siempre. Primero la revisamos: si la base es buena, sale mejor arreglarla. Si es lenta, insegura o no se puede tocar sin romperla, te diremos que compensa rehacerla y por qué.
 Q: ¿Puedo cambiar yo los textos y las fotos? :: Sí, si lo quieres. Te dejamos un panel sencillo para las partes que cambian a menudo, como precios, horarios, trabajos o noticias. Si prefieres no tocar nada, nos escribes y lo hacemos nosotros.
@@ -41,7 +41,7 @@ R: seo, mantenimiento-web, google-maps
 T: Tiendas online en Seseña y sur de Madrid
 D: Creamos tiendas online con pago con tarjeta y Bizum, envíos, stock y panel de pedidos. A medida, con WooCommerce o con Shopify, según lo que te convenga.
 H: Una tienda online que cobra, descuenta stock y te avisa
-L: Montamos tu tienda online completa: catálogo, pagos con tarjeta y Bizum, envíos, devoluciones y panel de pedidos. Te ayudamos a elegir entre una tienda a medida, WooCommerce o Shopify según lo que vendas y cuánto quieras gestionar tú.
+L: Montamos tu tienda online completa: catálogo, pago con tarjeta, envíos y panel de pedidos. Te ayudamos a elegir entre una tienda a medida, WooCommerce o Shopify según lo que vendas y cuánto quieras gestionar tú.
 C: Tu catálogo abierto a todas horas. El pedido entra, se cobra, se descuenta del stock y sale con su etiqueta.
 I: Catálogo ordenado :: Categorías, tallas, colores, filtros y buscador. Preparamos la importación si ya tienes los productos en una hoja de cálculo.
 I: Pagos :: Tarjeta, Bizum, PayPal y transferencia, con la pasarela de tu banco o con Stripe. El dinero va directo a tu cuenta, sin pasar por nosotros.
@@ -72,7 +72,8 @@ Q: ¿Os quedáis una comisión por venta? :: Nosotros no. La única comisión es
 Q: ¿Qué necesito para vender por internet legalmente? :: Estar dado de alta en la actividad, mostrar tus datos, precios con impuestos, gastos de envío y condiciones de devolución. Las ventas a particulares tienen, con excepciones, catorce días de desistimiento. Dejamos las páginas preparadas y tu gestoría confirma tu caso.
 Q: ¿Se puede conectar con la tienda física? :: En muchos casos sí. Si tu TPV o tu programa de almacén permite conexión, sincronizamos stock y precios para no vender dos veces la misma pieza.
 Q: ¿Podéis pasar mi tienda actual a otra plataforma? :: Sí. Movemos productos, clientes y pedidos, y redirigimos cada dirección antigua para no perder lo ganado en Google.
-Q: ¿Quién contesta si falla un pago un sábado? :: Con el plan de mantenimiento tenemos vigilada la tienda y acordamos por escrito el horario de atención y el tiempo de respuesta.
+Q: ¿Quién contesta si falla un pago un sábado? :: Con el mantenimiento con seguridad salta un aviso si la tienda se cae, y lo miramos en horario de trabajo. No ofrecemos guardias de 24 horas.
+Q: ¿Cuánto cuesta una tienda online? :: Hasta 30 productos, {p:Tienda online}, con las fotos y los textos que envías, pago con tarjeta, una zona de envío y una sesión para aprender a usarla. Las tiendas con reglas propias o conexiones se presupuestan.
 R: wordpress, google-maps, automatizaciones
 
 # wordpress | WordPress | webs | wordpress
@@ -87,13 +88,13 @@ I: Pocos complementos :: Cada plugin es código de otra persona dentro de tu web
 I: Accesos ordenados :: Un usuario por persona, con los permisos justos y doble factor. Se acabó el usuario «admin» compartido.
 I: Arreglo de webs lentas :: Medimos qué pesa, limpiamos la base de datos, tratamos las imágenes y ajustamos la caché.
 I: Limpieza tras un ataque :: Sacamos el código malicioso, cerramos la puerta por la que entraron y pedimos a Google que retire el aviso.
-I: Traslados :: Cambiamos la web de alojamiento o de dominio sin cortes ni pérdida de posiciones.
+I: Traslados :: Cambiamos la web de alojamiento o de dominio. Se hace por horas y con copia previa.
 I: Formación :: Una sesión grabada con tu propia web para que recuerdes cómo se hace cada cosa.
 V: Qué hacemos con WordPress
 v: Web nueva :: Quieres publicar a menudo y tocar la web tú mismo sin depender de nadie. :: 15 días
 v: Puesta a punto :: Va lenta, sale un error o nadie la ha actualizado en dos años. :: 3 a 7 días
 v: Rescate :: Redirige a páginas raras, Google avisa de peligro o no puedes entrar. :: Según el daño
-v: Rediseño :: La base sirve y solo quieres otra imagen. :: 2 a 4 semanas
+v: Rediseño :: La base sirve y solo quieres otra imagen. Hasta 5 páginas cuesta lo mismo que una web nueva. :: 15 días
 P: Copia de todo :: Antes de tocar nada guardamos una copia completa fuera de tu alojamiento.
 P: Revisión :: Miramos versiones, plugins, usuarios, velocidad y restos de código sospechoso.
 P: Trabajo en una copia :: Los cambios se hacen en una web de pruebas. La tuya sigue funcionando.
@@ -114,35 +115,33 @@ R: mantenimiento-web, ciberseguridad, paginas-web
 
 # mantenimiento-web | Mantenimiento web | webs | mantenimiento
 T: Mantenimiento web y WordPress
-D: Mantenimiento de páginas web y WordPress: actualizaciones, copias probadas, vigilancia, cambios y un informe mensual que se entiende. Sin permanencia.
+D: Mantenimiento de páginas web y WordPress desde {s:Mantenimiento básico}: copias, actualizaciones y cambios. Con seguridad, también avisos y búsqueda de fallos. Sin permanencia.
 H: Mantenimiento web: alguien pendiente de que todo siga en pie
-L: Nos ocupamos de las actualizaciones, las copias de seguridad, la vigilancia y los cambios de tu web, la hayamos hecho nosotros o no. Cada mes recibes un informe corto con lo que se ha hecho y lo que conviene hacer.
-C: Actualizaciones, copias, vigilancia y cambios. Cada mes te contamos en una página qué hemos hecho.
+L: Nos ocupamos de las copias, las actualizaciones y los cambios de tu web, la hayamos hecho nosotros o no. Hay dos cuotas: la básica y otra que añade seguridad. Puedes dejarlo cuando quieras.
+C: Copias, actualizaciones y cambios cada mes. Y con seguridad, si la quieres, también avisos y búsqueda de fallos.
 I: Actualizaciones probadas :: Primero en una copia, después en tu web. Así una actualización no te deja sin formulario un viernes por la tarde.
-I: Copias que se restauran :: Copia diaria guardada fuera de tu alojamiento. Cada cierto tiempo restauramos una de prueba, para saber que funciona el día que haga falta.
-I: Vigilancia continua :: Si la web se cae o caduca un certificado, salta un aviso y lo miramos.
-I: Cambios de contenido :: Nos escribes «cambia el horario de agosto» y está hecho. Cada plan incluye un tiempo mensual.
-I: Revisión de seguridad :: Usuarios, versiones y archivos modificados. Lo que no debería estar ahí, fuera.
-I: Control de velocidad :: Seguimos los tiempos de carga y avisamos si algo nuevo la está frenando.
-I: Dominio y certificado :: Controlamos las fechas para que no caduquen. El dominio sigue a tu nombre.
-I: Informe mensual :: Una página, sin gráficos de relleno: qué se ha hecho, qué ha pasado y qué recomendamos.
-P: Revisión de entrada :: Miramos en qué estado está la web y arreglamos lo urgente antes de empezar.
-P: Puesta en orden :: Copias, accesos, vigilancia y lista de lo que hay instalado.
-P: Rutina :: Actualizaciones y revisiones en las fechas acordadas.
-P: Informe :: Te llega a principio de mes y puedes responder con cualquier duda.
-E: El tipo de web: presentación, WordPress o tienda
-E: El tiempo mensual de cambios que necesites
-E: La rapidez de respuesta que acordemos
-E: El estado en que esté al empezar
+I: Copias :: Guardadas fuera de tu alojamiento, para poder volver atrás si algo se rompe.
+I: Cambios de contenido :: Nos escribes «cambia el horario de agosto» y está hecho. Entra hasta media hora al mes.
+I: Avisos :: Con el plan de seguridad, salta un aviso si la web se cae o cambia sin motivo.
+I: Fallos conocidos :: Con el plan de seguridad, cada mes buscamos si lo que tienes instalado tiene un fallo publicado.
+I: Contraseñas filtradas :: Con el plan de seguridad, te avisamos si aparecen cuentas de tu dominio en una filtración conocida.
+P: Revisión de entrada :: Si la web no es nuestra, hacemos antes la revisión de seguridad para saber qué nos encontramos.
+P: Puesta en orden :: Copias, accesos y lista de lo que hay instalado.
+P: Rutina :: Actualizaciones y cambios cada mes.
+P: Si algo falla :: Te avisamos, te decimos qué ha pasado y qué cuesta arreglarlo si no entra en la cuota.
+E: Si eliges el plan básico o el de seguridad
+E: Los cambios que pasen de media hora al mes, que van por horas
+E: El estado en que esté la web al empezar
 N: Tu web es una página fija, sin gestor de contenidos ni formularios. Te bastará con una revisión al año.
 N: Tienes equipo técnico propio. Puede que solo necesites una auditoría de vez en cuando.
-Q: ¿Hay permanencia? :: No. El plan se renueva cada mes y puedes dejarlo cuando quieras. Al irte te entregamos la última copia y los accesos.
-Q: ¿Mantenéis webs que no habéis hecho vosotros? :: Sí. Empezamos con una revisión de entrada para saber qué nos encontramos.
-Q: ¿Qué pasa si no hago mantenimiento? :: Puede no pasar nada durante meses. El riesgo crece con cada actualización pendiente, sobre todo en WordPress, y el arreglo después de un ataque cuesta bastante más que mantenerla.
-Q: ¿Qué cambios entran en la cuota? :: Textos, fotos, horarios, precios, un banner o una noticia. Una página nueva o una función nueva se presupuesta aparte, y te avisamos antes de hacerla.
-Q: ¿Cuánto tardáis en responder? :: Depende del plan y queda por escrito. Una caída completa siempre pasa por delante de un cambio de texto.
-Q: ¿El alojamiento va incluido? :: Podemos incluirlo o trabajar con el que ya tengas. Si lo contratas con nosotros, sigues teniendo acceso y puedes llevártelo.
-R: wordpress, ciberseguridad, dominios-correo-hosting
+Q: ¿Cuál de los dos planes necesito? :: El básico, {p:Mantenimiento básico}, si tu web solo te presenta. El de seguridad, {p:Mantenimiento con seguridad}, si es un WordPress con varios complementos, guarda datos de clientes o vendes con ella.
+Q: ¿Hay permanencia? :: No. Puedes dejarlo cuando quieras. Al irte te entregamos la última copia y los accesos. Solo las webs pagadas en cuotas tienen compromiso de 12 meses.
+Q: ¿Mantenéis webs que no habéis hecho vosotros? :: Sí. Antes hace falta la revisión de seguridad, {p:Revisión de seguridad web}, para saber en qué estado está.
+Q: ¿Qué cambios entran en la cuota? :: Textos, fotos, horarios o precios, hasta media hora al mes. Los minutos no se acumulan. Lo que pase de ahí va por horas, {p:Hora de trabajo}, y te avisamos antes.
+Q: ¿Vigiláis la web las 24 horas? :: Los avisos automáticos funcionan todo el día. Las personas los atendemos en horario de trabajo.
+Q: ¿Qué pasa si no hago mantenimiento? :: Puede no pasar nada durante meses. El riesgo crece con cada actualización pendiente, sobre todo en WordPress. Limpiar una web hackeada cuesta {p:Limpieza de web hackeada}.
+Q: ¿El alojamiento va incluido? :: No, salvo en las webs que pagas en cuotas. Trabajamos con el que ya tengas.
+R: wordpress, seguridad-web, dominios-correo-hosting
 
 # diseno-de-marca | Logotipo y marca | webs | marca
 T: Diseño de logotipo y marca para negocios
@@ -161,7 +160,7 @@ v: Marca nueva :: Abres un negocio o nunca has tenido imagen propia. :: 2 a 4 se
 v: Puesta al día :: Tu logotipo tiene valor pero se ve antiguo o solo existe en un archivo borroso. :: 1 a 2 semanas
 v: Piezas sueltas :: La marca está bien y te faltan un catálogo, una carta o un cartel. :: Según la pieza
 P: Contexto :: Vemos tu negocio, tu competencia cercana y dónde se va a ver la marca.
-P: Caminos :: Te enseñamos pocas propuestas, trabajadas y puestas en situación: en tu puerta, en tu factura.
+P: Caminos :: Te enseñamos dos propuestas, puestas en situación: en tu puerta y en tu factura.
 P: Afinado :: Elegida una, la pulimos contigo.
 P: Entrega :: Archivos vectoriales, versiones para web y guía.
 E: Si es marca nueva o puesta al día
@@ -170,39 +169,33 @@ E: Si hay que rotular local o vehículos
 N: Tienes un logotipo que la gente reconoce y solo te aburre a ti. Cambiarlo cuesta dinero en rótulos y reconocimiento.
 Q: ¿Los archivos son míos? :: Sí, incluidos los vectoriales. Una vez pagado, puedes usarlo donde quieras y dárselo a otro diseñador.
 Q: ¿Registráis la marca? :: El registro se hace en la Oficina Española de Patentes y Marcas. Hacemos una búsqueda previa de parecidos evidentes y te explicamos el trámite. Para casos con riesgo te recomendamos un agente de la propiedad industrial.
-Q: ¿Cuántas propuestas veré? :: Pocas y pensadas. Enseñar diez variaciones de lo mismo solo retrasa la decisión.
-Q: ¿Imprimís las tarjetas y los rótulos? :: Preparamos los archivos y podemos hablar con tu imprenta o proponerte una. La factura de imprenta va aparte.
+Q: ¿Cuántas propuestas veré? :: Dos, trabajadas y con dos rondas de cambios. Enseñar diez variaciones de lo mismo solo retrasa la decisión.
+Q: ¿Imprimís las tarjetas y los rótulos? :: No. Te damos los archivos listos y puedes llevarlos a la imprenta que quieras. Las tarjetas, los carteles o el rótulo se diseñan por horas o con presupuesto.
 Q: ¿Puedo pedir la marca junto con la web? :: Sí, y suele salir mejor, porque la web nace ya con la imagen definitiva.
 R: paginas-web, google-maps, tiendas-online
 
-# dominios-correo-hosting | Dominio, correo y alojamiento | webs | dominio
-T: Dominio, correo de empresa y alojamiento web
-D: Registramos tu dominio a tu nombre, montamos el correo de empresa y elegimos el alojamiento. También rescatamos correos que caen en spam.
-H: Tu dominio, tu correo y tu alojamiento, a tu nombre y en orden
-L: Registramos el dominio a tu nombre, montamos el correo de tu empresa y dejamos la web en un alojamiento adecuado. Si tus correos acaban en spam o no sabes quién tiene las claves, lo aclaramos y lo arreglamos.
+# dominios-correo-hosting | Dominio y correo | webs | dominio
+T: Dominio y correo de empresa para negocios
+D: Registramos tu dominio a tu nombre y configuramos hasta 5 cuentas de correo de empresa por {s:Dominio y correo profesional}. Con las claves en tu poder.
+H: Tu dominio y tu correo, a tu nombre y en orden
+L: Registramos el dominio a tu nombre y montamos el correo de tu empresa. Si tus correos acaban en spam o no sabes quién tiene las claves, lo aclaramos y te decimos qué cuesta arreglarlo.
 C: El dominio a tu nombre, el correo de tu empresa funcionando y las claves en tu poder.
 I: Registro del dominio :: Buscamos uno disponible y lo ponemos a tu nombre o al de tu empresa, con renovación automática.
 I: Correo de empresa :: Cuentas del tipo hola@tunegocio.es con Google Workspace, Microsoft 365 o un correo más económico.
-I: Que no caiga en spam :: Configuramos SPF, DKIM y DMARC, los tres registros que demuestran que un correo es tuyo de verdad.
-I: Traslado de correos :: Pasamos los mensajes, contactos y calendarios de las cuentas antiguas sin perder nada por el camino.
-I: Alojamiento adecuado :: No pagas por un servidor si tu web cabe en un alojamiento sencillo, ni al revés.
-I: Certificado y copias :: Conexión segura renovada de forma automática y copia fuera del proveedor.
-I: Inventario de accesos :: Un documento con qué tienes contratado, dónde, cuánto cuesta y cuándo se renueva.
-V: Lo que más nos encontramos
-v: Empezar bien :: Vas a abrir y necesitas dominio, correo y web coordinados. :: 1 a 3 días
-v: Ordenar :: Hay tres proveedores, nadie sabe las claves y se paga por cosas que no se usan. :: Alrededor de 1 semana
-v: Recuperar :: El dominio está a nombre de otra persona o empresa. :: Depende de su titular
+I: Que nadie se haga pasar por ti :: Con el correo protegido configuramos SPF, DKIM y DMARC, los tres registros que demuestran que un correo es tuyo de verdad. También ayudan a no caer en spam.
+I: Correos antiguos :: Pasar mensajes, contactos y calendarios de las cuentas viejas se hace por horas, según lo que haya.
 P: Inventario :: Averiguamos qué hay contratado y a nombre de quién.
 P: Plan :: Te decimos qué se queda, qué se cambia y qué se puede dejar de pagar.
 P: Cambio sin cortes :: Preparamos lo nuevo antes de apagar lo antiguo, en horas de poco movimiento.
-P: Entrega :: Accesos, documento y una explicación de diez minutos.
-E: Cuántas cuentas de correo hay que montar o mover
-E: Si hay que recuperar accesos perdidos
-E: Las cuotas de dominio, correo y alojamiento, que pagas directamente al proveedor
+P: Entrega :: Accesos y una explicación de diez minutos.
+E: Cuántas cuentas de correo hay que montar
+E: Si hay que recuperar accesos perdidos o mover correos antiguos
+E: Las cuotas del dominio y del correo, que pagas directamente al proveedor
 N: Ya tienes todo a tu nombre y funciona. No lo toques.
-Q: ¿Cuánto cuesta un dominio? :: Los .es y .com suelen costar entre diez y veinte euros al año, según el registrador. Se paga cada año y siempre debe estar a tu nombre.
-Q: ¿Por qué mis correos llegan a spam? :: Lo más habitual es que falten los registros SPF, DKIM o DMARC, o que se envíe desde un servidor con mala fama. Se comprueba en unos minutos.
+Q: ¿Cuánto cuesta un dominio? :: Los .es y .com suelen costar entre diez y veinte euros al año, según el registrador. Se paga cada año, aparte de nuestro trabajo, y siempre debe estar a tu nombre.
+Q: ¿Por qué mis correos llegan a spam? :: Lo más habitual es que falten los registros SPF, DKIM o DMARC, o que se envíe desde un servidor con mala fama. En el chequeo gratuito te decimos si es tu caso.
 Q: Mi dominio está a nombre de quien me hizo la web. ¿Se puede recuperar? :: Lo normal es pedir el cambio de titular o el código de traslado, y la mayoría lo da. Si se niega, hay procedimientos de reclamación según el tipo de dominio. Te ayudamos a reunir lo necesario.
 Q: ¿Google Workspace o Microsoft 365? :: Si trabajáis con Excel y Word a diario, Microsoft. Si vivís en Gmail y compartís documentos, Google. Los dos valen, y cambiar después es posible pero pesado.
 Q: ¿Puedo seguir usando Gmail con mi dominio? :: Sí. Con Google Workspace ves la misma pantalla de Gmail y tus clientes ven tu dominio.
-R: servicio-tecnico, mantenimiento-web, paginas-web
+R: seguridad-empresa, paginas-web, servicio-tecnico
+

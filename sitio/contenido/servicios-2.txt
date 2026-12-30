@@ -2,7 +2,7 @@
 T: SEO local en Seseña, La Sagra y sur de Madrid
 D: Posicionamiento en Google para negocios de Seseña, La Sagra y el sur de Madrid: técnica, contenidos y SEO local, con informe mensual.
 H: Que te encuentren cuando buscan justo lo que haces
-L: Trabajamos el posicionamiento de tu web en Google: la parte técnica, las páginas que faltan y las búsquedas de tu zona. Cada mes ves qué se ha hecho y cuántas llamadas, formularios y visitas ha traído.
+L: Trabajamos el posicionamiento de tu web en Google: la parte técnica, las páginas que faltan y las búsquedas de tu zona. Cada mes recibes un informe sencillo con lo que se ha hecho y lo que ha cambiado.
 C: Tu web, preparada para las búsquedas de tu zona, y un informe que habla de llamadas y no de siglas.
 I: Estudio de búsquedas :: Qué escribe la gente cuando necesita lo tuyo, en qué pueblos y con cuánta competencia. De ahí sale el plan.
 I: SEO técnico :: Velocidad, errores de rastreo, páginas duplicadas, datos estructurados y versión móvil.
@@ -13,9 +13,9 @@ I: Asistentes de IA :: Estructuramos la información para que buscadores y asist
 I: Medición :: Llamadas, formularios, clics en «cómo llegar» y posición por búsqueda y municipio.
 I: Informe mensual :: Lo hecho, lo que ha cambiado y lo siguiente. Media página.
 V: Por dónde empezar
-v: Auditoría SEO :: Quieres saber qué falla antes de gastar. Te llevas una lista ordenada por importancia que puede aplicar cualquiera. :: 1 a 2 semanas
+v: Revisión completa de tu web :: Quieres saber qué falla antes de gastar. Te llevas una lista ordenada por importancia que puede aplicar cualquiera. :: 1 semana
 v: SEO local :: Tus clientes están a menos de media hora y buscas llamadas, visitas o citas. :: Mes a mes
-v: SEO completo :: Vendes en toda España o compites en un sector duro y hace falta contenido constante. :: Mes a mes
+v: SEO local con artículos :: Además de cuidar la ficha y la web, quieres responder a lo que preguntan tus clientes. Dos artículos al mes. :: Mes a mes
 P: Foto de salida :: Apuntamos dónde estás hoy en cada búsqueda, para poder comparar sin trampas.
 P: Arreglos técnicos :: Lo primero es que Google pueda leer la web sin tropezar.
 P: Páginas y ficha :: Creamos o mejoramos las que más negocio pueden traer.
@@ -31,7 +31,8 @@ Q: ¿Garantizáis el primer puesto? :: No, y nadie puede hacerlo: el orden lo de
 Q: ¿Qué diferencia hay entre SEO y SEO local? :: El SEO local se centra en las búsquedas con intención de cercanía, como «fontanero en Valdemoro» o «dentista cerca de mí». Ahí pesan mucho la ficha de Google, las reseñas y la distancia.
 Q: ¿Sirve hacer una página por cada pueblo? :: Sirve si trabajas allí y tienes algo propio que contar de cada sitio. Copiar la misma página cambiando el nombre no aporta nada y Google puede tratarlo como contenido de baja calidad.
 Q: ¿Hay permanencia? :: No. Te pedimos paciencia, que es distinto. Todo lo que se hace en tu web se queda en tu web.
-Q: ¿Hacéis también anuncios en Google? :: Podemos montar y medir una campaña si encaja con tu plan. El gasto en anuncios lo pagas tú directamente a Google.
+Q: ¿Hacéis también anuncios en Google? :: No entran en el SEO local. Si crees que te hacen falta, lo hablamos y te damos un presupuesto aparte.
+Q: ¿Cuánto cuesta el SEO local? :: {p:SEO local}, sin permanencia. Cada mes entran dos publicaciones en tu ficha, las respuestas a las reseñas, una mejora en tu web y un informe.
 R: google-maps, paginas-web, automatizaciones
 
 # google-maps | Google Maps y reseñas | google | maps
@@ -43,17 +44,17 @@ C: La ficha del mapa completa y una forma fácil de pedir reseñas a tus cliente
 I: Alta y verificación :: Si no tienes ficha, la creamos. Si la tiene otra persona o hay duplicadas, lo resolvemos con Google.
 I: Categorías y servicios :: Es lo que más influye en para qué búsquedas apareces, y lo que más se rellena a la ligera.
 I: Zona de trabajo :: Si vas a casa del cliente, configuramos la zona sin publicar tu domicilio.
-I: Fotos :: Fachada, interior, equipo y trabajos, con el tamaño y el orden correctos.
+I: Fotos :: Elegimos entre las que nos envías y las subimos con el tamaño y el orden correctos.
 I: Sistema de reseñas :: Enlace corto, código QR para el mostrador y un mensaje que puedes mandar al terminar cada trabajo.
-I: Respuestas :: Contestamos las que tengas pendientes y te dejamos modelos para seguir, también para las malas.
-I: Medición :: Llamadas, rutas y visitas a la web desde la ficha, mes a mes.
+I: Respuestas :: Te dejamos modelos para contestar, también a las malas. Si prefieres que contestemos nosotros, entra en el SEO local.
+I: Medición :: Te enseñamos dónde ver las llamadas, las rutas y las visitas que llegan desde la ficha.
 V: Cómo lo prefieres
 v: Puesta a punto :: Una vez y la llevas tú. Incluye una guía de una página. :: 3 a 5 días
 v: Gestión mensual :: Publicaciones, fotos, respuestas y seguimiento. Va dentro del SEO local. :: Mes a mes
 P: Revisión :: Comparamos tu ficha con las que salen por encima.
 P: Ajuste :: Completamos y corregimos todo lo que se puede tocar.
 P: Reseñas :: Te damos el enlace, el cartel con QR y el mensaje.
-P: Repaso :: Al mes miramos los números contigo.
+P: Entrega :: Te explicamos cómo mantenerla en diez minutos.
 E: Si la ficha existe y está a tu nombre
 E: Cuántos locales tienes
 E: Si quieres gestión mensual o solo la puesta a punto
@@ -68,9 +69,9 @@ R: seo, paginas-web, diseno-de-marca
 
 # software-a-medida | Software a medida | software | medida
 T: Desarrollo de software a medida para empresas
-D: Programas y aplicaciones web a medida para pymes: órdenes de trabajo, reservas, almacén, presupuestos o paneles internos. Por fases, con el código a tu nombre.
+D: Programas y aplicaciones web a medida para pymes: órdenes de trabajo, reservas, almacén o presupuestos. Por fases, con el código a tu nombre.
 H: El programa que tu negocio lleva años haciendo en Excel
-L: Desarrollamos aplicaciones web a medida para empresas que ya no caben en una hoja de cálculo: órdenes de trabajo, presupuestos, almacén, reservas o paneles internos. Empezamos por la parte que más tiempo os quita y crecemos desde ahí.
+L: Desarrollamos aplicaciones web a medida para empresas que ya no caben en una hoja de cálculo: órdenes de trabajo, presupuestos, almacén o reservas. Empezamos por la parte que más tiempo os quita y crecemos desde ahí.
 C: El programa se adapta a cómo trabajáis. Solo lleva lo que usáis cada día.
 I: Análisis en tu sitio :: Nos sentamos con quien hace el trabajo. Lo que cuenta la dirección y lo que pasa en el taller no siempre coincide.
 I: Primera versión útil :: Una parte pequeña que ya ahorra tiempo, en uso real, antes de seguir invirtiendo.
@@ -84,7 +85,6 @@ V: Lo que más nos piden
 v: Órdenes y partes :: Talleres, instaladores, reformas, mantenimiento. Del aviso a la factura sin copiar datos. :: 5 a 10 semanas
 v: Presupuestos :: Tarifas con muchas combinaciones que hoy solo sabe calcular una persona. :: 4 a 8 semanas
 v: Almacén y pedidos :: Entradas, salidas, trazabilidad y avisos de mínimos. :: 6 a 12 semanas
-v: Panel interno :: Datos de varios programas en una pantalla para decidir sin pedir informes. :: 3 a 6 semanas
 P: Vemos cómo trabajáis :: Un día con el equipo suele valer más que diez reuniones.
 P: Boceto que se puede tocar :: Probáis las pantallas antes de que exista el programa.
 P: Fases cortas :: Cada dos semanas hay algo nuevo que usar y opinar.
@@ -96,46 +96,43 @@ E: El estado de los datos que ya tenéis
 E: Lo que debe pasar cuando algo falla: sin cobertura, duplicados, cambios a la vez
 N: Existe un programa que hace el ochenta por ciento de lo que necesitas por una cuota razonable. Úsalo, y si acaso te conectamos el resto.
 N: Todavía no tenéis claro el proceso. Un programa no ordena un desorden, solo lo hace más rápido.
-Q: ¿Cuánto cuesta un software a medida? :: Una herramienta para resolver un proceso, {p:Software a medida} sin IVA. Una herramienta para una tarea concreta es un proyecto pequeño; un sistema para toda la empresa, no. Por eso lo partimos en fases con precio cerrado cada una, y puedes parar al final de cualquiera con algo que funciona.
+Q: ¿Cuánto cuesta un software a medida? :: Una herramienta web para una tarea concreta, con hasta 3 pantallas, {p:Programa a medida}. Un programa para llevar tus clientes, {p:Programa a medida/2}. Sube con más pantallas, permisos o datos que importar. Un sistema para toda la empresa es otra cosa, por eso lo partimos en fases con precio cerrado cada una, y puedes parar al final de cualquiera con algo que funciona.
 Q: ¿De quién es el código? :: Tuyo, una vez pagado. Te lo entregamos en un repositorio con su documentación.
 Q: ¿Y si dejáis de estar disponibles? :: Usamos tecnologías comunes y dejamos todo documentado para que otro profesional pueda seguir. Es una pregunta que deberías hacer a cualquier proveedor.
 Q: ¿Tenemos que dejar de usar Excel? :: No de golpe. Muchas veces lo primero es que Excel siga ahí y el programa recoja lo importante. Cuando el equipo se fía, se deja solo.
 Q: ¿Cumplirá con la factura verificable (VeriFactu)? :: Si el programa emite facturas, tiene que cumplir el reglamento de sistemas de facturación. Lo más sensato para una pyme es conectar tu software con un programa de facturación ya adaptado, y es lo que solemos proponer.
 Q: ¿Funciona sin internet? :: Se puede preparar para trabajar sin cobertura y sincronizar después. Se decide al principio, porque cambia bastante el desarrollo.
-R: crm-erp, aplicaciones-moviles, automatizaciones
+R: crm, aplicaciones-moviles, automatizaciones
 
-# crm-erp | CRM y ERP | software | crm
-T: CRM y ERP para pymes, a medida o adaptados
-D: CRM para no perder presupuestos y ERP para llevar pedidos, stock y facturas juntos. Lo hacemos a medida o adaptamos uno que ya exista, según te convenga.
-H: Clientes, pedidos y facturas en un solo sitio
-L: Montamos el CRM o el ERP de tu empresa: seguimiento de clientes y presupuestos, pedidos, stock, compras y facturación conectados. Si un programa estándar te sirve, lo adaptamos; si no, lo hacemos a medida.
-C: Clientes, presupuestos, pedidos y stock en un solo sitio, con el siguiente paso siempre apuntado.
-I: Ficha de cliente completa :: Llamadas, correos, presupuestos, facturas y notas en orden de fecha. Quien coge el teléfono sabe de qué va.
+# crm | CRM: clientes y presupuestos | software | crm
+T: CRM para pymes: clientes y presupuestos en orden
+D: Un programa para llevar tus clientes y presupuestos, con el siguiente paso siempre apuntado. A medida desde {s:Programa a medida/2}, o adaptado de uno del mercado.
+H: Que ningún presupuesto se quede sin llamar
+L: Montamos el programa donde llevas tus clientes: quién es cada uno, qué presupuesto tiene y cuándo toca llamarle. Si uno del mercado te sirve, lo adaptamos por horas. Si no, lo hacemos a medida.
+C: Clientes y presupuestos en un solo sitio, con el siguiente paso siempre apuntado.
+I: Ficha de cliente completa :: Llamadas, correos, presupuestos y notas en orden de fecha. Quien coge el teléfono sabe de qué va.
 I: Seguimiento de presupuestos :: Cada uno con su estado y la fecha del próximo contacto. Se acabó el «se me pasó llamarle».
-I: Pedidos y compras :: Del pedido del cliente al del proveedor sin escribirlo dos veces.
-I: Stock real :: Entradas, salidas, reservas y mínimos por almacén.
-I: Facturación conectada :: Con tu programa de facturación o el de tu gestoría.
-I: Avisos :: Cobros vencidos, contratos que renuevan, material que se acaba.
-I: Informes que se usan :: Ventas por cliente, margen por trabajo y presupuestos ganados. Tres pantallas, no treinta.
+I: Avisos :: Presupuestos sin respuesta, contratos que renuevan y clientes que llevan meses sin comprar.
+I: Permisos :: Cada persona ve lo suyo, y queda apuntado quién cambió qué.
+I: Tus datos actuales :: Pasamos la hoja de clientes que ya tienes, con los duplicados resueltos.
+I: Conexiones :: Con tu correo, tu calendario o tu programa de facturas, si lo permiten.
 V: Qué te conviene
-v: CRM estándar adaptado :: Tu forma de vender es bastante común. Configuramos uno del mercado y formamos al equipo. :: 2 a 4 semanas
-v: CRM a medida :: Vendes de una manera que ningún CRM entiende, o pagas por muchas funciones que no usas. :: 5 a 10 semanas
-v: ERP modular :: Quieres pedidos, almacén y facturas juntos. Se construye por módulos y se activa uno cada vez. :: Desde 3 meses
+v: Uno del mercado :: Tu forma de vender es bastante común. Lo configuramos por horas y formamos al equipo. :: 1 a 3 semanas
+v: Uno a medida :: Vendes de una manera que ninguno entiende, o pagas por muchas funciones que no usas. :: 5 a 10 semanas
 P: Recorrido de un cliente :: Seguimos un caso real desde que llama hasta que paga.
-P: Estándar o a medida :: Te enseñamos las dos cuentas a tres años.
-P: Primer módulo :: Empezamos por donde se pierde más dinero.
-P: Datos y formación :: Pasamos clientes e histórico, y formamos por puestos.
-E: Cuántas personas lo van a usar
-E: Los módulos: ventas, compras, almacén, facturación
-E: Las conexiones con contabilidad, tienda o banco
-E: El histórico que haya que traer
+P: Del mercado o a medida :: Te enseñamos las dos cuentas a tres años.
+P: Primera versión :: Empezamos por el seguimiento de presupuestos, que es donde se pierde más dinero.
+P: Datos y formación :: Pasamos los clientes y enseñamos a usarlo a quien lo va a usar.
+E: Cuántas personas lo van a usar y con qué permisos
+E: Las conexiones con otros programas
+E: Los datos que haya que traer
 N: Sois dos personas y una lista de veinte clientes. Una hoja compartida bien hecha os basta hoy.
-Q: ¿Qué diferencia hay entre un CRM y un ERP? :: El CRM se ocupa de la relación con el cliente: contactos, presupuestos y seguimiento. El ERP lleva la operación: pedidos, compras, stock y facturas. Muchas pymes empiezan por lo primero.
-Q: ¿Trabajáis con Odoo, HubSpot o Holded? :: Sí, podemos configurarlos, conectarlos y añadirles lo que les falte. Si uno te sirve casi tal cual, te lo diremos antes de proponer nada a medida.
-Q: ¿El equipo lo usará de verdad? :: Es el mayor riesgo de cualquier CRM. Por eso empezamos con pocas pantallas, pedimos solo los datos necesarios y corregimos con lo que nos dice quien lo usa.
+N: Quieres llevar también almacén, compras y contabilidad. Para eso hay programas de gestión completos en el mercado, y te saldrán mejor que uno a medida.
+Q: ¿Cuánto cuesta un CRM a medida? :: {p:Programa a medida/2}. Sube con más pantallas, permisos o datos que importar, y tienes el precio final por escrito antes de empezar.
+Q: ¿Trabajáis con HubSpot o Holded? :: Sí, podemos configurarlos y conectarlos por horas. Si uno te sirve casi tal cual, te lo diremos antes de proponer nada a medida.
+Q: ¿El equipo lo usará de verdad? :: Es el mayor riesgo. Por eso empezamos con pocas pantallas, pedimos solo los datos necesarios y corregimos con lo que nos dice quien lo usa.
 Q: ¿Puedo ver los datos desde el móvil? :: Sí, con los permisos que decidas para cada persona.
 Q: ¿Qué pasa con mis datos si lo dejo? :: Te los exportamos en un formato que se pueda abrir en otro programa.
-Q: ¿Cumple con protección de datos? :: Lo diseñamos con permisos, registro de accesos y borrado de datos, y te dejamos firmado el contrato de encargado de tratamiento. Las obligaciones de tu empresa las confirma tu asesor.
 R: software-a-medida, automatizaciones, transformacion-digital
 
 # aplicaciones-moviles | Aplicaciones móviles | software | app
@@ -166,7 +163,7 @@ E: Si funciona sin conexión
 E: El panel de gestión y las conexiones con otros programas
 E: Pagos dentro de la app, mapas, mensajería
 N: Quieres una app porque la tiene la competencia. Si tus clientes la abrirían dos veces al año, es mejor una buena web.
-Q: ¿Cuánto cuesta hacer una app? :: Una aplicación sencilla para Android e iPhone, {p:Aplicación móvil} sin IVA. Es más que una web porque hay que diseñar, programar, probar en muchos móviles y mantenerla. Una versión pequeña con lo esencial permite empezar con una inversión controlada y ampliar cuando la gente la use.
+Q: ¿Cuánto cuesta hacer una app? :: Una aplicación sencilla para Android e iPhone, {p:Aplicación móvil}. Es más que una web porque hay que diseñar, programar, probar en muchos móviles y mantenerla. Una versión pequeña con lo esencial permite empezar con una inversión controlada y ampliar cuando la gente la use.
 Q: ¿Qué cobran Apple y Google? :: Apple cobra una cuota anual de 99 dólares por la cuenta de desarrollador y Google un pago único de 25. Si vendes contenido digital dentro de la app, además se quedan una comisión.
 Q: ¿La app será mía? :: Sí. Las cuentas de las tiendas se crean a tu nombre y el código es tuyo cuando está pagado.
 Q: ¿Cuánto tarda en publicarse? :: La revisión de las tiendas suele resolverse en pocos días, aunque pueden pedir cambios. Lo contamos en el calendario.
@@ -202,6 +199,7 @@ E: Las conexiones con otros servicios
 E: Los requisitos legales del sector
 E: Si necesita aplicación móvil
 N: Aún no has hablado con ningún posible cliente. Hazlo antes de programar nada; te ayudamos a preparar las preguntas.
+Q: ¿Cuánto cuesta una primera versión? :: {p:Producto online}. Incluye una función principal, registro de usuarios, un plan de pago y un panel básico. Cada función nueva suma, y el alojamiento, las comisiones y el mantenimiento van aparte.
 Q: ¿Qué es un SaaS? :: Un programa que se usa por internet y se paga por suscripción, sin instalar nada. Un programa de facturación online o una herramienta de reservas por cuota mensual son SaaS.
 Q: ¿Firmáis confidencialidad? :: Sí, antes de que nos cuentes los detalles si lo prefieres.
 Q: ¿Pedís una parte de la empresa? :: No. Cobramos por el trabajo y el producto es tuyo.

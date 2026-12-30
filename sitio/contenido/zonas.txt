@@ -76,7 +76,7 @@ L: Hacemos webs, tiendas online y SEO local para negocios de Valdemoro. Es una c
 X: Mucha oferta para la misma búsqueda :: Cuando alguien busca dentista o academia de inglés en Valdemoro le salen quince. Mira tres. Trabajamos para que estés entre esos tres y, sobre todo, para que al entrar encuentre lo que decide: precios orientativos, quién atiende, fotos reales y cita sin llamar.
 X: El centro y los barrios nuevos :: No busca igual quien vive cerca de la plaza que quien vive en El Restón. Nombramos barrios, aparcamiento y transporte porque la gente los usa para decidir, y Google también.
 S: seo :: Con tanta competencia, una página por servicio y constancia con las reseñas son lo que marca distancia.
-S: centralitas-voz :: Clínicas y academias pierden llamadas en hora punta. Se recogen y se convierten en cita.
+S: inteligencia-artificial :: Clínicas y academias contestan lo mismo todo el día. Un asistente lo resuelve por WhatsApp y apunta la cita.
 S: paginas-web :: Con cita online y equipo presentado con nombre y cara.
 Q: ¿Desde dónde trabajáis? :: Desde Seseña, el municipio vecino. Podemos reunirnos en tu negocio.
 Q: ¿Cuánto cuesta salir el primero en Valdemoro? :: Nadie puede venderte el primer puesto. Podemos decirte, mirando tu sector, cuánto trabajo hace falta para estar entre los que se ven.
@@ -118,7 +118,7 @@ L: Hacemos webs, programas a medida y automatizaciones para empresas y comercios
 X: Empresas de servicio con técnicos en la calle :: Instaladores, mantenimiento, transporte, reformas. El trabajo se hace fuera y los papeles se quedan en la furgoneta. Una aplicación de partes en el móvil acorta el tiempo entre terminar un trabajo y cobrarlo.
 X: Una web que explique de verdad lo que haces :: Si vendes a empresas, tu cliente llega recomendado y entra en la web para confirmar. Tiene que encontrar sectores, trabajos, capacidad y contacto directo.
 S: aplicaciones-moviles :: Partes, fotos y firma desde el móvil, también sin cobertura.
-S: crm-erp :: Presupuestos con seguimiento, para que ninguno se quede sin llamar.
+S: crm :: Presupuestos con seguimiento, para que ninguno se quede sin llamar.
 S: paginas-web :: Web de empresa con una página por servicio y por sector.
 Q: ¿Podéis trabajar con el programa que ya tenemos? :: Primero miramos si permite conexión. Si la permite, evitamos cambiarlo.
 Q: ¿Hacéis proyectos pequeños para comercios de Pinto? :: Sí. Una página bien hecha y la ficha de Google son un buen comienzo.

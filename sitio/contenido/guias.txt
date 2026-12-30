@@ -13,6 +13,8 @@ El número de páginas importa menos de lo que parece. Diez páginas que compart
 Se paga una vez el diseño, la programación y la puesta en marcha. Se paga cada año el dominio, que suele costar entre diez y veinte euros. Se paga cada mes o cada año el alojamiento, el correo de empresa y, si lo quieres, el mantenimiento. Pide que el presupuesto separe las dos columnas.
 ## Cuidado con la cuota eterna
 Hay ofertas con poca entrada y una cuota mensual. Pueden estar bien, siempre que sepas cuánto suman en tres años y qué te queda si dejas de pagar. Si la respuesta es «nada», estás alquilando la web, no comprándola.
+## Lo que cobramos nosotros
+Una web de una página, {p:Web de una página}. Una de hasta 5 páginas, {p:Web de hasta 5 páginas}. En los dos casos van aparte los textos, las fotos, el dominio y el alojamiento. En la página de precios está todo, con lo que entra y lo que no.
 ## Seis preguntas antes de firmar
 - ¿El dominio estará a mi nombre?
 - ¿Qué pasa con la web si cambio de proveedor?

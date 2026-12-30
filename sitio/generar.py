@@ -39,38 +39,82 @@ def ancla_de(t):
 
 GRUPOS, TARIFA = {}, {}
 IMPORTE = re.compile(r'(\d[\d.]*) €')
-for l in (AQUI / 'tarifa.txt').read_text().split('\n## ')[1:]:
-    cab, *filas = l.strip().split('\n')
-    gid, gnom = [x.strip() for x in cab.split('|')]
-    GRUPOS[gid] = dict(id=gid, nombre=gnom, filas=[])
-    for f in filas:
-        n, inc, precio, tipo, slugs, *lleva = [x.strip() for x in f.split('|')]
-        assert tipo in ('desde', 'cerrado') and n not in TARIFA, f
-        uno_, mes = 0, 0
-        for m in IMPORTE.finditer(precio):
-            v, resto = int(m[1].replace('.', '')), precio[m.end():]
-            if resto.startswith('/mes'): mes += v
-            elif not resto.startswith('/hora'): uno_ += v * (4 if resto.startswith('/equipo') else 1)
-        TARIFA[n] = dict(id=ancla_de(n), n=n, inc=inc, precio=precio, desde=tipo == 'desde', slugs=[x.strip() for x in slugs.split(',')], lleva=lleva[0] if lleva else '', uno=uno_, mes=mes, g=gid)
-        GRUPOS[gid]['filas'].append(TARIFA[n])
+
+
+def euros(n):
+    e, d = f'{n:.2f}'.split('.')
+    return re.sub(r'\B(?=(\d{3})+$)', '.', e) + ('' if d == '00' else ',' + d) + ' €'
+
+
+def iva(t):
+    """El mismo importe con IVA: «190 € y 29 €/mes» → «229,90 € y 35,09 €/mes»."""
+    return IMPORTE.sub(lambda m: euros(int(m[1].replace('.', '')) * 121 / 100), t)
+
+
+def con_iva(t):
+    """Añade el precio con IVA detrás de cada importe de una frase."""
+    return re.sub(r'\d[\d.]* €(/\w+)?', lambda m: f'{m[0]} ({iva(IMPORTE.search(m[0])[0])} con IVA)', t)
+
+
+def lee_tarifa(txt):
+    for l in txt.split('\n## ')[1:]:
+        cab, *fichas = re.split(r'\n# ', l.strip())
+        gid, gnom = [x.strip() for x in cab.split('|')]
+        GRUPOS[gid] = dict(id=gid, nombre=gnom, filas=[])
+        for f in fichas:
+            n, *ls = f.strip().split('\n')
+            assert n not in TARIFA, n
+            d = {}
+            for x in ls:
+                k, _, v = x.partition(': '); d.setdefault(k, []).append(v.strip())
+            ops = []
+            for v in d['precio']:
+                tipo, precio, *et = [x.strip() for x in v.split('|')]
+                assert tipo in ('desde', 'cerrado', 'mes') and (precio == 'Gratis' or IMPORTE.search(precio)), v
+                o = dict(tipo=tipo, precio=precio, et=et[0] if et else '', uno=0, mes=0)
+                for m in IMPORTE.finditer(precio):
+                    c, resto = int(m[1].replace('.', '')), precio[m.end():]
+                    if resto.startswith('/mes'): o['mes'] += c
+                    elif not resto.startswith('/hora'): o['uno'] += c * (4 if resto.startswith('/equipo') else 1)
+                ops.append(o)
+            TARIFA[n] = dict(id=ancla_de(n), n=n, ops=ops, hace=d['hace'][0], fuera=d['fuera'][0], slugs=[x.strip() for x in d['en'][0].split(',')], lleva=d.get('lleva', [''])[0], g=gid)
+            GRUPOS[gid]['filas'].append(TARIFA[n])
+
+
+def ficha(n):
+    """Por su nombre o por cómo empieza, si no hay otra igual."""
+    if n in TARIFA: return TARIFA[n]
+    v = [i for k, i in TARIFA.items() if k.startswith(n)]
+    assert len(v) == 1, n
+    return v[0]
+
+
+lee_tarifa((AQUI / 'tarifa.txt').read_text())
 for i in TARIFA.values():
     suma = 0
     for x in i['lleva'].split(' + ') if i['lleva'] else []:
         k, _, n = x.rpartition(' x ')
-        suma += int(k or 1) * (TARIFA[n]['uno'] + TARIFA[n]['mes'])
+        o = ficha(n)['ops'][0]
+        suma += int(k or 1) * (o['uno'] + o['mes'])
     i['suelto'] = suma
 PACKS = GRUPOS.pop('packs')['filas']
 SEG = [g for g in GRUPOS if g.startswith('seg-')]
 CUANTOS = {'seguridad': sum(len(GRUPOS[g]['filas']) for g in SEG), 'todo': sum(len(g['filas']) for g in GRUPOS.values())}
 
 
+def precio_txt(o):
+    return ('desde ' if o['tipo'] == 'desde' else '') + o['precio'] + (f' ({iva(o["precio"])} con IVA)' if '€' in o['precio'] else '')
+
+
 def con_precios(t):
-    """Cambia {p:Servicio} por su precio y {n:todo} por el número de servicios."""
+    """{p:Servicio} y {s:Servicio}, precio con y sin IVA; {t:Servicio}, total de las 12 cuotas; {n:todo}, número de servicios."""
     def pon(m):
-        i = TARIFA[m[1]]
-        x = ('desde ' if i['desde'] else '') + i['precio']
+        n, _, k = m[2].partition('/')
+        o = ficha(n)['ops'][int(k or 1) - 1]
+        if m[1] == 't': return con_iva(euros(o['mes'] * 12))
+        x = precio_txt(o) if m[1] == 'p' else ('desde ' if o['tipo'] == 'desde' else '') + o['precio']
         return x[0].upper() + x[1:] if re.search(r'(^|[.?:] )$', t[:m.start()]) else x
-    return re.sub(r'\{n:(\w+)\}', lambda m: str(CUANTOS[m[1]]), re.sub(r'\{p:([^}]+)\}', pon, t))
+    return re.sub(r'\{n:(\w+)\}', lambda m: str(CUANTOS[m[1]]), re.sub(r'\{([pst]):([^}]+)\}', pon, t))
 
 
 # ---------- Contenido ----------
@@ -173,6 +217,7 @@ NAV = [('Quiénes somos', 'quienes-somos/'), ('Cómo trabajamos', 'como-trabajam
 def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, indexar=True, og=None, extra_body='', fichero=None, prioridad=.7):
     p = Pag(ruta)
     if callable(cuerpo): cuerpo = cuerpo(p)
+    cuerpo = re.sub(r'(\d) €', '\\1\u00a0€', cuerpo)
     url = f'{BASE}/{ruta}'
     og = og or (ruta.strip('/').replace('/', '-') or 'inicio')
     t = titulo if 'MOGA' in titulo else f'{titulo} | MOGA'
