@@ -172,7 +172,7 @@
     catch { getSelection().selectAllChildren($('pre', hecho)); aviso.textContent = 'Mensaje seleccionado: cópialo con Ctrl+C o ⌘C.'; }
   });
   function marcar() {
-    const c = location.hash.length > 1 && $(`input[data-s="${CSS.escape(location.hash.slice(1))}"]`, form);
+    const c = location.hash.length > 1 && $$('input[data-s]', form).find((x) => x.dataset.s.split(' ').includes(decodeURIComponent(location.hash.slice(1))));
     if (c) c.checked = true;
   }
   addEventListener('hashchange', marcar);

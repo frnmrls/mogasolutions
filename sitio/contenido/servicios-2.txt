@@ -4,6 +4,10 @@ D: Posicionamiento en Google para negocios de Seseña, La Sagra y el sur de Madr
 H: Que te encuentren cuando buscan justo lo que haces
 L: Trabajamos el posicionamiento de tu web en Google: la parte técnica, las páginas que faltan y las búsquedas de tu zona. Cada mes recibes un informe sencillo con lo que se ha hecho y lo que ha cambiado.
 C: Tu web, preparada para las búsquedas de tu zona, y un informe que habla de llamadas y no de siglas.
+G: Las mejoras hechas en tu web
+G: Un informe sencillo cada mes
+F: Google entiende mejor qué ofreces y dónde
+F: Ves cada mes qué se ha hecho y qué ha cambiado
 I: Estudio de búsquedas :: Qué escribe la gente cuando necesita lo tuyo, en qué pueblos y con cuánta competencia. De ahí sale el plan.
 I: SEO técnico :: Velocidad, errores de rastreo, páginas duplicadas, datos estructurados y versión móvil.
 I: Páginas que faltan :: Una por servicio y una por zona donde de verdad trabajes, con contenido propio en cada una.
@@ -41,6 +45,10 @@ D: Ponemos a punto tu ficha de Google: categorías, servicios, fotos, horarios y
 H: Tu ficha de Google, completa, cuidada y con reseñas de verdad
 L: Preparamos tu ficha de Google para que salgas en el mapa cuando te buscan cerca. Ajustamos categorías, servicios, zonas, fotos y horarios, y montamos una forma sencilla de pedir reseñas a tus clientes.
 C: La ficha del mapa completa y una forma fácil de pedir reseñas a tus clientes.
+G: La ficha completa
+G: Un enlace para pedir reseñas
+F: Tus datos son correctos en Google
+F: Ves las búsquedas, visitas y llamadas que registra la ficha
 I: Alta y verificación :: Si no tienes ficha, la creamos. Si la tiene otra persona o hay duplicadas, lo resolvemos con Google.
 I: Categorías y servicios :: Es lo que más influye en para qué búsquedas apareces, y lo que más se rellena a la ligera.
 I: Zona de trabajo :: Si vas a casa del cliente, configuramos la zona sin publicar tu domicilio.
@@ -73,6 +81,11 @@ D: Programas y aplicaciones web a medida para pymes: órdenes de trabajo, reserv
 H: El programa que tu negocio lleva años haciendo en Excel
 L: Desarrollamos aplicaciones web a medida para empresas que ya no caben en una hoja de cálculo: órdenes de trabajo, presupuestos, almacén o reservas. Empezamos por la parte que más tiempo os quita y crecemos desde ahí.
 C: El programa se adapta a cómo trabajáis. Solo lleva lo que usáis cada día.
+G: El programa en marcha
+G: Tus datos dentro
+G: Una sesión con tu equipo
+F: Todos trabajan con la misma información
+F: Sabes en qué punto está cada encargo
 I: Análisis en tu sitio :: Nos sentamos con quien hace el trabajo. Lo que cuenta la dirección y lo que pasa en el taller no siempre coincide.
 I: Primera versión útil :: Una parte pequeña que ya ahorra tiempo, en uso real, antes de seguir invirtiendo.
 I: Usuarios y permisos :: Cada persona ve y toca lo suyo. Queda registrado quién cambió qué.
@@ -110,6 +123,11 @@ D: Un programa para llevar tus clientes y presupuestos, con el siguiente paso si
 H: Que ningún presupuesto se quede sin llamar
 L: Montamos el programa donde llevas tus clientes: quién es cada uno, qué presupuesto tiene y cuándo toca llamarle. Si uno del mercado te sirve, lo adaptamos por horas. Si no, lo hacemos a medida.
 C: Clientes y presupuestos en un solo sitio, con el siguiente paso siempre apuntado.
+G: El programa en marcha
+G: Tus clientes dentro
+G: Una sesión con tu equipo
+F: Todos trabajan con la misma información
+F: Sabes a quién toca llamar hoy
 I: Ficha de cliente completa :: Llamadas, correos, presupuestos y notas en orden de fecha. Quien coge el teléfono sabe de qué va.
 I: Seguimiento de presupuestos :: Cada uno con su estado y la fecha del próximo contacto. Se acabó el «se me pasó llamarle».
 I: Avisos :: Presupuestos sin respuesta, contratos que renuevan y clientes que llevan meses sin comprar.
@@ -141,6 +159,11 @@ D: Desarrollamos aplicaciones para iPhone y Android: para tus clientes o para tu
 H: Aplicaciones móviles para tus clientes o para tu equipo en la calle
 L: Diseñamos y programamos aplicaciones para iPhone y Android, las publicamos en App Store y Google Play y las mantenemos. Antes de empezar te decimos si de verdad necesitas una app o si una web que se instala en el móvil te resuelve lo mismo por menos.
 C: Aplicaciones para iPhone y Android, desde el diseño hasta la publicación en las tiendas.
+G: La aplicación publicada
+G: Las cuentas a tu nombre
+G: El código
+F: Funciona en Android e iPhone
+F: La función acordada está probada antes de publicar
 I: Diseño de cada pantalla :: Un prototipo que puedes tocar en tu propio móvil antes de programar.
 I: Una base para los dos sistemas :: Compartimos el código entre iPhone y Android siempre que se pueda, para no pagar dos aplicaciones.
 I: Funciones del teléfono :: Cámara, ubicación, avisos, huella, firma en pantalla y lector de códigos.
@@ -177,6 +200,11 @@ D: Convertimos tu idea en una aplicación por suscripción: registro, planes, co
 H: Tu idea de producto, convertida en algo que se puede vender
 L: Diseñamos y programamos aplicaciones por suscripción, desde el primer boceto hasta los cobros recurrentes. Empezamos por una versión pequeña que resuelva un solo problema y se pueda enseñar a clientes reales cuanto antes.
 C: Diseñamos y programamos tu aplicación por suscripción, empezando por una versión que ya se pueda vender.
+G: Una primera versión con registro y cobro
+G: Un panel para llevar a tus clientes
+G: El código
+F: Puedes enseñarla y cobrarla
+F: Decides lo siguiente con clientes reales delante
 I: Definición del producto :: Qué hace la primera versión y, sobre todo, qué se queda fuera.
 I: Diseño de la experiencia :: Registro, primer uso, panel y ajustes. Que alguien nuevo llegue solo a lo que le interesa.
 I: Suscripciones y cobros :: Planes, pruebas gratuitas, cupones, impagos y facturas, con Stripe o similar.

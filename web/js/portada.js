@@ -114,21 +114,3 @@
   document.fonts.ready.then(rehacer);
   rehacer();
 })();
-
-/* ---------- La foto que acompaña a cada problema ---------- */
-(() => {
-  const fotos = [...document.querySelectorAll('.pasa .fotos i')], filas = [...document.querySelectorAll('.pasa li')];
-  if (!fotos.length) return;
-  const caja = fotos[0].parentElement;
-  new IntersectionObserver((es, o) => { if (es.some((e) => e.isIntersecting)) { caja.classList.add('cerca'); o.disconnect(); } }, { rootMargin: '1200px' }).observe(caja);
-  const pon = (i) => fotos.forEach((f, j) => f.classList.toggle('on', j === i % fotos.length));
-  const mira = () => {
-    const linea = innerHeight * (innerWidth <= 860 ? 0.68 : 0.5);
-    let mejor = 0, d = Infinity;
-    filas.forEach((l, i) => { const b = l.getBoundingClientRect(), e = Math.abs(b.top + b.height / 2 - linea); if (e < d) { d = e; mejor = i; } });
-    pon(mejor);
-  };
-  filas.forEach((l, i) => l.addEventListener('pointerenter', () => pon(i)));
-  addEventListener('scroll', mira, { passive: true });
-  mira();
-})();

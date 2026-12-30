@@ -88,7 +88,7 @@ def lee_tarifa(txt):
                 o['mes'] *= k; o['alta'] = d.get('alta', [''])[0]
                 if o['alta']: o['uno'] += int(IMPORTE.search(o['alta'])[1].replace('.', '')) * k
                 ops.append(o)
-            TARIFA[n] = dict(id=ancla_de(n), n=n, ops=ops, hace=d['hace'][0], fuera=d['fuera'][0], slugs=[x.strip() for x in d['en'][0].split(',')], lleva=d.get('lleva', [''])[0], g=gid)
+            TARIFA[n] = dict(id=ancla_de(n), n=n, ops=ops, hace=d['hace'][0], fuera=d['fuera'][0], slugs=[x.strip() for x in d['en'][0].split(',')], lleva=d.get('lleva', [''])[0], g=gid, mas='mas' in d, grupo=d.get('grupo', [''])[0])
             GRUPOS[gid]['filas'].append(TARIFA[n])
 
 
@@ -109,8 +109,7 @@ for i in TARIFA.values():
         suma += int(k or 1) * (o['uno'] + o['mes'])
     i['suelto'] = suma
 PACKS = GRUPOS.pop('packs')['filas']
-SEG = [g for g in GRUPOS if g.startswith('seg-')]
-CUANTOS = {'seguridad': sum(len(GRUPOS[g]['filas']) for g in SEG), 'todo': sum(len(g['filas']) for g in GRUPOS.values())}
+CUANTOS = {'todo': sum(len(g['filas']) for g in GRUPOS.values())}
 
 
 def precio_txt(o):
@@ -152,7 +151,15 @@ for f in ('servicios-1.txt', 'servicios-2.txt', 'servicios-3.txt', 'servicios-4.
         d = campos(l)
         SERVICIOS[slug] = dict(slug=slug, nombre=nombre, fam=fam, mock=mock, d=d, corto=uno(d, 'C'))
 SERVICIOS['servicio-tecnico'] = SERVICIOS.pop('servicio-tecnico')  # al final de su grupo
-DE = {f: [s for s in SERVICIOS.values() if s['fam'] == f] for f, _, _ in FAMILIAS}
+
+# Las necesidades ordenan el menú, la portada, la página de servicios y el formulario
+NECESIDADES = []
+for (nid, corto, titulo, foto), l in bloques('necesidades.txt'):
+    d = campos(l)
+    lista = lambda k: [SERVICIOS[x.strip()] for x in d.get(k, [['']])[0][0].split(',') if x.strip()]
+    NECESIDADES.append(dict(id=nid, corto=corto, titulo=titulo, foto=foto, lead=uno(d, 'L'), senales=[x[0] for x in d['S']], empieza=ficha(d['M'][0][0]), porque=d['M'][0][1], suyos=lista('P'), otros=lista('O')))
+NEC = {s['slug']: n for n in NECESIDADES for s in n['suyos'] + n['otros']}
+assert set(NEC) == set(SERVICIOS), set(SERVICIOS) - set(NEC)
 
 ZONAS = {}
 for (slug, nombre, prov, via), l in bloques('zonas.txt'):
@@ -222,7 +229,7 @@ def persona():
     return d
 
 
-NAV = [('Quiénes somos', 'quienes-somos/'), ('Cómo trabajamos', 'como-trabajamos/'), ('Precios', 'precios/'), ('Zonas', 'zonas/'), ('Guías', 'guias/')]
+NAV = [('Precios', 'precios/'), ('Cómo trabajamos', 'como-trabajamos/'), ('Quiénes somos', 'quienes-somos/')]
 
 
 def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, indexar=True, og=None, extra_body='', fichero=None, prioridad=.7):
@@ -237,7 +244,8 @@ def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, inde
     grafo = [{'@type': 'WebSite', '@id': ID('web'), 'url': BASE + '/', 'name': 'MOGA Solutions', 'inLanguage': 'es', 'publisher': {'@id': ID('negocio')}},
              negocio(ruta), *([persona()] if ruta == 'quienes-somos/' else []), {'@type': 'WebPage', '@id': url + '#pagina', 'url': url, 'name': t, 'description': desc, 'inLanguage': 'es', 'isPartOf': {'@id': ID('web')}, 'dateModified': HOY}, *ld]
     ac = lambda r: ' aria-current="page"' if ruta == r else ''
-    mega = ''.join(f'<div><b>{esc(n)}</b>' + ''.join(f'<a href="{p.a("servicios/" + s["slug"] + "/")}">{esc(s["nombre"])}</a>' for s in DE[f]) + '</div>' for f, n, _ in FAMILIAS)
+    serv = lambda s: f'<a href="{p.a("servicios/" + s["slug"] + "/")}">{esc(s["nombre"])}</a>'
+    mega = ''.join(f'<div><a class="m-n" href="{p.a("servicios/", n["id"])}">{esc(n["titulo"])}</a>{"".join(map(serv, n["suyos"]))}</div>' for n in NECESIDADES[:6]) + f'<p>¿Algo no funciona? {serv(SERVICIOS["servicio-tecnico"])}</p>'
     contacto = ''.join(x for x in (f'<a href="mailto:{C.CORREO}">{C.CORREO}</a>' if C.CORREO else '', f'<a href="https://wa.me/{C.WHATSAPP}">WhatsApp</a>' if C.WHATSAPP else '', f'<a href="tel:{C.TELEFONO.replace(" ", "")}">{C.TELEFONO}</a>' if C.TELEFONO else ''))
     vista = f'<meta name="claude:search" content="{esc(BUSCA)}">\n' if VISTA and ruta == '' else ''
     fin = f'''<!DOCTYPE html>
@@ -271,7 +279,7 @@ def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, inde
 </main>
 <footer><div class="gigante" aria-hidden="true">MOGA</div>
 <div class="pie"><div><b>MOGA Solutions</b><p>Webs, programas y seguridad para negocios. Desde Seseña, para La Sagra, el sur de Madrid y toda España.</p>{contacto}</div>
-<div><b>Servicios</b>{''.join(f'<a href="{p.a("servicios/", f)}">{n}</a>' for f, n, _ in FAMILIAS)}</div>
+<div><b>Servicios</b>{''.join(f'<a href="{p.a("servicios/", n["id"])}">{esc(n["corto"])}</a>' for n in NECESIDADES)}</div>
 <div class="p-zonas"><b>Zonas</b><div class="dos-c">{''.join(f'<a href="{p.a("zonas/" + z["slug"] + "/")}">{z["nombre"]}</a>' for z in ZONAS.values())}<a href="{p.a('zonas/')}">Ver el mapa</a></div></div>
 <div><b>MOGA</b><a href="{p.a('quienes-somos/')}">Quiénes somos</a><a href="{p.a('como-trabajamos/')}">Cómo trabajamos</a><a href="{p.a('precios/')}">Precios</a><a href="{p.a('preguntas/')}">Preguntas frecuentes</a><a href="{p.a('guias/')}">Guías</a><a href="{p.a('contacto/')}">Contacto</a></div></div>
 <div class="legal"><span>© {date.today().year} MOGA Solutions</span><a href="{p.a('aviso-legal/')}">Aviso legal</a><a href="{p.a('privacidad/')}">Privacidad</a><a href="{p.a('cookies/')}">Cookies</a></div></footer>
@@ -355,12 +363,9 @@ def final(p, h, texto, ancla='', foto=None):
     return f'''<section class="final t-{f.split('-')[0]}"><img src="{p.r(ancha(f))}" width="1600" height="1000" alt="" loading="lazy" decoding="async"><div><h2>{esc(h)}</h2><p>{esc(texto)}</p><a class="boton" href="{p.a('contacto/', ancla)}">Contar mi caso</a></div></section>'''
 
 
-AFINA = [r['slug'] for r in DE['seguridad'] if r['slug'] not in ('ciberseguridad', 'servicio-tecnico')]  # salen al marcar Ciberseguridad
-
-
 def formulario(p):
     """Dos pasos. Con WEB3FORMS vacío no se envía nada: enseña el mensaje para copiarlo."""
-    ops = ''.join(f'<label{" class=afina" if s["slug"] in AFINA else ""}><input type="checkbox" name="servicio" data-s="{s["slug"]}" value="{esc(s["nombre"])}"><span>{esc(s["nombre"])}</span></label>' for s in SERVICIOS.values())
+    ops = ''.join(f'<label><input type="checkbox" name="servicio" data-s="{" ".join([n["id"]] + [s["slug"] for s in n["suyos"] + n["otros"]])}" value="{esc(n["corto"])}"><span>{esc(n["corto"])}</span></label>' for n in NECESIDADES) + '<label><input type="checkbox" name="servicio" value="No lo tengo claro"><span>No lo tengo claro</span></label>'
     envio = f' action="https://api.web3forms.com/submit" method="post"' if C.WEB3FORMS else ''
     clave = f'<input type="hidden" name="access_key" value="{esc(C.WEB3FORMS)}"><input type="hidden" name="subject" value="Consulta desde la web de MOGA"><input type="hidden" name="from_name" value="Web de MOGA Solutions">' if C.WEB3FORMS else ''
     wa = f'<a class="enlace" href="https://wa.me/{C.WHATSAPP}">Prefiero WhatsApp</a>' if C.WHATSAPP else ''

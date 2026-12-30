@@ -8,7 +8,11 @@ el generador, también en las líneas «fuera».
   alta: puesta en marcha que se paga una vez, además de la cuota
   hace: qué se hace por ese precio
   fuera: qué no entra o qué lo sube
+  mas: sí, si en la página de precios va plegado en «También hacemos»
+  grupo: solo en los packs, la necesidad donde también se enseña
   lleva: solo en los packs, para calcular cuánto costaría por separado
+
+Los grupos son las necesidades de contenido/necesidades.txt.
 
 En los textos, {p:Servicio} se cambia por su precio con y sin IVA, {s:Servicio} por el precio sin IVA,
 y {p:Servicio/2} por el de su segunda opción.
@@ -16,41 +20,44 @@ y {p:Servicio/2} por el de su segunda opción.
 ## packs | Packs
 # Negocio local
 en: paginas-web
-precio: cerrado | 590 €
 hace: Web de hasta 5 páginas, ficha de Google y tres meses de mantenimiento básico
 fuera: Dominio y alojamiento
 lleva: Web de hasta 5 páginas + Ficha de Google + 3 x Mantenimiento básico
+precio: cerrado | 690 €
+grupo: web
 # Empieza seguro
 en: seguridad-empresa, ciberseguridad, defensa-proactiva
-precio: cerrado | 320 €
 hace: Correo protegido, cuentas blindadas para hasta 5 personas y copias de seguridad en hasta 3 equipos
 fuera: Licencias y espacio para las copias
 lleva: Correo protegido + Cuentas blindadas + Copias de seguridad probadas
+precio: cerrado | 350 €
+grupo: proteger
 # Equipo preparado
 en: formacion-phishing
-precio: cerrado | 450 €
 hace: Correo protegido, formación de 2 horas y un simulacro de correo falso para hasta 25 personas
 fuera: Más sesiones o campañas
 lleva: Correo protegido + Formación + Simulacro de correo falso
+precio: cerrado | 550 €
+grupo: proteger
 
-## webs | Webs y tiendas
+## web | Una web o una tienda
 # Web de una página
 en: paginas-web
-precio: cerrado | 290 € | Pago único
-precio: mes | 39 €/mes | En 12 cuotas
 hace: Diseño propio con hasta 6 apartados, versión móvil, formulario, WhatsApp y mapa. Dos rondas de cambios y un mes para corregir fallos
 fuera: Escribir los textos, hacer fotos, dominio y alojamiento. En cuotas, el alojamiento y el mantenimiento básico sí entran
+precio: cerrado | 350 € | Pago único
+precio: mes | 45 €/mes | En 12 cuotas
 # Web de hasta 5 páginas, nueva o rediseñada
 en: paginas-web, wordpress
-precio: cerrado | 490 € | Pago único
-precio: mes | 59 €/mes | En 12 cuotas
 hace: Lo mismo que la web de una página, con páginas propias para tus servicios y preparación básica para Google. Con WordPress si quieres editarla tú
 fuera: Escribir los textos, hacer fotos, dominio y alojamiento. Más de 5 páginas se presupuesta. En cuotas, el alojamiento y el mantenimiento básico sí entran
+precio: cerrado | 590 € | Pago único
+precio: mes | 69 €/mes | En 12 cuotas
 # Tienda online
 en: tiendas-online
-precio: cerrado | 890 €
 hace: Hasta 30 productos con las fotos y los textos que envías, pago con tarjeta, una zona de envío y una sesión para aprender a usarla
 fuera: Comisiones de pago, dominio y alojamiento. Cada 10 productos más, 60 €
+precio: cerrado | 990 €
 # Mantenimiento básico
 en: mantenimiento-web, wordpress
 precio: mes | 29 €/mes
@@ -61,55 +68,44 @@ en: mantenimiento-web, seguridad-web, wordpress
 precio: mes | 49 €/mes
 hace: Todo lo del mantenimiento básico, avisos si la web cae o cambia, búsqueda mensual de fallos conocidos y aviso si se filtran contraseñas de tu dominio
 fuera: Vigilancia por personas 24 horas y reparación de ataques anteriores al servicio
-# Dominio y correo profesional
-en: dominios-correo-hosting
-precio: cerrado | 60 €
-hace: Dominio a tu nombre y hasta 5 cuentas de correo configuradas
-fuera: La cuota anual del proveedor y mover correos antiguos
-# Revisión completa de tu web
-en: seo, paginas-web, wordpress
-precio: cerrado | 90 €
-hace: Informe con lo que falla en Google, velocidad y facilidad de uso, ordenado por importancia
-fuera: Hacer los arreglos y certificados legales de accesibilidad
-
-## extras | Extras para tu web
 # Citas o reservas online
 en: paginas-web
 precio: cerrado | 90 €
 hace: Un calendario con tus horarios y avisos por correo
 fuera: Cobro por adelantado, avisos por SMS y licencias, si hacen falta
+mas: sí
 # Carta QR o catálogo digital
 en: paginas-web, tiendas-online
 precio: cerrado | 90 €
 hace: Hasta 60 platos o productos y el código listo para imprimir
 fuera: Impresión, fotos y pedidos online
+mas: sí
 # Textos de la web
 en: paginas-web
 precio: cerrado | 90 €
 hace: Redacción de hasta 5 páginas a partir de una llamada contigo y una ronda de cambios
 fuera: Textos legales
+mas: sí
 # Web en otro idioma
 en: paginas-web
 precio: cerrado | 90 €
 hace: Traducción y montaje de hasta 5 páginas en un idioma
 fuera: Traducción jurada y tiendas
+mas: sí
+# Dominio y correo profesional
+en: dominios-correo-hosting
+precio: cerrado | 60 €
+hace: Dominio a tu nombre y hasta 5 cuentas de correo configuradas
+fuera: La cuota anual del proveedor y mover correos antiguos
+mas: sí
 # Logotipo y marca básica
 en: diseno-de-marca
 precio: cerrado | 150 €
 hace: Dos propuestas, dos rondas de cambios, colores, letras y archivos finales
 fuera: Registro de la marca, imprenta y rótulos
-# Asistente en la web
-en: inteligencia-artificial
-precio: cerrado | 190 € y 29 €/mes
-hace: Un chat que responde con tu información, hasta 300 conversaciones al mes, y una revisión mensual
-fuera: Citas, pagos y conexión con otros programas
-# Asistente en WhatsApp
-en: inteligencia-artificial
-precio: desde | 390 € y 39 €/mes
-hace: Responde preguntas, apunta citas en un calendario y pasa contigo cuando no sabe
-fuera: El consumo de mensajes. Sube si se conecta con otros programas
+mas: sí
 
-## google | Aparecer en Google
+## google | Que me encuentren en Google
 # Ficha de Google
 en: google-maps
 precio: cerrado | 90 €
@@ -125,8 +121,14 @@ en: seo
 precio: mes | 180 €/mes
 hace: Todo lo del SEO local y dos artículos al mes publicados en tu web
 fuera: Anuncios y garantía de una posición concreta
+# Revisión completa de tu web
+fuera: Hacer los arreglos y certificados legales de accesibilidad
+precio: cerrado | 120 €
+en: seo, seguridad-web, mantenimiento-web, paginas-web, wordpress
+hace: Informe con lo que falla en Google, velocidad, facilidad de uso y seguridad, ordenado por importancia
+mas: sí
 
-## software | Programas y automatización
+## trabajo | Menos trabajo a mano
 # Diagnóstico digital
 en: transformacion-digital
 precio: cerrado | 90 €
@@ -134,131 +136,41 @@ hace: Una hora contigo e informe con las tres mejoras que más tiempo ahorran. S
 fuera: Hacer las mejoras
 # Automatizar una tarea
 en: automatizaciones, transformacion-digital
-precio: desde | 190 €
 hace: Conectar dos programas para que una tarea se haga sola, con aviso si falla
 fuera: Licencias. Sube con más programas o pasos
+precio: desde | 240 €
+# Asistente en la web
+en: inteligencia-artificial
+precio: cerrado | 190 € y 29 €/mes
+hace: Un chat que responde con tu información, hasta 300 conversaciones al mes, y una revisión mensual
+fuera: Citas, pagos y conexión con otros programas
+# Asistente en WhatsApp
+en: inteligencia-artificial
+hace: Responde preguntas, apunta citas en un calendario y pasa contigo cuando no sabe
+fuera: El consumo de mensajes. Sube si se conecta con otros programas
+precio: desde | 490 € y 49 €/mes
+
+## programa | Un programa o una app
 # Programa a medida
 en: software-a-medida, crm
-precio: desde | 750 € | Una tarea concreta
-precio: desde | 1.200 € | Gestión de clientes
 hace: Una herramienta web para una tarea concreta, hasta 3 pantallas y un mes para corregir fallos
 fuera: Alojamiento. Sube con más pantallas, permisos o datos que importar
+precio: desde | 900 € | Una tarea concreta
+precio: desde | 1.500 € | Gestión de clientes
 # Aplicación móvil
 en: aplicaciones-moviles
-precio: desde | 2.900 €
 hace: Aplicación para Android e iPhone con una función principal, hasta 5 pantallas y publicación en las tiendas
 fuera: Cuentas de Apple y Google, alojamiento y mantenimiento. Sube con pagos o usuarios
+precio: desde | 3.900 €
+mas: sí
 # Producto online por suscripción (SaaS)
 en: saas
-precio: desde | 3.900 €
 hace: Primera versión con una función principal, registro de usuarios, un plan de pago y panel básico
 fuera: Alojamiento, comisiones y mantenimiento. Sube con cada función nueva
+precio: desde | 4.900 €
+mas: sí
 
-## soporte | Servicio técnico y horas sueltas
-# Hora de trabajo
-en: servicio-tecnico, mantenimiento-web
-precio: cerrado | 40 €/hora | Hora suelta
-precio: cerrado | 180 € | Bono de 5 horas
-hace: Ordenadores, redes, programas o cambios en tu web. A distancia o en tu local
-fuera: Piezas y licencias. Se avisa antes de pasar de una hora
-
-## seg-web | Para tu web
-# Chequeo gratuito
-en: seguridad-web, ciberseguridad
-precio: cerrado | Gratis
-hace: Miramos desde fuera tu web y tu correo, y te decimos los tres puntos más importantes
-fuera: Entrar en tus sistemas, pruebas de ataque e informe completo
-# Revisión de seguridad web
-en: seguridad-web, mantenimiento-web
-precio: cerrado | 90 €
-hace: Con tu acceso, comprobamos versiones, usuarios, copias y configuración. Recibes un informe con semáforo
-fuera: Arreglar lo encontrado
-# Refuerzo de WordPress
-en: seguridad-web, wordpress
-precio: cerrado | 150 €
-hace: Cortafuegos, doble verificación, copias fuera de la web, y limpieza de usuarios y complementos que sobran
-fuera: Webs ya hackeadas y licencias de pago
-# Limpieza de web hackeada
-en: seguridad-web, wordpress
-precio: cerrado | 190 €
-hace: Limpiamos un WordPress, cambiamos claves, pedimos a Google que quite el aviso y repetimos gratis si vuelve en 30 días
-fuera: Tiendas, que se presupuestan, y contenido perdido sin copia
-# Auditoría de seguridad web
-en: seguridad-web, ciberseguridad
-precio: cerrado | 240 €
-hace: Buscamos fallos en una web pública de hasta 10 páginas, los comprobamos a mano y te los explicamos en una reunión
-fuera: Arreglar los fallos y zonas con usuarios, que necesitan un pentesting
-
-## seg-negocio | Para tu negocio
-# Correo protegido
-en: seguridad-empresa, dominios-correo-hosting
-precio: cerrado | 120 €
-hace: Configuramos un dominio para dificultar que envíen correos en tu nombre y lo comprobamos al mes
-fuera: Más dominios y antivirus de correo
-# Cuentas blindadas
-en: seguridad-empresa
-precio: cerrado | 120 €
-hace: Doble verificación y gestor de contraseñas para hasta 5 personas, con explicación
-fuera: La licencia del gestor. Cada persona más, 15 €
-# Copias de seguridad probadas
-en: seguridad-empresa, servicio-tecnico
-precio: cerrado | 150 € | Puesta en marcha
-precio: cerrado | 150 € y 19 €/mes | Con seguimiento
-hace: Copias automáticas en hasta 3 equipos y una prueba real de recuperación. El seguimiento revisa cada mes y prueba cada tres
-fuera: El espacio donde se guardan
-# Oficina segura
-en: seguridad-empresa, servicio-tecnico
-precio: cerrado | 150 €
-hace: Una visita para revisar wifi, router y hasta 10 equipos, con informe
-fuera: Arreglos, equipos nuevos y cableado
-# Equipos protegidos
-en: seguridad-empresa, servicio-tecnico
-precio: cerrado | 25 €/equipo
-hace: Cifrado, bloqueo, actualizaciones y localización en portátiles o móviles. Mínimo 4 equipos
-fuera: Licencias y reparaciones
-# Revisión de Microsoft 365 o Google Workspace
-en: seguridad-empresa
-precio: cerrado | 240 €
-hace: Accesos, permisos, correo y archivos compartidos de hasta 10 usuarios, con informe
-fuera: Aplicar los cambios. Más usuarios se presupuesta
-# Normas y plan ante un ataque
-en: normas-seguridad, seguridad-empresa, ciberseguridad
-precio: cerrado | 190 €
-hace: Normas sencillas para tu equipo y dos páginas con qué hacer y a quién llamar
-fuera: Asesoría legal y atención durante el ataque
-
-## seg-equipo | Para tu equipo
-# Formación
-en: formacion-phishing
-precio: cerrado | 190 €
-hace: Una sesión de 2 horas para hasta 20 personas. Eliges tema: estafas y contraseñas, o uso seguro de la inteligencia artificial
-fuera: Título oficial
-# Simulacro de correo falso (phishing)
-en: formacion-phishing, ciberseguridad
-precio: cerrado | 240 € | Una campaña
-precio: cerrado | 590 €/año | Tres al año
-hace: Enviamos correos de prueba a hasta 25 personas con permiso de la empresa y te damos resultados sin nombres
-fuera: Recoger contraseñas. La formación va aparte
-
-## seg-software | Para software y nube
-# Pentesting (prueba de ataque autorizada)
-en: pentesting, saas, aplicaciones-moviles, ciberseguridad
-precio: desde | 690 € | Web o API pequeña
-precio: desde | 990 € | Con usuarios y roles, o aplicación móvil
-hace: Intentamos entrar como lo haría un atacante, con tu permiso firmado. Recibes informe, reunión y una comprobación después de corregir
-fuera: Arreglar los fallos. Sube con más pantallas, roles o conexiones
-# Revisión de código
-en: pentesting, software-a-medida
-precio: desde | 390 €
-hace: Buscamos fallos, claves a la vista y componentes inseguros en un proyecto de hasta 5.000 líneas, también si se creó con IA
-fuera: Arreglar los fallos. Sube con el tamaño
-# Revisión de AWS
-en: seguridad-nube-aws, ciberseguridad
-precio: cerrado | 390 €
-hace: Accesos, redes, datos expuestos y registros de una cuenta con hasta 10 servicios, con informe y reunión
-fuera: Aplicar cambios, 50 €/hora con presupuesto previo
-
-## seg-proactiva | Defensa proactiva
+## proteger | Proteger mi negocio
 # Prevención esencial
 en: defensa-proactiva
 precio: mes | 99 €/mes
@@ -271,6 +183,44 @@ precio: mes | 249 €/mes
 alta: 1.190 €
 hace: Todo lo de la esencial, registro central de actividad y protección contra fugas de datos, para un negocio de hasta 10 equipos. Hasta 3 horas al mes de investigación y una reunión cada tres meses
 fuera: Las licencias, que van a tu nombre, y la recuperación tras un ataque. Con más de 10 equipos se presupuesta
+# Correo protegido
+en: seguridad-empresa, dominios-correo-hosting
+hace: Configuramos un dominio para dificultar que envíen correos en tu nombre y lo comprobamos al mes
+fuera: Más dominios y antivirus de correo
+precio: cerrado | 150 €
+mas: sí
+# Cuentas blindadas
+en: seguridad-empresa
+precio: cerrado | 120 €
+hace: Doble verificación y gestor de contraseñas para hasta 5 personas, con explicación
+fuera: La licencia del gestor. Cada persona más, 15 €
+mas: sí
+# Copias de seguridad probadas
+en: seguridad-empresa, servicio-tecnico
+precio: cerrado | 150 € | Puesta en marcha
+precio: cerrado | 150 € y 19 €/mes | Con seguimiento
+hace: Copias automáticas en hasta 3 equipos y una prueba real de recuperación. El seguimiento revisa cada mes y prueba cada tres
+fuera: El espacio donde se guardan
+mas: sí
+# Formación
+en: formacion-phishing
+hace: Una sesión de 2 horas para hasta 20 personas. Eliges tema: estafas y contraseñas, o uso seguro de la inteligencia artificial
+fuera: Título oficial
+precio: cerrado | 240 €
+mas: sí
+# Simulacro de correo falso (phishing)
+en: formacion-phishing, ciberseguridad
+hace: Enviamos correos de prueba a hasta 25 personas con permiso de la empresa y te damos resultados sin nombres
+fuera: Recoger contraseñas. La formación va aparte
+precio: cerrado | 290 € | Una campaña
+precio: cerrado | 690 €/año | Tres al año
+mas: sí
+# Normas y plan ante un ataque
+en: normas-seguridad, seguridad-empresa, ciberseguridad
+precio: cerrado | 190 €
+hace: Normas sencillas para tu equipo y dos páginas con qué hacer y a quién llamar
+fuera: Asesoría legal y atención durante el ataque
+mas: sí
 # Escudo para tu web (WAF)
 en: defensa-proactiva, seguridad-web
 precio: mes | 25 €/mes | Una web
@@ -278,12 +228,14 @@ precio: mes | 59 €/mes | Una tienda online
 alta: 150 €
 hace: Un filtro delante de la web que frena ataques comunes y robots. Lo ajustamos y revisamos lo bloqueado cada mes
 fuera: La licencia, si tu web necesita una de pago. No corrige los fallos de la propia web
+mas: sí
 # Protección de equipos (EDR)
 en: defensa-proactiva, seguridad-empresa
 precio: mes | 5 €/mes por equipo
 alta: 15 € por equipo
 hace: Más que un antivirus: detecta comportamientos raros y permite aislar el equipo. Revisamos los avisos en días laborables. Mínimo 5 equipos
 fuera: La licencia, los servidores y la investigación a fondo
+mas: sí
 # Navegación protegida (proxy o filtro web)
 en: defensa-proactiva
 precio: mes | 19 €/mes | Hasta 10 personas
@@ -291,63 +243,123 @@ precio: mes | 35 €/mes | De 11 a 25 personas
 alta: 90 €
 hace: Bloquea páginas de estafa y descargas peligrosas dentro y fuera de la oficina. Ajustamos las excepciones que pidas
 fuera: La licencia, si hace falta. No se usa para vigilar a personas concretas
+mas: sí
 # Protección contra fugas (DLP)
 en: defensa-proactiva
 precio: mes | 39 €/mes
 alta: desde 490 €
 hace: Hasta 10 usuarios y tres reglas que avisan o frenan el envío de datos sensibles por correo o archivos compartidos
 fuera: Una suscripción de Microsoft 365 o Google Workspace que lo permita. Sube con más usuarios o reglas
+mas: sí
 # Registro central de actividad (SIEM)
 en: defensa-proactiva
 precio: mes | 129 €/mes
 alta: desde 690 €
 hace: Reúne en un sitio los registros de hasta 10 equipos o servicios, con avisos ajustados y 90 días de historial. Incluye el alojamiento
 fuera: Investigación a fondo. Sube con más equipos, datos o meses de historial
+mas: sí
 # Investigación de una alerta
 en: defensa-proactiva, seguridad-empresa
 precio: cerrado | 110 €
 hace: Hasta 2 horas para estudiar un correo, un acceso o un aviso sospechoso y decirte qué es, si te afecta y qué hacer
 fuera: Recuperar sistemas e informes para juicios. Cada hora más, 55 €, siempre con tu permiso
+mas: sí
 # Investigación de alertas mensual
 en: defensa-proactiva
 precio: mes | 150 €/mes
 hace: Hasta 3 horas al mes si ya tienes herramientas que generan avisos
 fuera: Atención 24 horas. Las horas no se acumulan
+mas: sí
+# Limpieza de web hackeada
+en: seguridad-web, wordpress
+precio: cerrado | 190 €
+hace: Limpiamos un WordPress, cambiamos claves, pedimos a Google que quite el aviso y repetimos gratis si vuelve en 30 días
+fuera: Tiendas, que se presupuestan, y contenido perdido sin copia
+mas: sí
+# Refuerzo de WordPress
+en: seguridad-web, wordpress
+precio: cerrado | 150 €
+hace: Cortafuegos, doble verificación, copias fuera de la web, y limpieza de usuarios y complementos que sobran
+fuera: Webs ya hackeadas y licencias de pago
+mas: sí
 
-## seg-normas | Acompañamiento
+## certificado | Una auditoría o un certificado
+# Chequeo gratuito
+en: seguridad-web, ciberseguridad
+precio: cerrado | Gratis
+hace: Miramos desde fuera tu web y tu correo, y te decimos los tres puntos más importantes
+fuera: Entrar en tus sistemas, pruebas de ataque e informe completo
+# Auditoría de seguridad web
+en: seguridad-web, ciberseguridad
+hace: Buscamos fallos en una web pública de hasta 10 páginas, los comprobamos a mano y te los explicamos en una reunión
+fuera: Arreglar los fallos y zonas con usuarios, que necesitan un pentesting
+precio: cerrado | 290 €
+# Pentesting (prueba de ataque autorizada)
+en: pentesting, saas, aplicaciones-moviles, ciberseguridad
+precio: desde | 690 € | Web o API pequeña
+precio: desde | 990 € | Con usuarios y roles, o aplicación móvil
+hace: Intentamos entrar como lo haría un atacante, con tu permiso firmado. Recibes informe, reunión y una comprobación después de corregir
+fuera: Arreglar los fallos. Sube con más pantallas, roles o conexiones
 # Cuestionarios de clientes y aseguradoras
 en: normas-seguridad
 precio: cerrado | 190 €
 hace: Te ayudamos a responder con la verdad hasta 50 preguntas y te decimos qué te falta
 fuera: Poner las medidas que falten
-# Responsable de seguridad por horas
-en: normas-seguridad
-precio: mes | 150 €/mes
-hace: 4 horas al mes para dudas, seguimiento y mejoras, con un resumen mensual
-fuera: Urgencias 24 horas. Las horas no se acumulan
-
-## seg-iso | Certificación ISO
 # Implantación de ISO 27001
 en: iso-27001, ciberseguridad
-precio: desde | 2.400 € | Hasta 10 personas
-precio: desde | 3.200 € | De 11 a 25 personas
 hace: Un Lead Implementer certificado monta el sistema con tu equipo, en una sede: alcance, riesgos, controles, documentos y acompañamiento el día de la auditoría de certificación
 fuera: La entidad que certifica, la auditoría interna y las herramientas o arreglos técnicos. Sube con más personas, sedes o servicios
+precio: desde | 2.900 € | Hasta 10 personas
+precio: desde | 3.900 € | De 11 a 25 personas
 # Implantación de ISO 42001
 en: iso-42001, inteligencia-artificial
-precio: desde | 2.900 € | Desde cero
-precio: desde | 1.900 € | Si ya tienes la ISO 27001
 hace: Un Lead Implementer certificado monta el sistema de gestión de la inteligencia artificial, hasta 25 personas y 5 usos de IA: inventario, riesgos, impacto en las personas, controles y acompañamiento en la certificación
 fuera: La entidad que certifica, la auditoría interna y la asesoría legal. Sube con más usos de IA o si la desarrollas tú
+precio: desde | 3.400 € | Desde cero
+precio: desde | 2.200 € | Si ya tienes la ISO 27001
+# Revisión de Microsoft 365 o Google Workspace
+en: seguridad-empresa
+hace: Accesos, permisos, correo y archivos compartidos de hasta 10 usuarios, con informe
+fuera: Aplicar los cambios. Más usuarios se presupuesta
+precio: cerrado | 290 €
+mas: sí
+# Revisión de AWS
+en: seguridad-nube-aws, ciberseguridad
+hace: Accesos, redes, datos expuestos y registros de una cuenta con hasta 10 servicios, con informe y reunión
+precio: cerrado | 450 €
+fuera: Aplicar los cambios, que van con presupuesto previo
+mas: sí
+# Revisión de código
+en: pentesting, software-a-medida
+hace: Buscamos fallos, claves a la vista y componentes inseguros en un proyecto de hasta 5.000 líneas, también si se creó con IA
+fuera: Arreglar los fallos. Sube con el tamaño
+precio: desde | 490 €
+mas: sí
 # Mantenimiento de ISO
 en: iso-27001, iso-42001
 precio: mes | 190 €/mes | Una norma
 precio: mes | 290 €/mes | Las dos normas
 hace: Riesgos, documentos, indicadores e incidencias al día, una reunión al mes y la preparación de la auditoría de cada año
 fuera: La entidad que certifica, la auditoría interna y los cambios de alcance. Precio para empresas de hasta 25 personas
+mas: sí
 # Auditoría interna de ISO
 en: iso-27001, iso-42001
 precio: desde | 690 € | Una norma
 precio: desde | 990 € | Las dos normas
 hace: Revisamos un sistema que ha montado otro, hasta 10 personas y una sede: documentos, entrevistas y pruebas, con informe de fallos y mejoras antes de la auditoría de certificación
 fuera: Corregir lo encontrado. Sube con más personas o sedes. Si el sistema lo montamos o mantenemos nosotros, la hace un auditor independiente y te damos su precio antes
+mas: sí
+# Responsable de seguridad por horas
+en: normas-seguridad
+precio: mes | 150 €/mes
+hace: 4 horas al mes para dudas, seguimiento y mejoras, con un resumen mensual
+fuera: Urgencias 24 horas. Las horas no se acumulan
+mas: sí
+
+## averia | Algo no funciona
+# Hora de trabajo
+en: servicio-tecnico, mantenimiento-web
+precio: cerrado | 40 €/hora | Hora suelta
+precio: cerrado | 180 € | Bono de 5 horas
+hace: Ordenadores, redes, programas o cambios en tu web. A distancia o en tu local
+fuera: Piezas y licencias. Se avisa antes de pasar de una hora

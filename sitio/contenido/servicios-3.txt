@@ -4,6 +4,11 @@ D: Conectamos tus programas para que pedidos, facturas, avisos y hojas de cálcu
 H: Lo que copias a mano cada día puede hacerse solo
 L: Conectamos los programas que ya usas para que los pedidos, las facturas, los avisos y las hojas de cálculo se actualicen sin que nadie copie datos. Empezamos por una tarea concreta, medimos el tiempo que ahorra y seguimos con la siguiente.
 C: Conectamos los programas que ya usas para que pedidos, facturas y avisos se muevan solos.
+G: La tarea funcionando
+G: Un aviso si algo falla
+G: Una guía breve
+F: Los datos se copian una sola vez
+F: Te enteras si algo falla
 I: Mapa de tareas repetidas :: Apuntamos qué se hace, cuántas veces al día y cuánto tarda. Con eso se ve qué merece la pena.
 I: Conexión entre programas :: Correo, formularios, hojas de cálculo, CRM, facturación, tienda, calendario y WhatsApp.
 I: Lectura de documentos :: Datos de facturas, albaranes o pedidos en PDF que pasan a tu programa, con revisión humana cuando hay dudas.
@@ -41,6 +46,10 @@ D: Asistentes que contestan a tus clientes por web y WhatsApp o buscan en tus do
 H: Un asistente que conoce tu negocio y sabe cuándo callarse
 L: Creamos asistentes con inteligencia artificial que contestan con la información de tu empresa, por la web, por WhatsApp o para uso interno. Responden solo con lo que saben, dicen de dónde lo sacan y pasan la conversación a una persona cuando hace falta.
 C: Asistentes que contestan con la información de tu empresa y pasan a una persona cuando hace falta.
+G: El asistente con tu información
+G: La forma de pasar a una persona
+F: Responde lo habitual a cualquier hora
+F: Lo que no sabe llega a tu equipo
 I: Entrenado con lo tuyo :: Servicios, precios, horarios, condiciones, manuales. Si un dato cambia, se actualiza en un solo sitio.
 I: Web y WhatsApp :: En el canal que ya usan tus clientes, con la interfaz oficial de WhatsApp para empresas.
 I: Cita la fuente :: En usos internos enseña de qué documento sale cada respuesta, para poder comprobarla.
@@ -79,6 +88,10 @@ D: Revisamos cómo trabaja tu empresa y proponemos qué digitalizar primero, con
 H: Digitalizar tu empresa sin ponerla patas arriba
 L: Miramos cómo trabaja tu empresa y te decimos qué tres cambios os ahorran más tiempo y cuánto cuestan. Si quieres, después los ponemos en marcha contigo.
 C: Vemos dónde se os va el tiempo y lo pasamos a herramientas que usa todo el equipo.
+G: Un informe con tres mejoras, ordenadas
+G: El precio de cada una
+F: Sabes qué merece la pena antes de gastar
+F: Si haces el proyecto, se descuenta el diagnóstico
 I: Diagnóstico :: Una hora contigo y un informe con las tres mejoras que más tiempo os ahorran. Lo que pagas se descuenta si haces el proyecto.
 I: Elección de herramientas :: Comparamos opciones del mercado y no cobramos comisión de ninguna.
 I: Orden en documentos :: Carpetas compartidas, permisos y nombres que todo el mundo entienda.
@@ -101,10 +114,14 @@ R: automatizaciones, crm, servicio-tecnico
 
 # ciberseguridad | Ciberseguridad | seguridad | informe
 T: Ciberseguridad para empresas: servicios y precios
-D: Seguridad para webs, correo, equipos, plantillas, aplicaciones y nube. {n:seguridad} servicios con lo que incluyen, su precio y un chequeo gratis para empezar.
+D: Seguridad para webs, correo, equipos, plantillas, aplicaciones y nube, con lo que incluye cada servicio, su precio y un chequeo gratis para empezar.
 H: Encontramos los fallos antes que quien los aprovecha
 L: Protegemos tu web, tu correo, tu equipo, tus aplicaciones y tu nube. Puedes empezar por un chequeo gratuito y seguir solo con lo que haga falta. Lo hace un ingeniero de seguridad con experiencia en banca y certificación AWS Security Specialty, y si quieres también lo corregimos.
 C: Buscamos los fallos antes que un atacante y te decimos cuál arreglar primero.
+G: Los fallos encontrados, ordenados por gravedad
+G: Qué hacer con cada uno
+F: Sabes qué arreglar primero
+F: Sabes qué puede esperar
 I: Auditoría de tu web :: Buscamos fallos en una web pública y los comprobamos a mano.
 I: Pentesting :: Intentamos entrar como lo haría un atacante, con tu autorización por escrito y límites acordados.
 I: Revisión de la nube :: Quién puede hacer qué en AWS, almacenamiento expuesto, claves olvidadas y registros. Es nuestra especialidad.
@@ -141,6 +158,10 @@ D: Soporte informático para negocios de Seseña y alrededores: equipos, redes, 
 H: Alguien a quien llamar cuando la informática se planta
 L: Damos soporte informático a negocios de Seseña, La Sagra y el sur de Madrid: equipos, redes, wifi, impresoras, correo y copias. En remoto lo resolvemos casi todo; cuando no, vamos. Se paga por horas y te avisamos antes de pasar de una.
 C: Escribes, te contesta una persona y lo arregla. Equipos, redes, correo y copias.
+G: El problema arreglado, o un precio para arreglarlo
+G: Una nota con lo que pasó
+F: Sabes a quién llamar cuando algo falla
+F: Te avisamos antes de pasar de una hora
 I: Ayuda en remoto :: Nos conectamos a tu pantalla con tu permiso y ves lo que hacemos.
 I: Visita en tu local :: Para lo que no se arregla a distancia: cableado, wifi, equipos nuevos, impresoras imposibles.
 I: Equipos nuevos :: Te decimos cuál comprar, lo dejamos configurado y pasamos los datos del antiguo.

@@ -4,6 +4,12 @@ D: Diseñamos páginas web a medida para negocios: de una landing para una campa
 H: Páginas web que se entienden a la primera y te traen llamadas
 L: Diseñamos y programamos webs a medida para negocios, desde una sola página hasta una web con todos tus servicios. La preparamos para Google y te la entregamos con su código y con el dominio a tu nombre.
 C: Una web con tu forma de hablar y de trabajar. Quien entra entiende qué haces, se fía y sabe cómo llamarte.
+G: La web publicada
+G: El acceso y el dominio a tu nombre
+G: Un mes para corregir fallos
+F: Se ve bien en el móvil
+F: Las consultas del formulario te llegan
+F: Cada servicio se puede enlazar
 I: Diseño propio :: Dibujamos tu web desde cero a partir de tu negocio. Ves el diseño antes de que se programe una sola línea y lo corriges cuando todavía es fácil.
 I: Textos, si los necesitas :: Puedes traerlos tú. Si se te atascan, los escribimos a partir de una llamada contigo. Es un extra con su propio precio.
 I: Versión para móvil :: Se diseña a la vez que la de ordenador. Botón de llamada a mano, letra legible y formularios que se rellenan con el pulgar.
@@ -43,6 +49,11 @@ D: Creamos tiendas online con pago con tarjeta y Bizum, envíos, stock y panel d
 H: Una tienda online que cobra, descuenta stock y te avisa
 L: Montamos tu tienda online completa: catálogo, pago con tarjeta, envíos y panel de pedidos. Te ayudamos a elegir entre una tienda a medida, WooCommerce o Shopify según lo que vendas y cuánto quieras gestionar tú.
 C: Tu catálogo abierto a todas horas. El pedido entra, se cobra, se descuenta del stock y sale con su etiqueta.
+G: La tienda con tus productos
+G: Los pagos probados
+G: Una sesión para aprender a usarla
+F: Puedes cobrar con tarjeta
+F: Cambias precios y productos sin ayuda
 I: Catálogo ordenado :: Categorías, tallas, colores, filtros y buscador. Preparamos la importación si ya tienes los productos en una hoja de cálculo.
 I: Pagos :: Tarjeta, Bizum, PayPal y transferencia, con la pasarela de tu banco o con Stripe. El dinero va directo a tu cuenta, sin pasar por nosotros.
 I: Envíos y recogida :: Tarifas por peso, zona o importe, recogida en tienda y etiquetas de la empresa de transporte que uses.
@@ -82,6 +93,10 @@ D: Diseñamos webs en WordPress, arreglamos las que van lentas o han sido atacad
 H: WordPress bien hecho: rápido, ordenado y sin plugins de más
 L: Creamos webs en WordPress que puedes editar tú, y rescatamos las que van lentas, dan errores o han sido atacadas. Usamos los complementos justos, documentamos lo que instalamos y te dejamos los accesos a tu nombre.
 C: Creamos webs en WordPress que puedes editar tú, y arreglamos las que van lentas o han sido atacadas.
+G: La web en WordPress, con los accesos a tu nombre
+G: La lista de lo que hemos instalado
+F: Cambias textos y fotos sin llamarnos
+F: Las actualizaciones no te pillan por sorpresa
 I: Tema propio y ligero :: Un diseño hecho para ti con el editor de bloques de WordPress, sin constructores que cargan medio megabyte para poner un botón.
 I: Bloques a tu medida :: Tarjeta de servicio, opinión, precio, trabajo hecho. Los rellenas y salen siempre bien, sin descuadrar la página.
 I: Pocos complementos :: Cada plugin es código de otra persona dentro de tu web. Ponemos los necesarios, activos y con mantenimiento.
@@ -119,13 +134,16 @@ D: Mantenimiento de páginas web y WordPress desde {s:Mantenimiento básico}: co
 H: Mantenimiento web: alguien pendiente de que todo siga en pie
 L: Nos ocupamos de las copias, las actualizaciones y los cambios de tu web, la hayamos hecho nosotros o no. Hay dos cuotas: la básica y otra que añade seguridad. Puedes dejarlo cuando quieras.
 C: Copias, actualizaciones y cambios cada mes. Y con seguridad, si la quieres, también avisos y búsqueda de fallos.
+G: Copias, actualizaciones y los cambios del mes
+F: La web está al día
+F: Hay una copia para volver atrás
 I: Actualizaciones probadas :: Primero en una copia, después en tu web. Así una actualización no te deja sin formulario un viernes por la tarde.
 I: Copias :: Guardadas fuera de tu alojamiento, para poder volver atrás si algo se rompe.
 I: Cambios de contenido :: Nos escribes «cambia el horario de agosto» y está hecho. Entra hasta media hora al mes.
 I: Avisos :: Con el plan de seguridad, salta un aviso si la web se cae o cambia sin motivo.
 I: Fallos conocidos :: Con el plan de seguridad, cada mes buscamos si lo que tienes instalado tiene un fallo publicado.
 I: Contraseñas filtradas :: Con el plan de seguridad, te avisamos si aparecen cuentas de tu dominio en una filtración conocida.
-P: Revisión de entrada :: Si la web no es nuestra, hacemos antes la revisión de seguridad para saber qué nos encontramos.
+P: Revisión de entrada :: Si la web no es nuestra, hacemos antes la revisión completa para saber qué nos encontramos.
 P: Puesta en orden :: Copias, accesos y lista de lo que hay instalado.
 P: Rutina :: Actualizaciones y cambios cada mes.
 P: Si algo falla :: Te avisamos, te decimos qué ha pasado y qué cuesta arreglarlo si no entra en la cuota.
@@ -136,7 +154,7 @@ N: Tu web es una página fija, sin gestor de contenidos ni formularios. Te basta
 N: Tienes equipo técnico propio. Puede que solo necesites una auditoría de vez en cuando.
 Q: ¿Cuál de los dos planes necesito? :: El básico, {p:Mantenimiento básico}, si tu web solo te presenta. El de seguridad, {p:Mantenimiento con seguridad}, si es un WordPress con varios complementos, guarda datos de clientes o vendes con ella.
 Q: ¿Hay permanencia? :: No. Puedes dejarlo cuando quieras. Al irte te entregamos la última copia y los accesos. Solo las webs pagadas en cuotas tienen compromiso de 12 meses.
-Q: ¿Mantenéis webs que no habéis hecho vosotros? :: Sí. Antes hace falta la revisión de seguridad, {p:Revisión de seguridad web}, para saber en qué estado está.
+Q: ¿Mantenéis webs que no habéis hecho vosotros? :: Sí. Antes hace falta la revisión completa, {p:Revisión completa de tu web}, para saber en qué estado está.
 Q: ¿Qué cambios entran en la cuota? :: Textos, fotos, horarios o precios, hasta media hora al mes. Los minutos no se acumulan. Lo que pase de ahí va por horas, {p:Hora de trabajo}, y te avisamos antes.
 Q: ¿Vigiláis la web las 24 horas? :: Los avisos automáticos funcionan todo el día. Las personas los atendemos en horario de trabajo.
 Q: ¿Qué pasa si no hago mantenimiento? :: Puede no pasar nada durante meses. El riesgo crece con cada actualización pendiente, sobre todo en WordPress. Limpiar una web hackeada cuesta {p:Limpieza de web hackeada}.
@@ -149,6 +167,11 @@ D: Diseñamos el logotipo, los colores, la letra y las piezas que usa tu negocio
 H: Un logotipo que aguanta en un rótulo, en una factura y en el móvil
 L: Creamos la imagen de tu negocio: logotipo, colores, tipografía y las piezas que usas a diario, desde la tarjeta hasta el rótulo de la furgoneta. Te entregamos los archivos listos para imprenta y para web, con una guía corta para no estropearlo.
 C: Logotipo, colores, letra y las piezas que usas a diario, listas para imprenta y para web.
+G: El logotipo en todos los formatos
+G: Los colores y la letra de tu negocio
+G: Una guía corta para usarlos
+F: La imprenta no te pide otro archivo
+F: La web, la tarjeta y el rótulo se parecen
 I: Logotipo y versiones :: Horizontal, compacto, en un color y en negativo. Se prueba a tamaño de icono y a tamaño de rótulo.
 I: Colores y letra :: Una paleta corta que funciona impresa y en pantalla, y tipografías con licencia clara.
 I: Papelería :: Tarjetas, plantilla de presupuesto y factura, firma de correo y sello.
@@ -180,6 +203,11 @@ D: Registramos tu dominio a tu nombre y configuramos hasta 5 cuentas de correo d
 H: Tu dominio y tu correo, a tu nombre y en orden
 L: Registramos el dominio a tu nombre y montamos el correo de tu empresa. Si tus correos acaban en spam o no sabes quién tiene las claves, lo aclaramos y te decimos qué cuesta arreglarlo.
 C: El dominio a tu nombre, el correo de tu empresa funcionando y las claves en tu poder.
+G: El dominio y las cuentas a tu nombre
+G: Hasta 5 correos configurados
+G: Las claves en tu poder
+F: Escribes desde el correo de tu empresa
+F: Sabes qué se renueva, cuándo y dónde
 I: Registro del dominio :: Buscamos uno disponible y lo ponemos a tu nombre o al de tu empresa, con renovación automática.
 I: Correo de empresa :: Cuentas del tipo hola@tunegocio.es con Google Workspace, Microsoft 365 o un correo más económico.
 I: Que nadie se haga pasar por ti :: Con el correo protegido configuramos SPF, DKIM y DMARC, los tres registros que demuestran que un correo es tuyo de verdad. También ayudan a no caer en spam.

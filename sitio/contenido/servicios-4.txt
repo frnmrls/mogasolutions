@@ -4,6 +4,11 @@ D: Revisamos y reforzamos la web de tu negocio. Limpieza de webs hackeadas, refu
 H: Que tu web siga siendo tuya
 L: Miramos si tu web tiene puertas abiertas, las cerramos y la mantenemos si quieres. Y si ya te han entrado, la limpiamos, buscamos por dónde fue y avisamos a Google para que quite la advertencia.
 C: Revisión, refuerzo, auditoría y limpieza si ya te han entrado.
+G: El informe o la limpieza terminada
+G: Claves nuevas
+G: Una copia fuera de la web
+F: Sabes qué está bien y qué no
+F: Las versiones y los accesos quedan ordenados
 I: Accesos :: Usuarios que sobran, contraseñas débiles y paneles sin doble verificación.
 I: Versiones :: WordPress, plugins, tema y servidor, con lo que lleva años sin actualizarse.
 I: Copias :: Si existen, dónde están y si se pueden restaurar de verdad.
@@ -23,24 +28,29 @@ Q: ¿Cómo sé si me han hackeado la web? :: Lo normal es que redirija a página
 Q: ¿Cuánto cuesta limpiar una web hackeada? :: Un WordPress, {p:Limpieza de web hackeada}. Incluye la limpieza, el cambio de claves y pedir a Google que quite el aviso. Si vuelve en 30 días, repetimos gratis. Las tiendas se presupuestan, y el contenido perdido solo se recupera si hay copia.
 Q: ¿Qué hago mientras me contestáis? :: Cambia la contraseña del alojamiento desde otro equipo, no borres archivos y no restaures una copia sin saber de qué día es. Si guardas datos de clientes, avisa a tu asesor.
 Q: ¿Vigiláis las 24 horas? :: Las comprobaciones automáticas funcionan todo el día. Una persona las atiende en horario de trabajo, y ese horario queda por escrito.
-Q: ¿Qué diferencia hay entre la revisión y la auditoría? :: En la revisión entramos con tu acceso y miramos si la web está bien configurada. En la auditoría buscamos fallos en la parte pública, los comprobamos a mano y te los explicamos en una reunión. Las zonas con usuarios necesitan un pentesting.
+Q: ¿Qué diferencia hay entre la revisión y la auditoría? :: En la revisión entramos con tu acceso y miramos si la web está bien configurada, si carga rápido y si Google la entiende. En la auditoría buscamos fallos en la parte pública, los comprobamos a mano y te los explicamos en una reunión. Las zonas con usuarios necesitan un pentesting.
 R: mantenimiento-web, wordpress, seguridad-empresa
 
 # seguridad-empresa | Seguridad para tu negocio | seguridad | fraude
 T: Ciberseguridad para pymes y autónomos
-D: Correo protegido contra suplantaciones, doble verificación, copias probadas, wifi y equipos seguros para negocios pequeños. Precio por servicio.
+D: Correo protegido contra suplantaciones, doble verificación, copias probadas y normas sencillas para negocios pequeños, con precio por servicio.
 H: Que nadie cobre tus facturas en tu nombre
-L: Protegemos lo que usa cualquier negocio: el correo, las cuentas, los ordenadores, el wifi y las copias. Son arreglos concretos, con precio cerrado, y puedes hacerlos de uno en uno.
-C: Correo, cuentas, equipos, wifi y copias, con arreglos sueltos y precio cerrado.
+L: Protegemos lo que usa cualquier negocio: el correo, las cuentas y las copias. Son arreglos concretos, con precio cerrado, y puedes hacerlos de uno en uno.
+C: Correo, cuentas y copias, en un pack o por separado.
+G: El correo y las cuentas configurados
+G: Las copias en marcha
+G: Una prueba de recuperación
+F: Entrar exige algo más que la contraseña
+F: Has visto recuperar un archivo de verdad
 I: Correo que no se suplanta :: Configuramos SPF, DKIM y DMARC para que otros servidores rechacen mensajes falsos con tu dominio.
 I: Cuentas con doble verificación :: Banco, correo, redes y alojamiento. Y un gestor para dejar de apuntar claves en una libreta.
 I: Copias que vuelven :: Las configuramos y recuperamos un archivo delante de ti.
-I: Wifi y router :: Clave nueva, red aparte para clientes y nada abierto a internet que no haga falta.
-I: Equipos :: Cifrado, bloqueo y localización, por si un portátil se queda en un taxi.
+I: Wifi y router :: Clave nueva y red aparte para clientes. Se hace por horas, en tu local.
+I: Equipos :: Cifrado y bloqueo, por si un portátil se queda en un taxi. También por horas.
 I: Microsoft 365 o Google Workspace :: Quién entra, qué permisos tiene y qué archivos están compartidos con cualquiera.
 P: Una charla corta :: Qué usas, quién entra y qué pasaría si mañana no arrancara nada.
 P: Lo urgente :: Correo, doble verificación y copias. Es lo que más problemas evita.
-P: Lo demás :: Wifi, equipos y permisos, cuando te venga bien.
+P: El equipo :: Explicamos a cada persona cómo usarlo y qué hacer si algo va mal.
 P: Una hoja para ti :: Qué se ha hecho, dónde está cada cosa y qué revisar cada trimestre.
 E: Cuántas personas y equipos sois
 E: Si usáis Microsoft 365, Google Workspace u otro correo
@@ -64,6 +74,11 @@ v: Solo tienes una web :: Un filtro delante frena ataques comunes y robots. :: E
 v: Tienes de 3 a 10 ordenadores :: Equipos, navegación y web protegidos, con los avisos revisados. :: Prevención esencial
 v: Manejas datos delicados :: O tus clientes te piden garantías. Suma el registro central y la protección contra fugas. :: Prevención completa
 v: Aún no tienes copias ni doble verificación :: Es lo primero. Lo demás viene después. :: Pack Empieza seguro
+G: La protección instalada
+G: Los avisos revisados
+G: Un resumen cada mes
+F: Los avisos se miran en días laborables
+F: Sabes qué ha pasado cada mes y qué conviene cambiar
 I: Tu web :: Un escudo (WAF) que filtra las visitas y frena ataques comunes y robots.
 I: Tus equipos :: Detección de comportamientos raros (EDR), con la opción de aislar el equipo.
 I: La navegación :: Un filtro (proxy) que bloquea páginas de estafa y descargas peligrosas, también fuera de la oficina.
@@ -94,6 +109,10 @@ D: Sesiones prácticas de ciberseguridad y simulacros de phishing para plantilla
 H: El correo falso, mejor en un ensayo
 L: Enseñamos a tu equipo a reconocer una estafa con ejemplos parecidos a los que reciben cada semana. Después, si quieres, enviamos un correo de prueba y ves cuánta gente cae, sin señalar a nadie.
 C: Sesiones prácticas y correos de prueba para que tu equipo reconozca una estafa.
+G: La sesión y el material
+G: Los resultados, sin nombres
+F: El equipo sabe a quién avisar
+F: Ves cuántas personas pulsaron y puedes compararlo después
 I: Ejemplos de tu sector :: La factura del proveedor, el paquete retenido o el mensaje del jefe con prisa.
 I: Práctica :: Cada persona revisa mensajes reales y decide qué haría.
 I: Simulacro autorizado :: Lo firma la empresa, y nunca recogemos contraseñas.
@@ -121,6 +140,10 @@ D: Pentesting de webs, API, SaaS y aplicaciones móviles, y revisión de código
 H: Probamos tu aplicación antes de que lo haga otro
 L: Intentamos saltarnos los permisos de tu web, tu API o tu aplicación, con tu autorización firmada y unos límites claros. Recibes cada fallo explicado, cómo reproducirlo y cómo arreglarlo, y volvemos a comprobarlo cuando esté corregido.
 C: Ataques controlados y revisión de código antes de publicar o de que lo pida un cliente.
+G: El informe y una reunión
+G: Una nueva comprobación después de corregir
+F: Conoces los fallos encontrados y su gravedad
+F: Sabes en qué orden arreglarlos
 I: Permisos :: Si un usuario puede ver o cambiar lo que es de otro. Es uno de los fallos más frecuentes y de los más caros.
 I: Acceso y sesiones :: Registro, recuperación de contraseña, bloqueos y sesiones que no caducan.
 I: Datos :: Qué devuelve la aplicación de más y qué se guarda sin necesidad.
@@ -136,7 +159,7 @@ P: Repetición :: Cuando lo arregles, volvemos a probar.
 E: Cuántas pantallas, roles o puntos de la API entran en la prueba
 E: Si nos das usuarios de prueba y acceso al código
 E: Si hay que hacerlo fuera de horario
-N: Solo quieres saber si tienes versiones antiguas. Te basta con la revisión de seguridad o el mantenimiento con seguridad, que cuestan mucho menos.
+N: Solo quieres saber si tienes versiones antiguas. Te basta con la revisión completa de tu web o el mantenimiento con seguridad, que cuestan mucho menos.
 N: El sistema no es tuyo o no puedes conseguir la autorización del titular.
 Q: ¿Qué diferencia hay entre un pentesting y un análisis automático? :: El análisis automático busca fallos conocidos y es barato. El pentesting lo hace una persona que combina pasos y prueba la lógica de tu aplicación, por ejemplo si cambiando un número ves la factura de otro cliente.
 Q: ¿Cuánto cuesta un pentesting web? :: Una web o API pequeña, {p:Pentesting}. Con usuarios y roles, o si es una aplicación móvil, {p:Pentesting/2}. Incluye informe, reunión y una comprobación después de corregir. Arreglar los fallos va aparte.
@@ -151,6 +174,10 @@ D: Revisión de cuentas de AWS: accesos, redes, datos expuestos y registros. Los
 H: Tu nube, sin puertas que nadie recuerda
 L: Revisamos quién puede hacer qué en tu cuenta de AWS, qué está abierto a internet y qué no se está registrando. Es nuestra especialidad: lo hace un ingeniero con certificación AWS Security Specialty y experiencia en banca.
 C: Accesos, redes, datos expuestos y registros de tu cuenta de AWS, revisados y corregidos.
+G: El informe de tu cuenta
+G: Una reunión para explicarlo
+F: Sabes quién puede hacer qué en tu cuenta
+F: Sabes qué está abierto a internet
 I: Identidades :: Usuarios sin doble factor, claves antiguas y permisos de administrador que sobran.
 I: Datos :: Almacenamiento público, copias sin cifrar y bases de datos accesibles desde fuera.
 I: Red :: Puertos abiertos, grupos de seguridad heredados y servicios que deberían ser privados.
@@ -177,6 +204,10 @@ D: Normas sencillas para tu equipo y dos páginas con qué hacer si os atacan. T
 H: Dos páginas que sí vas a leer
 L: Ponemos por escrito qué hacer si os atacan, quién decide y qué normas sigue el equipo. También te ayudamos a contestar los cuestionarios de seguridad que envían los clientes grandes y las aseguradoras.
 C: Qué hacer si os atacan, normas para el equipo y ayuda con los cuestionarios de clientes.
+G: Normas sencillas para el equipo
+G: Dos páginas con qué hacer y a quién llamar
+F: Cada persona sabe qué hacer si algo va mal
+F: Contestas a tus clientes con respuestas comprobadas
 I: Plan ante un ataque :: Pasos en orden, teléfonos y quién puede decidir parar el negocio.
 I: Normas básicas :: Contraseñas, equipos, copias y qué hacer cuando alguien entra o se va de la empresa.
 I: Cuestionarios :: Traducimos las preguntas, preparamos respuestas ciertas y apuntamos lo que falta.
@@ -205,6 +236,11 @@ V: Implantar, mantener o auditar
 v: Implantación :: Empiezas de cero o con papeles sueltos y necesitas llegar a la certificación. :: 3 a 6 meses
 v: Mantenimiento :: Ya tienes el certificado y hay que llegar bien a la revisión de cada año. :: Cada mes
 v: Auditoría interna :: La norma la exige antes de certificarte y después de forma periódica. :: 1 a 3 semanas
+G: Los documentos
+G: El plan de riesgos
+G: Las pruebas ordenadas
+F: Llegas a la auditoría con todo preparado
+F: Cada persona sabe qué le toca
 I: Alcance :: Qué parte del negocio se certifica. Acotarlo bien ahorra dinero y trabajo.
 I: Riesgos :: Qué puede salir mal, cuánto daño haría y qué se hace con cada caso.
 I: Los 93 controles :: Cuáles se aplican, cuáles no y por qué. Es la declaración de aplicabilidad que pide la norma.
@@ -241,6 +277,11 @@ V: Implantar, mantener o auditar
 v: Implantación :: Usas o vendes inteligencia artificial y quieres llegar a la certificación. :: 3 a 6 meses
 v: Mantenimiento :: El sistema ya funciona y cada herramienta nueva tiene que entrar en él. :: Cada mes
 v: Auditoría interna :: Una revisión imparcial antes de que venga la entidad que certifica. :: 1 a 3 semanas
+G: El inventario de usos de IA
+G: Los documentos y el plan de riesgos
+G: Las pruebas ordenadas
+F: Llegas a la auditoría con todo preparado
+F: Cada persona sabe qué le toca
 I: Inventario :: Qué inteligencia artificial se usa, quién la usa, para qué y con qué datos. Suele haber más de la que se cree.
 I: Riesgos :: Errores, sesgos, datos que se escapan y dependencia de un proveedor.
 I: Impacto en las personas :: Qué pasa si el sistema se equivoca con un cliente, un candidato o un empleado.

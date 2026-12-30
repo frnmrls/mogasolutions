@@ -1,0 +1,58 @@
+# web | Una web o una tienda | Quiero una web o una tienda | paginas-web
+L: Una web clara, a tu nombre y fácil de encontrar.
+S: Todavía no tengo web
+S: La que tengo está vieja o no trae llamadas
+S: Vendo por mensajes y se me pierden pedidos
+M: Web de hasta 5 páginas :: Cada servicio tiene su página y se entiende mejor lo que haces.
+P: paginas-web, tiendas-online, mantenimiento-web
+O: wordpress, diseno-de-marca, dominios-correo-hosting
+
+# google | Que me encuentren en Google | Quiero que me encuentren | google-maps
+L: Que te vean cuando alguien cercano busca lo que vendes.
+S: No salgo en el mapa cuando me buscan
+S: Tengo web, pero casi nadie entra
+S: Mi competencia tiene más reseñas
+M: Ficha de Google :: Es lo primero que ve un cliente de tu zona.
+P: google-maps, seo
+
+# trabajo | Menos trabajo a mano | Quiero quitarme trabajo a mano | automatizaciones
+L: Lo que hoy copias y repites, que se haga solo.
+S: Copiamos los mismos datos en tres sitios
+S: Contestamos lo mismo por WhatsApp todo el día
+S: Nadie sabe en qué se va el tiempo
+M: Diagnóstico digital :: Sabes qué merece la pena antes de gastar más.
+P: automatizaciones, inteligencia-artificial
+O: transformacion-digital
+
+# programa | Un programa o una app | Necesito un programa o una app | software-a-medida
+L: Una herramienta hecha para tu forma de trabajar.
+S: Nuestro Excel solo lo entiende una persona
+S: Se nos olvida llamar a quien pidió presupuesto
+S: Los partes de trabajo llegan tarde y mal
+M: Programa a medida :: Empiezas por una sola tarea y creces si funciona.
+P: software-a-medida, crm, aplicaciones-moviles
+O: saas
+
+# proteger | Proteger mi negocio | Quiero proteger mi negocio | seguridad-empresa
+L: Prepárate antes de que te ataquen: correo, ordenadores, web y copias.
+S: No sé si estamos bien protegidos
+S: Nos han intentado estafar por correo
+S: Me han entrado en la web
+M: Empieza seguro :: Correo, cuentas y copias van antes que todo lo demás.
+P: seguridad-empresa, defensa-proactiva, seguridad-web, formacion-phishing
+O: ciberseguridad
+
+# certificado | Una auditoría o un certificado | Me piden una auditoría o un certificado | iso-27001
+L: Demuestra que cuidas la información, con un cuestionario, una prueba o una ISO.
+S: Un cliente grande nos pide la ISO 27001
+S: Hay que rellenar un cuestionario de seguridad
+S: Tenemos que probar una aplicación antes de publicarla
+M: Cuestionarios de clientes y aseguradoras :: A veces basta con responder bien, sin certificarse.
+P: pentesting, iso-27001, iso-42001, normas-seguridad
+O: seguridad-nube-aws
+
+# averia | Algo no funciona | Algo no funciona | servicio-tecnico
+L: Ordenadores, wifi, correo, impresoras y copias. Nos escribes y lo miramos.
+S: El ordenador, el wifi o el correo fallan
+M: Hora de trabajo :: Se paga por horas y te avisamos antes de pasar de una.
+P: servicio-tecnico
