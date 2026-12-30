@@ -633,3 +633,12 @@ picture{display:contents}picture>source{display:none}.final.con-e img{position:a
 .llevas ul{margin-top:28px}.llevas li{padding:16px 0;border-top:1px solid color-mix(in srgb,currentColor 35%,transparent);font-size:clamp(19px,1.5vw,25px);font-weight:600;line-height:1.3;letter-spacing:-.015em}
 @media(max-width:860px){.llevas{grid-template-columns:minmax(0,1fr)}.tf-mas summary{padding:18px 50px 18px 18px}}
 @media(max-width:360px){.presu :is(th,td){padding-left:8px;font-size:16px}.presu .tot :is(th,td){font-size:17px}}
+
+/* ---------- Lo que suma cada añadido ---------- */
+.tf-sum{margin:16px 0 0 48px;border:0}.tf-sum summary{font-weight:700;font-size:inherit;padding:10px 0;cursor:pointer}
+.tf-sum table,.casos table{width:100%;border-collapse:collapse;text-align:left}.tf-sum :is(th,td),.casos :is(th,td){padding:9px 0 9px 16px;border-top:1px solid #2b071344;vertical-align:top;font-weight:450}.tf-sum th,.casos tr>:first-child{padding-left:0}.tf-sum td{font-weight:650;width:46%;text-align:right}
+.casos td:not(:first-child),.casos thead th{text-align:right;width:23%}.casos tfoot :is(th,td){font-weight:800;border-top-width:2px}.casos summary small{display:block;margin-top:6px;font-size:17px;font-weight:500;letter-spacing:0}.casos details>p{margin-top:12px}
+.reglas{margin-top:22px}.reglas li{padding:10px 0;border-top:1px solid #2b071355}
+@media(max-width:860px){.tf-sum{margin-left:44px}}
+@media(max-width:620px){.tf-sum{margin-left:0}.casos td:not(:first-child),.casos thead th{width:29%}}
+@media(max-width:360px){.casos :is(th,td){padding-left:8px;font-size:16px}}

@@ -31,7 +31,7 @@ E: El volumen: diez pedidos al día no son mil
 E: Las cuotas de las herramientas, si hacen falta
 N: La tarea ocurre una vez al mes y dura diez minutos. No recuperarías la inversión.
 N: El proceso cambia cada semana. Primero hay que asentarlo.
-Q: ¿Cuánto cuesta automatizar una tarea? :: {p:Automatizar una tarea}, para conectar dos programas y que la tarea se haga sola, con aviso si falla. Sube con más programas o pasos. Si hace falta pagar algún programa, te decimos cuánto antes de empezar.
+Q: ¿Cuánto cuesta automatizar una tarea? :: {p:Automatizar una tarea}, para conectar dos programas y que la tarea se haga sola, con aviso si falla. Junto al precio tienes cuánto suma cada programa o paso más. Si hace falta pagar algún programa, te decimos cuánto antes de empezar.
 Q: ¿Qué se puede automatizar en una pyme? :: Casi todo lo que consista en pasar datos de un sitio a otro, avisar, recordar, clasificar o rellenar un documento. Lo que requiere criterio se queda con una persona, con la información ya preparada.
 Q: ¿Tengo que cambiar de programas? :: Normalmente no. Trabajamos con los que ya tienes siempre que permitan alguna forma de conexión.
 Q: ¿Qué herramientas usáis? :: Hay servicios que conectan programas entre sí, como Make, n8n o Zapier. Cuando no sirven, lo programamos. Elegimos según el coste mensual, dónde se guardan los datos y quién lo va a mantener.

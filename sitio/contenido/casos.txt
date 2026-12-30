@@ -1,0 +1,28 @@
+Presupuestos de servicios con precio «desde». Los suma el generador con los añadidos (suma:) de tarifa.txt.
+# título
+S: servicio / opción
+M: principio del añadido | cuántas veces
+A: aclaración
+
+# Una empresa de reformas quiere que cada petición de la web se apunte en su programa y avise al comercial
+S: Automatizar una tarea/1
+M: Conectar un programa más | 1
+# Una peluquería quiere dar citas por WhatsApp en la agenda que ya usa
+S: Asistente en WhatsApp/1
+M: Conectarlo con | 1
+# Un taller quiere llevar sus partes en 5 pantallas, con jefe y mecánicos, y con los datos de su Excel
+S: Programa a medida/1
+M: Una pantalla más | 2
+M: Que cada persona vea | 1
+M: Pasar tus datos | 1
+# Un gimnasio quiere una aplicación donde cada cliente tenga su cuenta y reciba avisos
+S: Aplicación móvil/1
+M: Que cada cliente entre | 1
+M: Enviar avisos | 1
+# Una tienda online quiere probar su seguridad. Entran clientes, empleados y el dueño
+S: Prueba de ataque/2
+M: Otro tipo de usuario | 1
+# Una empresa de 8 personas con dos locales quiere preparar la ISO 27001
+S: Preparar la ISO 27001/1
+M: Otro local | 1
+A: Tampoco entra el ensayo previo que pide la norma. Lo hace un auditor independiente y te damos su precio antes de empezar.

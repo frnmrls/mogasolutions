@@ -8,6 +8,7 @@ el generador, también en las líneas «fuera».
   alta: puesta en marcha que se paga una vez, además de la cuota
   hace: qué se hace por ese precio
   fuera: qué no entra o qué lo sube
+  suma: añadido | cuánto suma. Uno por línea, en los precios «desde»
   otros: lo que se paga aparte a otras empresas, con las claves de contenido/terceros.txt
   mas: sí, si en la página de precios va plegado en «También hacemos»
   grupo: solo en los packs, la necesidad donde también se enseña
@@ -145,7 +146,10 @@ fuera: Hacer las mejoras
 # Automatizar una tarea
 en: automatizaciones, transformacion-digital
 hace: Conectar dos programas para que una tarea se haga sola, con aviso si falla
-fuera: Sube si hay que conectar más programas o la tarea tiene más pasos
+fuera: Lo que está en la lista de abajo
+suma: Conectar un programa más | 120 €
+suma: Que haga cosas distintas según el caso, o que espere tu visto bueno | 60 € por cada caso
+suma: Pasar los datos que ya tienes, desde una hoja ordenada | 90 €
 otros: programas
 precio: desde | 240 €
 # Asistente en la web
@@ -156,29 +160,46 @@ fuera: Citas, pagos y conexión con otros programas
 # Asistente en WhatsApp
 en: inteligencia-artificial
 hace: Responde preguntas, apunta citas en un calendario y pasa contigo cuando no sabe
-fuera: Sube si se conecta con otros programas
+fuera: Lo que está en la lista de abajo
+suma: Conectarlo con el programa que ya usas | 150 €
+suma: Cobrar una señal al reservar | 150 €
+suma: Que atienda en otro idioma | 90 €
 otros: mensajes
 precio: desde | 490 € y 49 €/mes
 
 ## programa | Un programa o una app
 # Programa a medida
 en: software-a-medida, crm
-hace: Una herramienta web para una tarea concreta, hasta 3 pantallas y un mes para corregir fallos
-fuera: Sube con más pantallas, más tipos de usuario o más datos que traer de otro sitio
+hace: Un programa que se abre en el navegador, con hasta 3 pantallas y donde todos los usuarios ven lo mismo. Incluye un mes para corregir fallos
+fuera: Lo que está en la lista de abajo
+suma: Una pantalla más | 150 €
+suma: Que cada persona vea solo lo suyo, por ejemplo jefe y empleado | 150 € por cada tipo de usuario más
+suma: Pasar tus datos desde una hoja ordenada | 120 €
+suma: Crear un documento listo para enviar, como un presupuesto | 120 € por modelo
+suma: Conectarlo con otro programa | 240 €
 otros: alojamiento-programa
 precio: desde | 900 € | Una tarea concreta
 precio: desde | 1.500 € | Gestión de clientes
 # Aplicación móvil
 en: aplicaciones-moviles
 hace: Aplicación para Android e iPhone con una función principal, hasta 5 pantallas y publicación en las tiendas
-fuera: Mantenimiento. Sube si hay que cobrar dentro o si cada persona tiene su usuario
+fuera: El mantenimiento y lo que está en la lista de abajo
+suma: Una pantalla más | 200 €
+suma: Que cada cliente entre con su cuenta | 450 €
+suma: Enviar avisos al móvil | 250 €
+suma: Cobrar dentro de la aplicación | 600 €
+suma: Conectarla con otro programa | 350 €
+suma: Una página para que gestiones tú los datos | 600 €
 otros: tiendas-app, alojamiento-programa
 precio: desde | 3.900 €
 mas: sí
 # Producto online por suscripción (SaaS)
 en: saas
 hace: Primera versión con una función principal, alta de usuarios, un plan de pago y una pantalla básica para gestionarlo
-fuera: Mantenimiento. Sube con cada función nueva
+fuera: El mantenimiento y lo que está en la lista de abajo
+suma: Otra función | Entre 500 € y 1.200 €
+suma: Otro plan de pago | 150 €
+suma: Conectarlo con otro programa | 350 €
 otros: alojamiento-programa, tarjeta
 precio: desde | 4.900 €
 mas: sí
@@ -269,7 +290,9 @@ en: defensa-proactiva
 precio: mes | 39 €/mes
 alta: desde 490 €
 hace: Avisa o frena cuando alguien va a enviar fuera algo delicado, como una lista de clientes o un número de cuenta. Hasta 10 personas y tres tipos de datos
-fuera: Sube con más personas o más tipos de datos
+fuera: Lo que está en la lista de abajo
+suma: Vigilar un tipo de dato más | 60 € una vez
+suma: 10 personas más | 120 € una vez
 otros: datos
 mas: sí
 # Historial de actividad (SIEM)
@@ -277,7 +300,8 @@ en: defensa-proactiva
 precio: mes | 129 €/mes
 alta: desde 690 €
 hace: Guarda en un solo sitio lo que pasa en hasta 10 ordenadores o programas durante 90 días, y avisa de lo raro. Sirve para saber qué ocurrió. No tiene licencias aparte
-fuera: Investigar a fondo un aviso. Sube con más ordenadores, datos o meses
+fuera: Investigar a fondo un aviso y guardar más de 90 días
+suma: 10 ordenadores o programas más | 150 € una vez y 49 €/mes
 mas: sí
 # Estudiar un aviso sospechoso
 en: defensa-proactiva, seguridad-empresa
@@ -317,10 +341,14 @@ fuera: Arreglar los fallos. Si la web tiene usuarios con contraseña, hace falta
 precio: cerrado | 290 €
 # Prueba de ataque autorizada (pentesting)
 en: pentesting, saas, aplicaciones-moviles, ciberseguridad
-precio: desde | 690 € | Una web pequeña
-precio: desde | 990 € | Con usuarios y contraseña, o aplicación móvil
+precio: desde | 690 € | Una web de hasta 10 pantallas
+precio: desde | 990 € | Con hasta 2 tipos de usuario, o una app en Android o en iPhone
 hace: Intentamos entrar como lo haría un atacante, con tu permiso firmado. Recibes informe, reunión y una comprobación después de corregir
-fuera: Arreglar los fallos. Sube con más pantallas, tipos de usuario o conexiones con otros programas
+fuera: Arreglar los fallos y lo que está en la lista de abajo
+suma: Cada 5 pantallas más | 150 €
+suma: Otro tipo de usuario | 150 €
+suma: Una conexión con otro servicio, como los pagos | 120 € por cada una
+suma: La misma aplicación en Android y en iPhone | 300 €
 # Cuestionarios de clientes y aseguradoras
 en: normas-seguridad
 precio: cerrado | 190 €
@@ -328,15 +356,22 @@ hace: Te ayudamos a responder con la verdad hasta 50 preguntas y te decimos qué
 fuera: Poner las medidas que falten
 # Preparar la ISO 27001
 en: iso-27001, ciberseguridad
-hace: Un especialista certificado (Lead Implementer) prepara contigo todo lo que pide la norma, en una sede: qué puede salir mal, qué medidas hacen falta y qué documentos. Y te acompaña el día del examen
-fuera: El ensayo previo (auditoría interna) y los arreglos técnicos. Sube con más personas, sedes o servicios
+hace: Un especialista certificado (Lead Implementer) prepara contigo todo lo que pide la norma, para un local y un servicio o actividad: qué puede salir mal, qué medidas hacen falta y qué documentos. Y te acompaña el día del examen
+fuera: El ensayo previo (auditoría interna) y los arreglos técnicos
+suma: Otro local | 450 €
+suma: Otro servicio o actividad que certificar | 350 €
 otros: certificado
 precio: desde | 2.900 € | Hasta 10 personas
 precio: desde | 3.900 € | De 11 a 25 personas
+precio: desde | 5.400 € | De 26 a 50 personas
 # Preparar la ISO 42001
 en: iso-42001, inteligencia-artificial
-hace: Un especialista certificado (Lead Implementer) ordena contigo cómo usa tu empresa la inteligencia artificial: para qué, con qué riesgos y quién la supervisa. Hasta 25 personas y 5 usos. Y te acompaña el día del examen
-fuera: El ensayo previo (auditoría interna) y la asesoría legal. Sube con más usos o si creas tu propia inteligencia artificial
+hace: Un especialista certificado (Lead Implementer) ordena contigo cómo usa tu empresa la inteligencia artificial: para qué, con qué riesgos y quién la supervisa. Hasta 25 personas, un local y 5 usos. Y te acompaña el día del examen
+fuera: El ensayo previo (auditoría interna) y la asesoría legal
+suma: Otro local | 450 €
+suma: Entre 26 y 50 personas | 900 €
+suma: Otro uso de inteligencia artificial | 180 €
+suma: Inteligencia artificial creada por vosotros | 900 €
 otros: certificado
 precio: desde | 3.400 € | Desde cero
 precio: desde | 2.200 € | Si ya tienes la ISO 27001
@@ -355,7 +390,8 @@ mas: sí
 # Revisión de código
 en: pentesting, software-a-medida
 hace: Miramos por dentro cómo está hecho un programa para encontrar fallos y claves a la vista. Hasta 5.000 líneas, que es una aplicación pequeña. También si se creó con inteligencia artificial
-fuera: Arreglar los fallos. Sube con el tamaño
+fuera: Arreglar los fallos
+suma: Cada 5.000 líneas más | 200 €
 precio: desde | 490 €
 mas: sí
 # Mantener la ISO al día
@@ -370,8 +406,10 @@ mas: sí
 en: iso-27001, iso-42001
 precio: desde | 690 € | Una norma
 precio: desde | 990 € | Las dos normas
-hace: Revisamos lo que ha preparado otro antes de que venga la entidad que certifica, y te decimos qué falla. Hasta 10 personas y una sede
-fuera: Corregir lo encontrado. Sube con más personas o sedes. Si la preparación es nuestra, la hace un auditor independiente y te damos su precio antes
+hace: Revisamos lo que ha preparado otro antes de que venga la entidad que certifica, y te decimos qué falla. Hasta 10 personas y un local
+fuera: Corregir lo encontrado. Si la preparación es nuestra, la hace un auditor independiente y te damos su precio antes
+suma: De 11 a 25 personas | 250 €
+suma: Cada local más | 250 €
 mas: sí
 # Responsable de seguridad por horas
 en: normas-seguridad

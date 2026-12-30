@@ -82,7 +82,7 @@ H: El programa que tu negocio lleva años haciendo en Excel
 L: Hacemos programas a medida, que se abren en el navegador, para empresas que ya no caben en una hoja de cálculo: órdenes de trabajo, presupuestos, almacén o reservas. Empezamos por la parte que más tiempo os quita y crecemos desde ahí.
 C: El programa se adapta a cómo trabajáis. Solo lleva lo que usáis cada día.
 G: El programa en marcha
-G: Tus datos dentro
+G: Un mes para corregir fallos
 G: Una sesión con tu equipo
 F: Todos trabajan con la misma información
 F: Sabes en qué punto está cada encargo
@@ -101,7 +101,7 @@ v: Almacén y pedidos :: Qué entra, qué sale, de dónde viene cada cosa y un a
 P: Vemos cómo trabajáis :: Un día con el equipo suele valer más que diez reuniones.
 P: Boceto que se puede tocar :: Probáis las pantallas antes de que exista el programa.
 P: Fases cortas :: Cada dos semanas hay algo nuevo que usar y opinar.
-P: Puesta en marcha :: Pasamos los datos, formamos al equipo y estamos presentes los primeros días.
+P: Puesta en marcha :: Pasamos los datos si lo pides, formamos al equipo y estamos presentes los primeros días.
 P: Evolución :: Correcciones, mejoras y mantenimiento, con las horas a la vista.
 E: Cuántas pantallas y cuántos tipos de usuario hay
 E: Con cuántos programas tiene que hablar
@@ -109,7 +109,7 @@ E: El estado de los datos que ya tenéis
 E: Los casos raros: quedarse sin cobertura o que dos personas cambien lo mismo a la vez
 N: Existe un programa que hace el ochenta por ciento de lo que necesitas por una cuota razonable. Úsalo, y si acaso te conectamos el resto.
 N: Todavía no tenéis claro el proceso. Un programa no ordena un desorden, solo lo hace más rápido.
-Q: ¿Cuánto cuesta un software a medida? :: Una herramienta web para una tarea concreta, con hasta 3 pantallas, {p:Programa a medida}. Un programa para llevar tus clientes, {p:Programa a medida/2}. Sube con más pantallas, permisos o datos que importar. Un sistema para toda la empresa es otra cosa, por eso lo partimos en fases con precio cerrado cada una, y puedes parar al final de cualquiera con algo que funciona.
+Q: ¿Cuánto cuesta un software a medida? :: Una herramienta web para una tarea concreta, con hasta 3 pantallas, {p:Programa a medida}. Un programa para llevar tus clientes, {p:Programa a medida/2}. Junto al precio tienes cuánto suma cada cosa, como una pantalla más o pasar tus datos. Un sistema para toda la empresa es otra cosa, por eso lo partimos en fases con precio cerrado cada una, y puedes parar al final de cualquiera con algo que funciona.
 Q: ¿De quién es el programa? :: Tuyo, una vez pagado. Te entregamos todos sus archivos y las instrucciones para continuarlo.
 Q: ¿Y si dejáis de estar disponibles? :: Usamos herramientas conocidas y lo dejamos todo explicado por escrito para que otro profesional pueda seguir. Es una pregunta que deberías hacer a cualquier proveedor.
 Q: ¿Tenemos que dejar de usar Excel? :: No de golpe. Muchas veces lo primero es que Excel siga ahí y el programa recoja lo importante. Cuando el equipo se fía, se deja solo.
@@ -124,7 +124,7 @@ H: Que ningún presupuesto se quede sin llamar
 L: Montamos el programa donde llevas tus clientes, que suele llamarse CRM: quién es cada uno, qué presupuesto tiene y cuándo toca llamarle. Si uno del mercado te sirve, lo adaptamos por horas. Si no, lo hacemos a medida.
 C: Clientes y presupuestos en un solo sitio, con el siguiente paso siempre apuntado.
 G: El programa en marcha
-G: Tus clientes dentro
+G: Un mes para corregir fallos
 G: Una sesión con tu equipo
 F: Todos trabajan con la misma información
 F: Sabes a quién toca llamar hoy
@@ -140,13 +140,13 @@ v: Uno a medida :: Vendes de una manera que ninguno entiende, o pagas por muchas
 P: Recorrido de un cliente :: Seguimos un caso real desde que llama hasta que paga.
 P: Del mercado o a medida :: Te enseñamos las dos cuentas a tres años.
 P: Primera versión :: Empezamos por el seguimiento de presupuestos, que es donde se pierde más dinero.
-P: Datos y formación :: Pasamos los clientes y enseñamos a usarlo a quien lo va a usar.
+P: Datos y formación :: Pasamos los clientes si lo pides y enseñamos a usarlo a quien lo va a usar.
 E: Cuántas personas lo van a usar y con qué permisos
 E: Las conexiones con otros programas
 E: Los datos que haya que traer
 N: Sois dos personas y una lista de veinte clientes. Una hoja compartida bien hecha os basta hoy.
 N: Quieres llevar también almacén, compras y contabilidad. Para eso hay programas de gestión completos en el mercado, y te saldrán mejor que uno a medida.
-Q: ¿Cuánto cuesta un programa de clientes a medida? :: {p:Programa a medida/2}. Sube con más pantallas, permisos o datos que importar, y tienes el precio final por escrito antes de empezar.
+Q: ¿Cuánto cuesta un programa de clientes a medida? :: {p:Programa a medida/2}. Junto al precio tienes cuánto suma cada cosa, como una pantalla más o traer tu lista de clientes, y tienes el precio final por escrito antes de empezar.
 Q: ¿Trabajáis con HubSpot o Holded? :: Son dos programas conocidos para llevar clientes. Sí, podemos configurarlos y conectarlos por horas. Si uno te sirve casi tal cual, te lo diremos antes de proponer nada a medida.
 Q: ¿El equipo lo usará de verdad? :: Es el mayor riesgo. Por eso empezamos con pocas pantallas, pedimos solo los datos necesarios y corregimos con lo que nos dice quien lo usa.
 Q: ¿Puedo ver los datos desde el móvil? :: Sí, con los permisos que decidas para cada persona.

@@ -97,7 +97,7 @@ def lee_tarifa(txt):
                 o['mes'] *= k; o['alta'] = d.get('alta', [''])[0]
                 if o['alta']: o['uno'] += int(IMPORTE.search(o['alta'])[1].replace('.', '')) * k
                 ops.append(o)
-            TARIFA[n] = dict(id=ancla_de(n), n=n, ops=ops, hace=d['hace'][0], fuera=d['fuera'][0], otros=[TERCEROS[x.strip()] for x in d.get('otros', [''])[0].split(',') if x.strip()], slugs=[x.strip() for x in d['en'][0].split(',')], lleva=d.get('lleva', [''])[0], g=gid, mas='mas' in d, grupo=d.get('grupo', [''])[0])
+            TARIFA[n] = dict(id=ancla_de(n), n=n, ops=ops, hace=d['hace'][0], fuera=d['fuera'][0], suma=[tuple(y.strip() for y in x.split('|')) for x in d.get('suma', [])], otros=[TERCEROS[x.strip()] for x in d.get('otros', [''])[0].split(',') if x.strip()], slugs=[x.strip() for x in d['en'][0].split(',')], lleva=d.get('lleva', [''])[0], g=gid, mas='mas' in d, grupo=d.get('grupo', [''])[0])
             GRUPOS[gid]['filas'].append(TARIFA[n])
 
 
@@ -199,6 +199,17 @@ for (eid, titulo), l in list(bloques('ejemplos.txt'))[1:]:
     por = lambda t, c: c * (12 if t['cada'].startswith('al mes') else 1)
     ra, rb = sum(t['a'] * por(t, c) for t, c in otros), sum(t['b'] * por(t, c) for t, c in otros)
     EJEMPLOS.append(dict(id=eid, titulo=titulo, lead=uno(d, 'L'), lineas=lineas, una=una, cuotas=mes_a, despues=mes_12, otros=[(t, c, t['a'] * por(t, c), t['b'] * por(t, c)) for t, c in otros], ra=ra, rb=rb, notas=[x[0] for x in d['A']]))
+
+CASOS = []
+for (titulo, *_), l in list(bloques('casos.txt'))[1:]:
+    d = campos(l)
+    n, _, k = uno(d, 'S').partition('/')
+    i = ficha(n); mas = []
+    for x in d['M']:
+        a, _, k2 = x[0].partition('|')
+        (s,) = [s for s in i['suma'] if s[0].startswith(a.strip())]
+        mas.append((s[0], int(IMPORTE.search(s[1])[1].replace('.', '')), int(k2)))
+    CASOS.append(dict(titulo=titulo, i=i, o=i['ops'][int(k) - 1], mas=mas, notas=[x[0] for x in d.get('A', [])]))
 
 MOCKS = {p.stem: p.read_text() for p in (AQUI / 'pantallas').glob('*.html')}
 NEGOCIOS = json.loads((AQUI / 'negocios.json').read_text())
