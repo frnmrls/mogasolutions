@@ -483,5 +483,18 @@ def iso_42001():
     camaras(((-.2, -6.9, 2.1), (.12, .05, .95), 47), ((-.6, -6.2, 1.9), (-1.0, 0, .98), 43))
 
 
+def defensa_proactiva():
+    estudio('#2b6fa3')
+    pa, te, bl = mat('#fff3dd', .7), mat('#d8401a', .45, coat=.3), mat('#f4efe8', .5)
+    O = [caja((0, 0, .5), (1.2, .85, 1.0), pa, .02), caja((0, 0, 1.03), (1.3, .95, .1), te, .02), caja((-.3, -.43, .36), (.3, .03, .68), mat('#125140', .4, coat=.4), .01), caja((.2, -.43, .46), (.5, .03, .46), mat('#8fc3e0', .12, coat=.8), .01), caja((.2, -.44, .2), (.56, .08, .06), te, .01), bola(.022, mat('#f2b20f', .2, 1), (-.2, -.46, .36))]
+    for i in range(8): O.append(caja((-.525 + i * .15, -.56, .82), (.148, .34, .03), te if i % 2 == 0 else bl, .006, (.5, 0, 0)))
+    grupo(O, (0, .05, .2), (0, 0, .12)); cil(1.12, .2, mat('#c89562', .5, color2='#a87242', esc_v=2, var=1.2, estira=(1.5, 9, 9), coat=.3), (0, .05, 0), b=.04)
+    for x, y in ((-.78, -.2), (.8, -.15)): cil(.025, .16, mat('#6b4630', .9), (x, y, .2)); bola(.14, mat('#3f7a45', .8, bump=.3), (x, y, .45))
+    g = bpy.data.materials.new('g'); g.use_nodes = True; n, l = g.node_tree.nodes, g.node_tree.links
+    x, t, s, w = n.new('ShaderNodeMixShader'), n.new('ShaderNodeBsdfTransparent'), n.new('ShaderNodeBsdfGlossy'), n.new('ShaderNodeLayerWeight'); w.inputs[0].default_value = .22; s.inputs['Roughness'].default_value = .04; t.inputs[0].default_value = (.95, .98, 1, 1)
+    l.new(w.outputs[1], x.inputs[0]); l.new(t.outputs[0], x.inputs[1]); l.new(s.outputs[0], x.inputs[2]); l.new(x.outputs[0], n['Material Output'].inputs[0])
+    torno([(1.02, .2), (1.02, .9)] + [(1.02 * cos(radians(a)), .95 + 1.02 * sin(radians(a))) for a in range(6, 90, 6)] + [(0, 1.97)], g, (0, .05, 0)); bola(.1, mat('#f2b20f', .2, 1), (0, .05, 2.06))
+    camaras(((-.3, -6.8, 2.1), (0, .05, 1.0), 54), ((-.8, -6.2, 1.9), (-1.1, 0, 1.04), 45))
+
 globals()[slug.replace('-', '_')]()
 render(sal, W, H, N, .42)

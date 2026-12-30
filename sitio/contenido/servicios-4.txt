@@ -53,6 +53,41 @@ Q: ¿Proteger el correo evita todos los fraudes? :: No. Evita que usen tu direcc
 Q: ¿Veis mis contraseñas? :: No. Las escribes tú en tu gestor, y donde necesitamos entrar usamos un acceso propio que se retira al acabar.
 R: servicio-tecnico, formacion-phishing, dominios-correo-hosting
 
+# defensa-proactiva | Defensa proactiva | seguridad | avisos
+T: Defensa proactiva para pymes en Seseña y alrededores
+D: Protege tu web, tus equipos y tus datos antes de un ataque. WAF, EDR, SIEM, DLP y revisión de alertas para pymes, con precios claros y sin permanencia.
+H: Prepárate antes de que te ataquen
+L: Protegemos tu web, tus equipos y tus datos, y revisamos los avisos antes de que un susto se convierta en un problema. Sin tecnicismos y con el precio claro.
+C: Cerrar puertas y enterarse pronto: web, equipos, navegación, datos y avisos.
+V: Qué necesita cada negocio
+v: Solo tienes una web :: Un filtro delante frena ataques comunes y robots. :: Empieza por el escudo
+v: Tienes de 3 a 10 ordenadores :: Equipos, navegación y web protegidos, con los avisos revisados. :: Prevención esencial
+v: Manejas datos delicados :: O tus clientes te piden garantías. Suma el registro central y la protección contra fugas. :: Prevención completa
+v: Aún no tienes copias ni doble verificación :: Es lo primero. Lo demás viene después. :: Pack Empieza seguro
+I: Tu web :: Un escudo (WAF) que filtra las visitas y frena ataques comunes y robots.
+I: Tus equipos :: Detección de comportamientos raros (EDR), con la opción de aislar el equipo.
+I: La navegación :: Un filtro (proxy) que bloquea páginas de estafa y descargas peligrosas, también fuera de la oficina.
+I: Tus datos :: Reglas (DLP) que avisan o frenan cuando algo sensible va a salir por correo o en un archivo compartido.
+I: El registro :: La actividad de tus equipos y servicios reunida en un sitio (SIEM), con 90 días de historial.
+I: Los avisos :: Los miramos, descartamos las falsas alarmas y te contamos solo lo que importa.
+P: Miramos :: Chequeo gratuito desde fuera y una llamada para conocer tu negocio.
+P: Preparamos :: Instalamos solo lo que necesitas y lo ajustamos.
+P: Revisamos :: Comprobamos los avisos en días laborables y descartamos las falsas alarmas.
+P: Mejoramos :: Cada mes recibes un resumen de una página con lo visto y lo que conviene cambiar.
+E: Cuántos equipos, usuarios y webs hay que proteger
+E: Las licencias que ya tengas. Las que falten van aparte y a tu nombre
+E: Cuántos meses de historial quieres guardar
+E: Las horas de investigación que necesites al mes
+N: Aún no tienes copias ni doble verificación. Empieza por el pack Empieza seguro, {p:Empieza seguro}.
+N: Necesitas personas mirando pantallas las 24 horas. Eso lo da una empresa con turnos, y te lo diremos.
+Q: ¿Me garantizáis que no me atacarán? :: No, y nadie puede hacerlo. Sí reducimos las formas de entrar y ayudamos a detectar antes un problema.
+Q: ¿Vigiláis las 24 horas? :: Las herramientas funcionan todo el día y bloquean solas lo que reconocen. Las personas revisamos los avisos en días laborables.
+Q: ¿Qué pasa si encontráis un ataque? :: Te avisamos, aislamos el equipo si tu plan lo permite y te explicamos los siguientes pasos. Recuperar sistemas se presupuesta aparte.
+Q: ¿Cuánto cuestan las licencias? :: Depende de lo que ya tengas. Te damos el importe por escrito antes de empezar, y quedan a tu nombre. El registro central es la excepción: su alojamiento ya va incluido.
+Q: ¿Es lo mismo que el mantenimiento con seguridad? :: No. El mantenimiento, {p:Mantenimiento con seguridad}, cuida la web: copias, actualizaciones y avisos. No incluye el escudo. La defensa proactiva añade ese filtro y protege también equipos, navegación y datos.
+Q: ¿Tengo que avisar a mis empleados? :: Sí. Antes de activar controles en equipos, navegación o datos hay que informar a la plantilla. Te damos un texto base para que lo revise tu asesoría.
+R: seguridad-empresa, seguridad-web, formacion-phishing
+
 # formacion-phishing | Formación y simulacros de phishing | seguridad | phishing
 T: Formación en ciberseguridad y simulacros de phishing
 D: Sesiones prácticas de ciberseguridad y simulacros de phishing para plantillas pequeñas, con resultados sin nombres.

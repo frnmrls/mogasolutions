@@ -84,6 +84,9 @@ def lee_tarifa(txt):
                     c, resto = int(m[1].replace('.', '')), precio[m.end():]
                     if resto.startswith('/mes'): o['mes'] += c
                     elif not resto.startswith('/hora'): o['uno'] += c * (4 if resto.startswith('/equipo') else 1)
+                k = 5 if 'por equipo' in precio else 1
+                o['mes'] *= k; o['alta'] = d.get('alta', [''])[0]
+                if o['alta']: o['uno'] += int(IMPORTE.search(o['alta'])[1].replace('.', '')) * k
                 ops.append(o)
             TARIFA[n] = dict(id=ancla_de(n), n=n, ops=ops, hace=d['hace'][0], fuera=d['fuera'][0], slugs=[x.strip() for x in d['en'][0].split(',')], lleva=d.get('lleva', [''])[0], g=gid)
             GRUPOS[gid]['filas'].append(TARIFA[n])
@@ -111,7 +114,7 @@ CUANTOS = {'seguridad': sum(len(GRUPOS[g]['filas']) for g in SEG), 'todo': sum(l
 
 
 def precio_txt(o):
-    return ('desde ' if o['tipo'] == 'desde' else '') + o['precio'] + (f' ({iva(o["precio"])} con IVA)' if '€' in o['precio'] else '')
+    return ('desde ' if o['tipo'] == 'desde' else '') + o['precio'] + (f' ({iva(o["precio"])} con IVA)' if '€' in o['precio'] else '') + (f', más {o["alta"]} ({iva(o["alta"].replace("desde ", ""))} con IVA) de puesta en marcha' if o['alta'] else '')
 
 
 def con_precios(t):
@@ -329,6 +332,7 @@ ESCENA = {
     'pentesting': ('#210a17', 'Portátil con una prueba de seguridad, un candado abierto y ganzúas'),
     'seguridad-nube-aws': ('#062538', 'Nube sobre un servidor protegido con un candado'),
     'normas-seguridad': ('#06231a', 'Portapapeles con un plan de cinco pasos y un extintor'),
+    'defensa-proactiva': ('#062538', 'Un negocio pequeño protegido bajo una campana de cristal'),
     'iso-27001': ('#1b2130', 'Archivadores de la ISO 27001, un sello y la lista de controles'),
     'iso-42001': ('#451402', 'Procesador de inteligencia artificial y la lista de usos de una empresa'),
 }

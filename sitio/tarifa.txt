@@ -5,6 +5,7 @@ el generador, también en las líneas «fuera».
   # Nombre del servicio
   en: páginas de servicio donde sale (la primera es la principal)
   precio: cerrado o desde o mes | importe | nombre de la opción, si hay varias formas de contratarlo
+  alta: puesta en marcha que se paga una vez, además de la cuota
   hace: qué se hace por ese precio
   fuera: qué no entra o qué lo sube
   lleva: solo en los packs, para calcular cuánto costaría por separado
@@ -20,7 +21,7 @@ hace: Web de hasta 5 páginas, ficha de Google y tres meses de mantenimiento bá
 fuera: Dominio y alojamiento
 lleva: Web de hasta 5 páginas + Ficha de Google + 3 x Mantenimiento básico
 # Empieza seguro
-en: seguridad-empresa, ciberseguridad
+en: seguridad-empresa, ciberseguridad, defensa-proactiva
 precio: cerrado | 320 €
 hace: Correo protegido, cuentas blindadas para hasta 5 personas y copias de seguridad en hasta 3 equipos
 fuera: Licencias y espacio para las copias
@@ -256,6 +257,62 @@ en: seguridad-nube-aws, ciberseguridad
 precio: cerrado | 390 €
 hace: Accesos, redes, datos expuestos y registros de una cuenta con hasta 10 servicios, con informe y reunión
 fuera: Aplicar cambios, 50 €/hora con presupuesto previo
+
+## seg-proactiva | Defensa proactiva
+# Prevención esencial
+en: defensa-proactiva
+precio: mes | 99 €/mes
+alta: 340 €
+hace: Protección de equipos, navegación protegida y escudo para una web, para un negocio de hasta 10 equipos. Hasta 1 hora al mes de investigación de alertas y resumen mensual
+fuera: Las licencias, que van a tu nombre, las tiendas online, el registro central y la protección contra fugas. Con más de 10 equipos se presupuesta
+# Prevención completa
+en: defensa-proactiva
+precio: mes | 249 €/mes
+alta: 1.190 €
+hace: Todo lo de la esencial, registro central de actividad y protección contra fugas de datos, para un negocio de hasta 10 equipos. Hasta 3 horas al mes de investigación y una reunión cada tres meses
+fuera: Las licencias, que van a tu nombre, y la recuperación tras un ataque. Con más de 10 equipos se presupuesta
+# Escudo para tu web (WAF)
+en: defensa-proactiva, seguridad-web
+precio: mes | 25 €/mes | Una web
+precio: mes | 59 €/mes | Una tienda online
+alta: 150 €
+hace: Un filtro delante de la web que frena ataques comunes y robots. Lo ajustamos y revisamos lo bloqueado cada mes
+fuera: La licencia, si tu web necesita una de pago. No corrige los fallos de la propia web
+# Protección de equipos (EDR)
+en: defensa-proactiva, seguridad-empresa
+precio: mes | 5 €/mes por equipo
+alta: 15 € por equipo
+hace: Más que un antivirus: detecta comportamientos raros y permite aislar el equipo. Revisamos los avisos en días laborables. Mínimo 5 equipos
+fuera: La licencia, los servidores y la investigación a fondo
+# Navegación protegida (proxy o filtro web)
+en: defensa-proactiva
+precio: mes | 19 €/mes | Hasta 10 personas
+precio: mes | 35 €/mes | De 11 a 25 personas
+alta: 90 €
+hace: Bloquea páginas de estafa y descargas peligrosas dentro y fuera de la oficina. Ajustamos las excepciones que pidas
+fuera: La licencia, si hace falta. No se usa para vigilar a personas concretas
+# Protección contra fugas (DLP)
+en: defensa-proactiva
+precio: mes | 39 €/mes
+alta: desde 490 €
+hace: Hasta 10 usuarios y tres reglas que avisan o frenan el envío de datos sensibles por correo o archivos compartidos
+fuera: Una suscripción de Microsoft 365 o Google Workspace que lo permita. Sube con más usuarios o reglas
+# Registro central de actividad (SIEM)
+en: defensa-proactiva
+precio: mes | 129 €/mes
+alta: desde 690 €
+hace: Reúne en un sitio los registros de hasta 10 equipos o servicios, con avisos ajustados y 90 días de historial. Incluye el alojamiento
+fuera: Investigación a fondo. Sube con más equipos, datos o meses de historial
+# Investigación de una alerta
+en: defensa-proactiva, seguridad-empresa
+precio: cerrado | 110 €
+hace: Hasta 2 horas para estudiar un correo, un acceso o un aviso sospechoso y decirte qué es, si te afecta y qué hacer
+fuera: Recuperar sistemas e informes para juicios. Cada hora más, 55 €, siempre con tu permiso
+# Investigación de alertas mensual
+en: defensa-proactiva
+precio: mes | 150 €/mes
+hace: Hasta 3 horas al mes si ya tienes herramientas que generan avisos
+fuera: Atención 24 horas. Las horas no se acumulan
 
 ## seg-normas | Acompañamiento
 # Cuestionarios de clientes y aseguradoras

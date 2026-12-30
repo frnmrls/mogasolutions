@@ -20,7 +20,7 @@
     return {
       total: hay ? (fichas.some((f) => f[3]) ? 'desde ' : '') + escribe(1) : horas ? 'por horas' : 'gratis',
       iva: hay ? `${escribe(1.21)} con IVA` : '',
-      notas: [hay && horas && 'más las horas sueltas', fichas.some((f) => f[4].includes('/equipo')) && 'contando 4 equipos'].filter(Boolean).join(', '),
+      notas: [hay && horas && 'más las horas sueltas', fichas.some((f) => f[4].includes('/equipo')) && 'contando 4 equipos', fichas.some((f) => f[4].includes('por equipo')) && 'contando 5 equipos'].filter(Boolean).join(', '),
     };
   }
 
@@ -63,7 +63,7 @@
     const q = $('#tf-q'), radios = $$('[name=tf-grupo]'), grupos = $$('.tf-g'), nada = $('.tf-nada'), todo = $('.tf-todo');
     const llano = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
     /* Cómo lo llama la gente, y con qué palabra sale en la tarifa */
-    const IGUAL = { sgsi: '27001', iso27001: '27001', iso42001: '42001', certificado: 'iso', certificacion: 'iso', certificar: 'iso', hacker: 'hackeada', hackeo: 'hackeada', hackeado: 'hackeada', virus: 'hackeada', malware: 'hackeada', backup: 'copias', antivirus: 'equipos', email: 'correo', mail: 'correo', ecommerce: 'tienda', chatbot: 'asistente', bot: 'asistente', chat: 'asistente', landing: 'una pagina', app: 'aplicacion', ordenador: 'ordenadores', pc: 'ordenadores', informatico: 'ordenadores', router: 'wifi', nube: 'aws', cloud: 'aws', excel: 'programa', crm: 'gestion de clientes', erp: 'programa', empleados: 'equipo', estafa: 'phishing', reserva: 'citas', logo: 'logotipo', maps: 'ficha', posicionamiento: 'seo', factura: 'correo protegido', hosting: 'dominio', alojamiento: 'dominio', velocidad: 'velocidad', rediseno: 'redisenada', cuota: 'cuotas', soporte: 'hora' };
+    const IGUAL = { firewall: 'escudo', cortafuegos: 'escudo', soc: 'alertas', vigilancia: 'alertas', monitorizacion: 'registro central', fuga: 'fugas', prevenir: 'prevencion', ransomware: 'equipos', sgsi: '27001', iso27001: '27001', iso42001: '42001', certificado: 'iso', certificacion: 'iso', certificar: 'iso', hacker: 'hackeada', hackeo: 'hackeada', hackeado: 'hackeada', virus: 'hackeada', malware: 'hackeada', backup: 'copias', antivirus: 'equipos', email: 'correo', mail: 'correo', ecommerce: 'tienda', chatbot: 'asistente', bot: 'asistente', chat: 'asistente', landing: 'una pagina', app: 'aplicacion', ordenador: 'ordenadores', pc: 'ordenadores', informatico: 'ordenadores', router: 'wifi', nube: 'aws', cloud: 'aws', excel: 'programa', crm: 'gestion de clientes', erp: 'programa', empleados: 'equipo', estafa: 'phishing', reserva: 'citas', logo: 'logotipo', maps: 'ficha', posicionamiento: 'seo', factura: 'correo protegido', hosting: 'dominio', alojamiento: 'dominio', velocidad: 'velocidad', rediseno: 'redisenada', cuota: 'cuotas', soporte: 'hora' };
     const filas = grupos.flatMap((g) => $$('.tf-l>li', g).map((li) => ({ li, g, t: llano(`${$('.tf-x', li).textContent} ${$$('.tf-ops label', li).map((x) => x.textContent).join(' ')} ${$('dd', li).textContent} ${g.dataset.g}`) })));
     busca.hidden = false;
     const filtra = () => {

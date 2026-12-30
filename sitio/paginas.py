@@ -54,10 +54,10 @@ def importe(o, tipo=True):
     g = '€' in o['precio']
     t = IMPORTE.sub(lambda m: f'<b>{m[1]} €</b>', esc(o['precio'])) if g else f'<b>{esc(o["precio"])}</b>'
     cab = f'<small>{TIPO[o["tipo"]]}</small> ' if tipo and g else ''
-    return f'<span class="tf-e">{cab}<span>{t}</span>{f" <small>({iva(o["precio"])} con IVA)</small>" if g else ""}</span>'
+    return f'<span class="tf-e">{cab}<span>{t}</span>{f" <small>({iva(o["precio"])} con IVA)</small>" if g else ""}{f" <small class=tf-alta>Puesta en marcha, {o["alta"]} ({iva(o["alta"].replace("desde ", ""))} con IVA)</small>" if o["alta"] else ""}</span>'
 
 
-def datos_t(i): return [[i['n'], o['uno'], o['mes'], int(o['tipo'] == 'desde'), o['precio'], o['et']] for o in i['ops']]
+def datos_t(i): return [[i['n'], o['uno'], o['mes'], int(o['tipo'] == 'desde' or o['alta'].startswith('desde')), o['precio'] + (f' y puesta en marcha {o["alta"]}' if o['alta'] else ''), o['et']] for o in i['ops']]
 
 
 def fuera_t(i): return 'Qué no entra o lo sube' if re.search(r'[Ss]ube|presupuesta|más,', i['fuera']) else 'Qué no entra'
@@ -90,6 +90,14 @@ def tres_pruebas(p):
     return f'<section class="tf-inicio blanco"><div class="tf-cab"><h2>¿Revisión, auditoría o pentesting?</h2><p>Suenan parecido y no son lo mismo. Si dudas, empieza por el chequeo gratuito y te decimos cuál te toca.</p></div><ul class="tf-packs">{li}</ul></section>'
 
 
+def dos_planes(p):
+    li = ''.join(f'''<li class="{c}"><h3>{esc(i['n'])}</h3><p>{esc(i['hace'])}.</p><p class="tf-no"><b>No entra:</b> {esc(i['fuera'][0].lower() + i['fuera'][1:])}.</p><div>{importe(i['ops'][0])}</div><a class="boton" href="{p.a('contacto/', 'pide=' + i['id'])}">Pedir este plan</a></li>''' for i, c in ((ficha('Prevención esencial'), 'blush'), (ficha('Prevención completa'), 'naranja')))
+    return f'<section class="tf-inicio blanco" id="planes"><div class="tf-cab"><h2>Dos planes para adelantarte</h2><p>Para un negocio de hasta 10 equipos. Las licencias van aparte y a tu nombre, y te damos su importe por escrito antes de empezar. Sin permanencia: se avisa con 30 días.</p></div><ul class="tf-packs dos-p">{li}</ul></section>'
+
+
+ADELANTA = [('Cerrar puertas', 'Muchos ataques buscan fallos conocidos y contraseñas débiles. Es lo primero que corregimos.'), ('Enterarse pronto', 'Un aviso revisado a tiempo permite aislar un equipo antes de que el problema se extienda.'), ('Saber qué pasó', 'Si guardas registro de la actividad, puedes comprobarlo en lugar de suponerlo.')]
+
+
 def cuotas(p):
     fil = ''.join(f'''<tr><th scope="row">{n}</th><td>{importe(i['ops'][0], False)}</td><td>{importe(i['ops'][1], False)}<span class="tf-tot">{con_iva(euros(i['ops'][1]['mes'] * 12))} en total</span></td></tr>''' for n, i in (('Una página', ficha('Web de una página')), ('Hasta 5 páginas', ficha('Web de hasta 5 páginas'))))
     return f'<section class="dos blush"><div class="pega"><h2>Pagar la web en cuotas</h2><p>Es la misma web y otra forma de pagarla. Sale más que el pago único porque las cuotas incluyen el alojamiento y un año de mantenimiento básico.</p><p>Hay un compromiso de 12 meses y después la web es tuya.</p></div><table class="tf-cuotas"><thead><tr><td></td><th scope="col">Pago único</th><th scope="col">En 12 cuotas</th></tr></thead><tbody>{fil}</tbody></table></section>'
@@ -97,6 +105,7 @@ def cuotas(p):
 
 # ---------- Inicio ----------
 PROBLEMAS = [
+    ('Queremos prevenir, sin esperar al primer susto', 'defensa-proactiva'),
     ('La web no trae ni una llamada', 'seo'), ('Vendemos por mensajes y se nos pierden pedidos', 'tiendas-online'), ('No salimos en el mapa cuando nos buscan', 'google-maps'),
     ('Copiamos los mismos datos en tres sitios', 'automatizaciones'), ('Los presupuestos se quedan sin llamar', 'crm'), ('Nuestro Excel solo lo entiende una persona', 'software-a-medida'),
     ('Contestamos lo mismo por WhatsApp todo el día', 'inteligencia-artificial'), ('Los partes de trabajo llegan tarde y mal', 'aplicaciones-moviles'), ('Nos han entrado en la web o en el correo', 'ciberseguridad'),
@@ -153,7 +162,7 @@ MUESTRA = {'webs': 'tienda', 'google': 'maps', 'software': 'app', 'automatizar':
 
 def indice_servicios(p):
     m, _ = migas(p, [('Inicio', ''), ('Servicios', 'servicios/')])
-    s = f'<section class="p-hero naranja">{m}<h1>Todo lo que podemos hacer por tu negocio</h1><p class="lead">Veinticinco servicios en cinco grupos. Cada uno tiene su página con lo que incluye, el precio, lo que lo hace subir y cuándo no te conviene. Si no sabes cuál es el tuyo, <a href="{p.a("contacto/")}">cuéntanos qué te pasa</a>.</p></section>'
+    s = f'<section class="p-hero naranja">{m}<h1>Todo lo que podemos hacer por tu negocio</h1><p class="lead">Veintiséis servicios en cinco grupos. Cada uno tiene su página con lo que incluye, el precio, lo que lo hace subir y cuándo no te conviene. Si no sabes cuál es el tuyo, <a href="{p.a("contacto/")}">cuéntanos qué te pasa</a>.</p></section>'
     for f, n, c in FAMILIAS:
         li = ''.join(f'<li><a href="{p.a("servicios/" + x["slug"] + "/")}"><b>{esc(x["nombre"])}</b><span>{esc(x["corto"])}</span></a></li>' for x in DE[f])
         s += f'<section id="{f}" class="{"blanco" if c == "naranja" else c}"><div><h2>{esc(n)}</h2><ul class="lista">{li}</ul></div>{mock(MUESTRA[f], True)}</section>'
@@ -165,7 +174,7 @@ escribe('servicios/', 'Servicios de diseño web, software y seguridad', 'Página
         [migas(Pag('servicios/'), [('Inicio', ''), ('Servicios', 'servicios/')])[1], {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': s['nombre'], 'url': f'{BASE}/servicios/{s["slug"]}/'} for i, s in enumerate(SERVICIOS.values())]}], prioridad=.9)
 
 # Color del lateral en la cabecera de cada servicio
-PANEL = {'paginas-web': '#2c4f48', 'tiendas-online': '#1f3f94', 'wordpress': '#d99a22', 'mantenimiento-web': '#c04114', 'diseno-de-marca': '#d99a22', 'dominios-correo-hosting': '#164391', 'automatizaciones': '#164391', 'inteligencia-artificial': '#0f4a3b', 'transformacion-digital': '#0f4a3b', 'seguridad-web': '#c04114', 'seguridad-empresa': '#164391', 'formacion-phishing': '#d99a22', 'normas-seguridad': '#0f4a3b', 'iso-27001': '#164391', 'iso-42001': '#c04114'}
+PANEL = {'paginas-web': '#2c4f48', 'tiendas-online': '#1f3f94', 'wordpress': '#d99a22', 'mantenimiento-web': '#c04114', 'diseno-de-marca': '#d99a22', 'dominios-correo-hosting': '#164391', 'automatizaciones': '#164391', 'inteligencia-artificial': '#0f4a3b', 'transformacion-digital': '#0f4a3b', 'seguridad-web': '#c04114', 'seguridad-empresa': '#164391', 'formacion-phishing': '#d99a22', 'normas-seguridad': '#0f4a3b', 'iso-27001': '#164391', 'iso-42001': '#c04114', 'defensa-proactiva': '#164391'}
 VIVOS = {'wordpress', 'ia'}
 AVISO = {'wordpress': 'Pruébalo: cambia el titular o el color. El negocio es inventado.', 'ia': 'Pruébalo: pulsa una pregunta. Es una demostración con respuestas preparadas.'}
 
@@ -191,15 +200,17 @@ for s in SERVICIOS.values():
         nombre, opcion = ('Gestión de clientes', primero['ops'][1]) if slug == 'crm' else (primero['n'], primero['ops'][0])
         desde_t = 'El primer chequeo es gratis' if opcion['precio'] == 'Gratis' else f'{esc(nombre)}: {precio_txt(opcion)}'
         suyos = [i for i in PACKS if slug in i['slugs']] + precio
+        if slug == 'defensa-proactiva': suyos = [i for i in precio if not i['n'].startswith('Prevención')] + [i for i in PACKS if slug in i['slugs']]
         frentes = [SERVICIOS[x] for x in AFINA] if slug == 'ciberseguridad' else []
+        pro = slug == 'defensa-proactiva'
         guia = next((g for g in GUIAS.values() if g['serv'] == slug), None)
         lig = f'<p><a class="enlace" href="{p.a("guias/" + guia["slug"] + "/")}">{esc(uno(guia["d"], "T"))}</a></p>' if guia else ''
         aviso = AVISO.get(s['mock'], 'Los datos de la pantalla son un ejemplo inventado.')
-        return f'''<section class="s-hero {c}{' lateral' if slug in PANEL else ''}"{f' style="--pan:{PANEL[slug]}"' if slug in PANEL else ''}><div>{m}<h1>{esc(uno(d, 'H'))}</h1><p class="lead">{esc(uno(d, 'L'))}</p><p class="desde">{desde_t}</p><div class="acc"><a class="boton" href="{p.a('contacto/', slug)}">Pedir presupuesto</a><a class="enlace" href="#precios">Ver precios</a></div></div>
+        return f'''<section class="s-hero {c}{' lateral' if slug in PANEL else ''}"{f' style="--pan:{PANEL[slug]}"' if slug in PANEL else ''}><div>{m}<h1>{esc(uno(d, 'H'))}</h1><p class="lead">{esc(uno(d, 'L'))}</p><p class="desde">{desde_t}</p><div class="acc">{f'<a class="boton" href="{p.a("contacto/", "pide=chequeo-gratuito")}">Pide tu chequeo gratuito</a><a class="enlace" href="#planes">Ver planes y precios</a>' if pro else f'<a class="boton" href="{p.a("contacto/", slug)}">Pedir presupuesto</a><a class="enlace" href="#precios">Ver precios</a>'}</div></div>
 <div>{mock(s['mock'], True, s['mock'] in VIVOS)}<p class="nota-ej" style="margin-top:14px">{aviso}</p></div></section>
-{f'''<section class="sigue blush"><h2>Elige por dónde empezar</h2><ul>{"".join(f'<li><a href="{p.a("servicios/" + x["slug"] + "/")}"><b>{esc(x["nombre"])}</b><span>{esc(x["corto"])}</span></a></li>' for x in frentes)}</ul></section>''' if frentes else ''}<section class="dos blanco tf-serv" id="precios"><div class="pega"><h2>Qué se hace por cada precio</h2><p>{'Con precio cerrado pagas lo que pone si tu caso encaja en lo descrito. ' if any(o['tipo'] == 'cerrado' for i in suyos for o in i['ops']) else ''}{'«Desde» es el caso más sencillo, y el tuyo va por escrito antes de empezar.' if any(o['tipo'] == 'desde' for i in suyos for o in i['ops']) else ''}</p><p><a class="enlace" href="{p.a('precios/', 'ciberseguridad' if s['fam'] == 'seguridad' and slug != 'servicio-tecnico' else '')}">{'Ver los {n:seguridad} servicios de seguridad' if s['fam'] == 'seguridad' and slug != 'servicio-tecnico' else 'Ver toda la tarifa'}</a></p></div><ul class="tf-l">{''.join(map(fila, suyos))}</ul></section>
-{cuotas(p) if slug == 'paginas-web' else tres_pruebas(p) if slug in ('ciberseguridad', 'seguridad-web', 'pentesting') else ''}<section class="dos {'blanco' if slug in ('paginas-web', 'ciberseguridad', 'seguridad-web', 'pentesting') else 'blush'}" id="incluye"><div class="pega"><h2>Qué sabemos hacer</h2><p>Lo que entra en cada precio está más arriba. Si necesitas algo que no sale allí, te lo presupuestamos antes.</p></div>{dl(d['I'])}</section>
-{'' if not tipos else f'''<section class="tipos vino"><h2>{esc(uno(d, 'V'))}</h2><ul>{''.join(f'<li><h3>{esc(a)}</h3><p>{esc(b)}</p><em>{esc(z)}</em></li>' for a, b, z in tipos)}</ul><p class="nota-ej" style="margin-top:20px">Los plazos son orientativos. El tuyo va por escrito en el presupuesto.</p></section>'''}
+{f'''<section class="sigue blush"><h2>Elige por dónde empezar</h2><ul>{"".join(f'<li><a href="{p.a("servicios/" + x["slug"] + "/")}"><b>{esc(x["nombre"])}</b><span>{esc(x["corto"])}</span></a></li>' for x in frentes)}</ul></section>''' if frentes else ''}{f'''<section class="razones blush" style="--k:3">{"".join(f"<div><h2>{esc(a)}</h2><p>{esc(b)}</p></div>" for a, b in ADELANTA)}</section>{dos_planes(p)}''' if pro else ''}<section class="dos {'blush' if pro else 'blanco'} tf-serv" id="precios"><div class="pega"><h2>{'También por separado' if slug == 'defensa-proactiva' else 'Qué se hace por cada precio'}</h2><p>{'Con precio cerrado pagas lo que pone si tu caso encaja en lo descrito. ' if any(o['tipo'] == 'cerrado' for i in suyos for o in i['ops']) else ''}{'«Desde» es el caso más sencillo, y el tuyo va por escrito antes de empezar.' if any(o['tipo'] == 'desde' for i in suyos for o in i['ops']) else ''}</p><p><a class="enlace" href="{p.a('precios/', 'ciberseguridad' if s['fam'] == 'seguridad' and slug != 'servicio-tecnico' else '')}">{'Ver los {n:seguridad} servicios de seguridad' if s['fam'] == 'seguridad' and slug != 'servicio-tecnico' else 'Ver toda la tarifa'}</a></p></div><ul class="tf-l">{''.join(map(fila, suyos))}</ul></section>
+{cuotas(p) if slug == 'paginas-web' else tres_pruebas(p) if slug in ('ciberseguridad', 'seguridad-web', 'pentesting') else ''}<section class="dos {'blanco' if slug in ('defensa-proactiva', 'paginas-web', 'ciberseguridad', 'seguridad-web', 'pentesting') else 'blush'}" id="incluye"><div class="pega"><h2>Qué sabemos hacer</h2><p>Lo que entra en cada precio está más arriba. Si necesitas algo que no sale allí, te lo presupuestamos antes.</p></div>{dl(d['I'])}</section>
+{'' if not tipos else f'''<section class="tipos vino"><h2>{esc(uno(d, 'V'))}</h2><ul>{''.join(f'<li><h3>{esc(a)}</h3><p>{esc(b)}</p><em>{esc(z)}</em></li>' for a, b, z in tipos)}</ul>{'' if pro else '<p class="nota-ej" style="margin-top:20px">Los plazos son orientativos. El tuyo va por escrito en el presupuesto.</p>'}</section>'''}
 <section class="hechura blush"><div class="lado-f">{escena(p, slug, 'ancha')}</div><div><h2>Cómo lo hacemos</h2><ol class="pasos en-v">{''.join(f'<li><h3>{esc(a)}</h3><p>{esc(b)}</p></li>' for a, b in d['P'])}</ol></div></section>
 <section class="mitades"><div class="granate"><h2>Qué hace que cueste más o menos</h2><ul>{''.join(f'<li>{esc(x[0])}</li>' for x in d['E'])}</ul><p>Antes de empezar tienes el precio final por escrito.</p>{lig}</div><div class="naranja"><h2>Cuándo no te lo recomendamos</h2><ul>{''.join(f'<li>{esc(x[0])}</li>' for x in d['N'])}</ul></div></section>
 <section class="dos blanco"><h2>Preguntas sobre {esc(s['nombre'][0].lower() + s['nombre'][1:] if not s['nombre'].startswith(('CRM', 'SaaS', 'WordPress', 'Google')) else s['nombre'])}</h2><div>{faqs(fq)}</div></section>
@@ -271,6 +282,8 @@ CONDICIONES = [
     ('Mantenimiento sin permanencia', 'Puedes dejarlo cuando quieras. Solo las webs en cuotas tienen compromiso de 12 meses.'),
     ('Webs hechas por otros', 'Antes de empezar el mantenimiento hace falta la revisión de seguridad, {p:Revisión de seguridad web}.'),
     ('Pruebas de seguridad', 'Solo en sistemas tuyos y con autorización firmada. Ninguna prueba garantiza que no exista ningún fallo.'),
+    ('Controles en equipos y datos', 'Antes de activar controles en equipos, navegación o datos hay que informar a la plantilla. Te damos un texto base para que lo revise tu asesoría.'),
+    ('Licencias de seguridad', 'Van aparte y a tu nombre. Te damos el importe por escrito antes de empezar.'),
     ('Confidencialidad', 'Lo que nos cuentes se usa para el trabajo contratado y nada más.'),
 ]
 FILTROS = [('webs', 'Webs y tiendas'), ('extras', 'Extras'), ('google', 'Google'), ('software', 'Programas'), ('soporte', 'Por horas'), ('ciberseguridad', 'Ciberseguridad')]

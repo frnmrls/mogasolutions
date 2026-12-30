@@ -111,6 +111,7 @@ I: Revisión de la nube :: Quién puede hacer qué en AWS, almacenamiento expues
 I: Revisión de código :: Fallos, claves a la vista y componentes inseguros, también en proyectos creados con IA.
 I: Correo y suplantación :: SPF, DKIM y DMARC, doble factor y reglas raras en los buzones, que es por donde llegan los fraudes de facturas.
 I: Red y equipos :: Wifi, accesos remotos, copias y equipos sin actualizar.
+I: Defensa proactiva :: Escudo para la web, protección de equipos y revisión de avisos, para adelantarse al ataque.
 I: Normas ISO :: Preparación, mantenimiento y auditoría interna de ISO 27001 e ISO 42001.
 I: Informe en dos partes :: Una página para quien decide y el detalle técnico para quien lo arregla.
 I: Nueva prueba :: Corregido el fallo, volvemos a comprobarlo.

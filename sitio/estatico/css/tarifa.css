@@ -53,3 +53,6 @@
   .con-barra footer{padding-bottom:160px}
 }
 @media print{.tf-barra,.tf-busca{display:none}}
+.tf-packs.dos-p{grid-template-columns:repeat(2,minmax(0,1fr))}.tf-packs.dos-p p{max-width:32em}.tf-alta{white-space:normal}
+@media(max-width:900px){.tf-packs.dos-p{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.tf-packs.dos-p .tf-e>span{font-size:12.6vw}}
