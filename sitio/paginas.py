@@ -7,7 +7,7 @@ GENERALES = {
         ('¿La primera reunión se paga?', 'No. Sirve para saber si podemos ayudarte y si encajamos. Puede ser en tu negocio, por teléfono o por videollamada.'),
         ('No sé qué necesito. ¿Os puedo escribir igual?', 'Sí, es lo más habitual. Cuéntanos qué te está dando problemas y nosotros le ponemos nombre.'),
         ('¿Trabajáis con autónomos y negocios pequeños?', 'Sí. Hay proyectos de una página y proyectos de meses. Lo importante es que te compense.'),
-        ('¿Trabajáis fuera de Seseña?', 'En persona vamos a los pueblos que tenemos a unos veinte minutos: Borox, Esquivias, Yeles, Illescas, Valdemoro, Ciempozuelos, Aranjuez, Pinto, Parla y Getafe. A distancia trabajamos con toda España.'),
+        ('¿Trabajáis fuera de Seseña?', 'En persona vamos a los municipios que tenemos cerca: Borox, Esquivias, Yeles, Illescas, Yuncos, Valdemoro, Ciempozuelos, San Martín de la Vega, Aranjuez, Ocaña, Pinto, Parla, Griñón, Getafe, Leganés y Fuenlabrada. A distancia trabajamos con toda España.'),
     ],
     'Precio y pagos': [
         ('¿Cómo ponéis el precio?', 'Con precio cerrado pagas lo que pone si tu caso encaja en lo descrito. «Desde» es el precio del caso más sencillo: al lado está cuánto suma cada cosa que lo hace subir, y el importe final te lo damos por escrito antes de empezar.'),
@@ -401,12 +401,12 @@ escribe('precios/', 'Precios de páginas web, software y ciberseguridad', 'Tarif
 # ---------- Zonas ----------
 def zonas(p):
     m, _ = migas(p, [('Inicio', ''), ('Zonas', 'zonas/')])
-    return f'''<section class="p-hero blush">{m}<h1>Cerca, para poder ir a verlo</h1><p class="lead">Estamos en Seseña. En estos municipios podemos reunirnos en tu negocio, ver el problema delante y volver si hace falta. Elige el tuyo y te contamos qué hacemos allí.</p>{vias(p)}<p class="nota-ej" style="margin-top:44px">Esquema de carreteras, no está a escala. A Parla se llega desde la A-4 por Pinto. Si tu pueblo no sale y está a unos veinte minutos de Seseña, también vamos.</p></section>
+    return f'''<section class="p-hero blush">{m}<h1>Cerca, para poder ir a verlo</h1><p class="lead">Estamos en Seseña. En estos municipios podemos reunirnos en tu negocio, ver el problema delante y volver si hace falta. Elige el tuyo y te contamos qué hacemos allí.</p>{vias(p)}<p class="nota-ej" style="margin-top:44px">Esquema de carreteras, no está a escala. Si tu pueblo no sale, pregúntanos: si nos pilla cerca, también vamos.</p></section>
 <section class="dos blanco"><h2>Qué ganas con alguien de la zona</h2>{dl([('Vemos el problema delante', 'Cómo entra un pedido en el almacén o por qué no llega la wifi al fondo no se entiende en una videollamada.'), ('Conocemos a tu clientela', 'Sabemos que en Seseña se dice «El Quiñón» y que a mucha gente le pilla mejor Valdemoro que Toledo. Eso acaba en la web y Google lo agradece.'), ('Respuesta presencial', 'Para equipos, redes y arranques difíciles, vamos.'), ('Y si estás lejos', 'Trabajamos igual por videollamada. La mayor parte de una web o un programa se hace a distancia.')])}</section>
 {final(p, '¿Quedamos en tu negocio?', 'Dinos en qué pueblo estás y qué necesitas.')}'''
 
 
-escribe('zonas/', 'Diseño web en La Sagra y el sur de Madrid', 'Trabajamos en persona en Seseña, Borox, Esquivias, Yeles, Illescas, Valdemoro, Ciempozuelos, Aranjuez, Pinto, Parla y Getafe. Elige tu municipio.', zonas, [migas(Pag('zonas/'), [('Inicio', ''), ('Zonas', 'zonas/')])[1]])
+escribe('zonas/', 'Diseño web en La Sagra y el sur de Madrid', 'Trabajamos en persona en Seseña, Valdemoro, Pinto, Getafe, Leganés, Fuenlabrada, Parla, Aranjuez, Ocaña, Illescas y pueblos de alrededor. Elige el tuyo.', zonas, [migas(Pag('zonas/'), [('Inicio', ''), ('Zonas', 'zonas/')])[1]])
 
 for z in ZONAS.values():
     d, ruta = z['d'], f'zonas/{z["slug"]}/'
@@ -423,7 +423,7 @@ for z in ZONAS.values():
 <section class="cerca blanco"><h2>También cerca</h2>{pueblos(p, [r.strip() for r in uno(d, 'R').split(',')])}</section>
 {final(p, f'¿Tienes un negocio en {z["nombre"]}?', 'Cuéntanos qué haces y qué te gustaría que funcionara mejor. La primera conversación es gratis.', foto=foto)}'''
 
-    ld = {'@type': 'Service', 'name': f'Diseño web y soluciones digitales en {z["nombre"]}', 'provider': {'@id': ID('negocio')}, 'description': uno(d, 'L'), 'url': f'{BASE}/{ruta}', 'areaServed': {'@type': 'City', 'name': z['nombre'], 'containedInPlace': {'@type': 'AdministrativeArea', 'name': z['prov']}}}
+    ld = {'@type': 'Service', 'name': f'Diseño web y soluciones digitales en {z["nombre"]}', 'provider': {'@id': ID('negocio')}, 'description': uno(d, 'L'), 'url': f'{BASE}/{ruta}', 'areaServed': [{'@type': 'City', 'name': n, 'containedInPlace': {'@type': 'AdministrativeArea', 'name': z['prov']}} for n in z['muni']]}
     escribe(ruta, uno(d, 'T'), uno(d, 'D'), zona, [migas(Pag(ruta), [('Inicio', ''), ('Zonas', 'zonas/'), (z['nombre'], ruta)])[1], ld, ld_faq(d['Q'])], clara=True)
 
 

@@ -177,6 +177,9 @@ assert set(NEC) == set(SERVICIOS), set(SERVICIOS) - set(NEC)
 ZONAS = {}
 for (slug, nombre, prov, via), l in bloques('zonas.txt'):
     ZONAS[slug] = dict(slug=slug, nombre=nombre, prov=prov, via=via, d=campos(l))
+    # P: municipios de la página, si son varios. V: páginas antiguas que ahora llevan a esta
+    ZONAS[slug]['muni'] = [x.strip() for x in ZONAS[slug]['d'].get('P', [[nombre]])[0][0].split(',')]
+    ZONAS[slug]['antes'] = [x.strip() for x in ZONAS[slug]['d'].get('V', [['']])[0][0].split(',') if x.strip()]
 
 GUIAS = {}
 for (slug, serv), l in bloques('guias.txt'):
@@ -245,7 +248,7 @@ def migas(p, pasos):
 
 
 ID = lambda x: f'{BASE}/#{x}'
-AREAS = [{'@type': 'City', 'name': z['nombre']} for z in ZONAS.values()] + [{'@type': 'Country', 'name': 'España'}]
+AREAS = [{'@type': 'City', 'name': m} for z in ZONAS.values() for m in z['muni']] + [{'@type': 'Country', 'name': 'España'}]
 
 
 def negocio(ruta):
@@ -340,15 +343,19 @@ def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, inde
 FOTO_ZONA = {
     'sesena': ('cafeteria-c', 'desayunar en seseña', 'Café Lucera', 'Cafetería, a 300 metros'),
     'illescas': ('taller-a', 'taller de furgonetas illescas', 'Taller Vega', 'Taller para empresas y flotas'),
-    'esquivias': ('reformas-b', 'reformar cocina esquivias', 'Reformas Alba', 'Oficio con base en casa'),
+    'borox-esquivias-yeles': ('reformas-b', 'reformar cocina esquivias', 'Reformas Alba', 'Oficio con base en casa'),
+    'yuncos': ('taller-c', 'taller mecánico yuncos', 'Taller Vega', 'Taller mecánico'),
+    'leganes': ('cafeteria-b', 'cafetería en zarzaquemada', 'Café Lucera', 'Cafetería de barrio'),
+    'fuenlabrada': ('tienda-a', 'jarrones al por mayor fuenlabrada', 'Casa Tinaja', 'Cerámica para tiendas y particulares'),
+    'grinon-cubas-torrejon': ('reformas-a', 'reformas en griñón', 'Reformas Alba', 'Empresa de reformas'),
+    'san-martin-de-la-vega': ('cafeteria-a', 'comer en san martín de la vega', 'Café Lucera', 'Cafetería con terraza'),
+    'ocana': ('tienda-b', 'cerámica hecha a mano ocaña', 'Casa Tinaja', 'Taller y tienda de cerámica'),
     'valdemoro': ('reformas-a', 'reformas de pisos valdemoro', 'Reformas Alba', 'Empresa de reformas'),
     'ciempozuelos': ('tienda-c', 'cerámica ciempozuelos', 'Casa Tinaja', 'Tienda y taller de cerámica'),
     'aranjuez': ('cafeteria-a', 'desayunar en aranjuez', 'Café Lucera', 'Cafetería con terraza'),
     'pinto': ('taller-c', 'cambiar neumáticos pinto', 'Taller Vega', 'Taller mecánico'),
     'getafe': ('taller-b', 'taller mecánico getafe', 'Taller Vega', 'Taller mecánico'),
     'parla': ('reformas-c', 'reformas de baños parla', 'Reformas Alba', 'Empresa de reformas'),
-    'borox': ('tienda-b', 'cerámica hecha a mano borox', 'Casa Tinaja', 'Taller y tienda de cerámica'),
-    'yeles': ('cafeteria-b', 'merendar en yeles', 'Café Lucera', 'Cafetería de barrio'),
 }
 CIERRES = ['cafeteria-c', 'tienda-b', 'taller-b', 'reformas-b', 'cafeteria-b', 'tienda-c', 'taller-c', 'reformas-c']
 
@@ -433,7 +440,7 @@ def vias(p, h='h3'):
     def linea(nombre, paradas, cl=''):
         li = ''.join(f'<a href="{p.a("zonas/" + z + "/")}"{" class=casa" if z == "sesena" else ""}>{ZONAS[z]["nombre"]}<small>{t}</small></a>' for z, t in paradas)
         return f'<div class="via{cl}" style="--k:{len(paradas)}"><b>{nombre}</b>{li}</div>'
-    return '<div class="vias">' + linea('A-4', [('getafe', 'Industria y tecnología'), ('parla', 'Comercio de barrio'), ('pinto', 'Empresas de servicio'), ('valdemoro', 'Clínicas y academias'), ('ciempozuelos', 'Comercio y huerta'), ('sesena', 'Estamos aquí'), ('aranjuez', 'Hostelería y turismo')]) + linea('CM-4010', [('sesena', 'Estamos aquí'), ('borox', 'Comercio y casas rurales'), ('esquivias', 'Oficios y autónomos'), ('yeles', 'Vecinos recién llegados'), ('illescas', 'Industria y logística')], ' cm') + '</div>'
+    return '<div class="vias">' + linea('A-4', [('getafe', 'Industria y tecnología'), ('pinto', 'Empresas de servicio'), ('valdemoro', 'Clínicas y academias'), ('sesena', 'Estamos aquí'), ('aranjuez', 'Hostelería y turismo'), ('ocana', 'Comercio y bodegas')]) + linea('Sur de Madrid', [('leganes', 'Barrios y empresas'), ('fuenlabrada', 'Mayoristas y naves'), ('parla', 'Comercio de barrio'), ('grinon-cubas-torrejon', 'Servicios a domicilio'), ('ciempozuelos', 'Comercio y huerta'), ('san-martin-de-la-vega', 'Hostelería y visitas')], ' sur') + linea('CM-4010 y La Sagra', [('sesena', 'Estamos aquí'), ('borox-esquivias-yeles', 'Oficios y casas rurales'), ('illescas', 'Industria y logística'), ('yuncos', 'Talleres y comercio')], ' cm') + '</div>'
 
 
 exec(con_precios((AQUI / 'paginas.py').read_text()))
@@ -452,6 +459,8 @@ if not VISTA:
     (SALIDA / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{BASE}/{x["ruta"]}</loc><lastmod>{HOY}</lastmod></url>\n' for x in idx) + '</urlset>\n')
     (SALIDA / 'robots.txt').write_text('User-agent: *\nAllow: /\n' + (f'\nSitemap: {BASE}/sitemap.xml\n' if INDEXAR else ''))  # sin indexar, los buscadores tienen que poder entrar para leer el noindex
     (SALIDA / '_headers').write_text(CABECERAS + ('' if INDEXAR else '  X-Robots-Tag: noindex\n'))
+    # Direcciones antiguas: Cloudflare las lleva a la página nueva
+    (SALIDA / '_redirects').write_text(''.join(f'/zonas/{a}{b} /zonas/{z["slug"]}/ 301\n' for z in ZONAS.values() for a in z['antes'] for b in ('', '/')))
     (SALIDA / 'llms.txt').write_text('# MOGA Solutions\n\n> Estudio de Seseña (Toledo) que hace páginas web, tiendas online, aplicaciones, software a medida, automatizaciones y ciberseguridad para negocios. Lo dirige un ingeniero de seguridad en la nube.\n\nTrabaja en persona en Seseña, La Sagra y el sur de Madrid, y a distancia en toda España.\n\n' +
         '## Servicios\n' + ''.join(f'- [{s["nombre"]}]({BASE}/servicios/{s["slug"]}/): {uno(s["d"], "L")}\n' for s in SERVICIOS.values()) +
         '\n## Zonas\n' + ''.join(f'- [{z["nombre"]}]({BASE}/zonas/{z["slug"]}/): {uno(z["d"], "D")}\n' for z in ZONAS.values()) +

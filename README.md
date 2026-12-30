@@ -4,7 +4,7 @@ Web de MOGA Solutions. HTML, CSS y JavaScript sin dependencias.
 
 ## La web completa: `web/`
 
-56 páginas: 26 servicios, 11 zonas, 7 guías, precios, preguntas, contacto y textos legales. `web/` se genera, así que los cambios se hacen en `sitio/`:
+60 páginas: 26 servicios, 15 zonas, 7 guías, precios, preguntas, contacto y textos legales. `web/` se genera, así que los cambios se hacen en `sitio/`:
 
 ```sh
 python3 sitio/generar.py      # escribe web/

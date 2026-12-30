@@ -56,7 +56,7 @@ section{padding:clamp(80px,13vh,170px) var(--margen)}
 .via{position:relative;display:grid;grid-template-columns:repeat(var(--k),minmax(0,1fr));padding-top:42px}
 .via::before{content:"";position:absolute;top:12px;left:0;right:0;height:10px;border-radius:5px;background:#1553a8}
 .via>b{position:absolute;top:-24px;right:0;padding:4px 12px;border-radius:7px;background:#1553a8;color:#fff;border:2px solid #fff;font-size:17px;line-height:1.2}
-.via.cm::before,.via.cm>b{background:#c9540a}
+.via.cm::before,.via.cm>b{background:#c9540a}.via.sur::before,.via.sur>b{background:#1c6b45}
 .via a{position:relative;text-decoration:none;font-weight:750;font-size:clamp(17px,1.72vw,32px);letter-spacing:-.035em;line-height:1.05;padding:8px 10px 8px 0}
 .via a::before{content:"";position:absolute;top:-38px;left:0;width:26px;height:26px;border-radius:50%;background:#fff;border:6px solid var(--vino);transition:background .2s}.via a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:3px}.via a:hover::before,.via .casa::before{background:var(--naranja)}
 .via small{display:block;margin-top:6px;font-size:15px;font-weight:500;letter-spacing:0;line-height:1.3}
