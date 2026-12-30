@@ -12,7 +12,7 @@ GENERALES = {
     'Precio y pagos': [
         ('¿Cómo ponéis el precio?', 'Con precio cerrado pagas lo que pone si tu caso encaja en lo descrito. «Desde» es el precio del caso más sencillo: al lado está cuánto suma cada cosa que lo hace subir, y el importe final te lo damos por escrito antes de empezar.'),
         ('¿Cómo se paga?', 'La mitad al empezar y la mitad al entregar. Las cuotas se pagan cada mes. Los proyectos largos se dividen por fases.'),
-        ('¿Puede subir el precio a mitad de proyecto?', 'Solo si cambia lo que pides. En ese caso te decimos cuánto cuesta el cambio y decides antes de que lo hagamos.'),
+        ('¿Puede subir el precio a mitad de proyecto?', 'Solo si cambia lo que pides. Si calculamos mal las horas, lo asumimos nosotros. Si eres tú quien pide un cambio, te decimos cuánto cuesta el cambio y decides antes de que lo hagamos.'),
         ('¿Los precios llevan IVA?', 'Ponemos primero el precio sin IVA y, entre paréntesis, con IVA. En el presupuesto también salen las dos cifras.'),
         ('¿Puedo pagar la web en cuotas?', 'Sí, en 12 meses. La de una página, {p:Web de una página/2}, que suman {t:Web de una página/2}. La de hasta 5 páginas, {p:Web de hasta 5 páginas/2}, que suman {t:Web de hasta 5 páginas/2}. Es más que el pago único porque incluye el alojamiento y un año de mantenimiento básico. Al acabar, la web es tuya.'),
         ('¿Qué gastos quedan después?', 'En una web, el dominio (la dirección, entre 10 y 20 € al año) y el alojamiento (el sitio donde está guardada, entre 70 y 150 € al año para una web pequeña). Según el caso, también el correo o algún programa. Los pagas tú directamente a esas empresas. En la página de precios están los importes orientativos, y te damos los tuyos antes de empezar. El mantenimiento es opcional.'),
@@ -156,7 +156,7 @@ def casos(p):
         tot = sum(v for _, v in fil)
         ot = ' '.join(f'{t["n"]}: {en_linea(t)}.' for t in i['otros'])
         return f'''<details><summary>{esc(c['titulo'])}<small>{euros(tot)} ({euros(tot * 1.21)} con IVA){f" y {con_iva(euros(cu) + '/mes')}" if cu else ""}</small></summary><table><thead><tr><td></td><th scope="col">Sin IVA</th><th scope="col">Con IVA</th></tr></thead><tbody>{''.join(f'<tr><th scope="row">{esc(a)}</th><td>{euros(v)}</td><td>{euros(v * 1.21)}</td></tr>' for a, v in fil)}</tbody><tfoot><tr><th scope="row">Total, una sola vez</th><td>{euros(tot)}</td><td>{euros(tot * 1.21)}</td></tr>{f'<tr><th scope="row">Y cada mes</th><td>{euros(cu)}</td><td>{euros(cu * 1.21)}</td></tr>' if cu else ''}</tfoot></table>{f'<p><b>Aparte, a otras empresas.</b> {esc(ot)}</p>' if ot else ''}{''.join(f'<p>{esc(x)}</p>' for x in c['notas'])}</details>'''
-    return f'''<section class="dos blush casos" id="desde"><div class="pega"><h2>¿Y si pone «desde»?</h2><p>Partes del caso más sencillo y sumas solo lo que necesites. En cada servicio está la lista con el precio de cada añadido. Aquí tienes seis casos inventados, ya sumados.</p><ul class="reglas"><li><b>Si cambias de idea,</b> te decimos el precio del cambio y decides antes de hacerlo.</li><li><b>Si no aparece en la lista,</b> recibes un precio cerrado por escrito.</li><li><b>Si algo no te hace falta,</b> te lo decimos y no lo incluimos.</li></ul></div><div>{''.join(map(uno_, CASOS))}</div></section>'''
+    return f'''<section class="dos blush casos" id="desde"><div class="pega"><h2>¿Y si pone «desde»?</h2><p>Partes del caso más sencillo y sumas solo lo que necesites. En cada servicio está la lista con el precio de cada añadido. Aquí tienes seis casos inventados, ya sumados.</p><ul class="reglas"><li><b>Si calculamos mal las horas,</b> lo asumimos nosotros.</li><li><b>Si cambias de idea,</b> te decimos el precio del cambio y decides antes de hacerlo.</li><li><b>Si no aparece en la lista,</b> recibes un precio cerrado por escrito.</li><li><b>Si algo no te hace falta,</b> te lo decimos y no lo incluimos.</li></ul></div><div>{''.join(map(uno_, CASOS))}</div></section>'''
 
 
 def terceros(p):
@@ -359,6 +359,7 @@ escribe('como-trabajamos/', 'Cómo trabajamos, paso a paso', 'Así es un proyect
 
 # ---------- Precios ----------
 CONDICIONES = [
+    ('Si nos equivocamos al calcular', 'Si calculamos mal las horas, lo asumimos nosotros. Tú pagas el precio que aceptaste por escrito.'),
     ('Pago', 'La mitad al empezar y la mitad al entregar. Las cuotas se pagan cada mes.'),
     ('Plazos', 'Una página en 7 días y hasta 5 páginas en 15, desde que tenemos tus textos y fotos.'),
     ('Cambios fuera de lo descrito', 'Se hacen por horas o con presupuesto, siempre con tu visto bueno antes.'),
