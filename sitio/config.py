@@ -1,6 +1,6 @@
 """Lo único que hay que rellenar antes de publicar la web."""
 
-DOMINIO = ''        # 'https://www.tudominio.es' (sin barra final), o la dirección provisional del alojamiento
+DOMINIO = 'https://web.mogasolutions.workers.dev'  # 'https://www.tudominio.es' (sin barra final), o la dirección provisional del alojamiento
 INDEXAR = False     # True cuando estén el dominio definitivo, el contacto y los textos legales
 CORREO = ''         # 'hola@tudominio.es'
 WHATSAPP = ''       # con prefijo y sin espacios: '34600000000'
