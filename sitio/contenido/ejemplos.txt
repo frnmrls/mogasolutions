@@ -3,26 +3,26 @@ Presupuestos completos de ejemplo. Los importes salen de tarifa.txt y de tercero
 L: qué necesita, en una frase
 S: servicio de la tarifa | meses (si es una cuota)
 O: clave de terceros | cuántos (personas u ordenadores)
+Y: servicio anual que empieza a pagarse el segundo año
 A: aclaraciones, una por línea
 
 # bar | Un bar que empieza de cero
 L: Quiere salir en el mapa de Google y una web con la carta.
-S: Web de una página
-S: Ficha de Google
+S: Negocio local
 S: Carta QR
-O: dominio | 1
-O: alojamiento | 1
+Y: Alojamiento y dominio
 A: Los textos y las fotos los pone el bar. Si prefiere que los textos se los escribamos, son {p:Textos de la web} más.
-A: No hay cuotas nuestras. El mantenimiento es opcional.
+A: El dominio y el alojamiento del primer año van en el pack. Después sigue solo si quiere, y si no, se lleva su web.
+A: No hay cuotas al mes. El mantenimiento es opcional.
 # taller | Un taller con cuatro personas
-L: Quiere una web con sus servicios, y ponérselo difícil a quien mande facturas falsas en su nombre. Tiene tres ordenadores.
+L: Quiere una web que cuente lo que hace, y ponérselo difícil a quien mande facturas falsas en su nombre. Tiene tres ordenadores.
 S: Negocio local
 S: Empieza seguro
-O: dominio | 1
-O: alojamiento | 1
+Y: Alojamiento y dominio
 O: gestor | 4
 O: copias | 3
-A: El primer pack trae tres meses de mantenimiento. Después decide: si quiere seguir, {p:Mantenimiento básico}. Si no, no paga más.
+A: La web es de una página. Con una página por servicio, hasta 5, son 240 € (290,40 € con IVA) más.
+A: El dominio y el alojamiento del primer año van en el primer pack. Después sigue solo si quiere.
 A: El correo de empresa ya lo tenía, así que no se suma.
 # tienda | Una tienda de ropa que quiere vender por internet
 L: Tiene 30 productos con sus fotos y quiere cobrar con tarjeta.

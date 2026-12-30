@@ -97,7 +97,7 @@ def lee_tarifa(txt):
                 o['mes'] *= k; o['alta'] = d.get('alta', [''])[0]
                 if o['alta']: o['uno'] += int(IMPORTE.search(o['alta'])[1].replace('.', '')) * k
                 ops.append(o)
-            TARIFA[n] = dict(id=ancla_de(n), n=n, ops=ops, hace=d['hace'][0], fuera=d['fuera'][0], suma=[tuple(y.strip() for y in x.split('|')) for x in d.get('suma', [])], otros=[TERCEROS[x.strip()] for x in d.get('otros', [''])[0].split(',') if x.strip()], slugs=[x.strip() for x in d['en'][0].split(',')], lleva=d.get('lleva', [''])[0], g=gid, mas='mas' in d, grupo=d.get('grupo', [''])[0])
+            TARIFA[n] = dict(id=ancla_de(n), n=n, ops=ops, hace=d['hace'][0], fuera=d['fuera'][0], suma=[tuple(y.strip() for y in x.split('|')) for x in d.get('suma', [])], luego=d.get('luego', [''])[0], otros=[TERCEROS[x.strip()] for x in d.get('otros', [''])[0].split(',') if x.strip()], slugs=[x.strip() for x in d['en'][0].split(',')], lleva=d.get('lleva', [''])[0], g=gid, mas='mas' in d, grupo=d.get('grupo', [''])[0])
             GRUPOS[gid]['filas'].append(TARIFA[n])
 
 
@@ -190,12 +190,13 @@ for (eid, titulo), l in list(bloques('ejemplos.txt'))[1:]:
     d = campos(l)
     par = lambda x: [y.strip() for y in (x[0] + '|').split('|')[:2]]
     lineas, una, mes_a, mes_12 = [], 0, 0, 0
+    mes_12 += sum(ficha(x[0])['ops'][0]['uno'] for x in d.get('Y', []))
     for n, meses in map(par, d['S']):
         i = ficha(n); o = i['ops'][0]; m = int(meses or 0)
         assert bool(o['mes']) == bool(m), n
         una += o['uno']; mes_a += o['mes'] * m; mes_12 += o['mes'] * 12
         lineas.append((i, o, m))
-    otros = [(TERCEROS[k], int(c)) for k, c in map(par, d['O'])]
+    otros = [(TERCEROS[k], int(c)) for k, c in map(par, d.get('O', []))]
     por = lambda t, c: c * (12 if t['cada'].startswith('al mes') else 1)
     ra, rb = sum(t['a'] * por(t, c) for t, c in otros), sum(t['b'] * por(t, c) for t, c in otros)
     EJEMPLOS.append(dict(id=eid, titulo=titulo, lead=uno(d, 'L'), lineas=lineas, una=una, cuotas=mes_a, despues=mes_12, otros=[(t, c, t['a'] * por(t, c), t['b'] * por(t, c)) for t, c in otros], ra=ra, rb=rb, notas=[x[0] for x in d['A']]))

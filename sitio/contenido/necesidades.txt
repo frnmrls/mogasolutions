@@ -3,7 +3,7 @@ L: Una web clara, a tu nombre y fácil de encontrar.
 S: Todavía no tengo web
 S: La que tengo está vieja o no trae llamadas
 S: Vendo por mensajes y se me pierden pedidos
-M: Web de hasta 5 páginas :: Cada servicio tiene su página y se entiende mejor lo que haces.
+M: Negocio local :: Web, ficha de Google, dirección y alojamiento del primer año, todo en un precio.
 P: paginas-web, tiendas-online, mantenimiento-web
 O: wordpress, diseno-de-marca, dominios-correo-hosting
 

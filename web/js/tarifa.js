@@ -30,7 +30,7 @@
     const fichas = new Map(casillas.map((c) => [c.dataset.t, JSON.parse(c.closest('li').dataset.v)]));
     /* Lo marcado en otra página se conserva aunque aquí no salga: id → [opción, ficha] */
     let elegidos = new Map();
-    try { elegidos = new Map(JSON.parse(guarda.lee('tarifa-4') || '[]')); } catch { /* datos de otra versión */ }
+    try { elegidos = new Map(JSON.parse(guarda.lee('tarifa-5') || '[]')); } catch { /* datos de otra versión */ }
     const pinta = () => {
       const n = elegidos.size;
       casillas.forEach((c) => {
@@ -45,7 +45,7 @@
         p.replaceChildren(b, ` ${[n === 1 ? '1 servicio' : `${n} servicios`, s.iva, s.notas].filter(Boolean).join(', ')}`);
         $('a', barra).href = `${barra.dataset.ir}#pide=${[...elegidos].map(([id, [k]]) => id + (+k ? `:${+k + 1}` : '')).join(',')}`;
       }
-      guarda.pon('tarifa-4', JSON.stringify([...elegidos]));
+      guarda.pon('tarifa-5', JSON.stringify([...elegidos]));
     };
     casillas.forEach((c) => {
       const id = c.dataset.t, ops = $$(`[name="op-${id}"]`);
@@ -63,7 +63,7 @@
     const q = $('#tf-q'), radios = $$('[name=tf-grupo]'), grupos = $$('.tf-g'), nada = $('.tf-nada'), todo = $('.tf-todo');
     const llano = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
     /* Cómo lo llama la gente, y con qué palabra sale en la tarifa */
-    const IGUAL = { firewall: 'escudo', cortafuegos: 'escudo', soc: 'alertas', vigilancia: 'alertas', monitorizacion: 'registro central', fuga: 'fugas', prevenir: 'prevencion', ransomware: 'equipos', sgsi: '27001', iso27001: '27001', iso42001: '42001', certificado: 'iso', certificacion: 'iso', certificar: 'iso', hacker: 'hackeada', hackeo: 'hackeada', hackeado: 'hackeada', virus: 'hackeada', malware: 'hackeada', backup: 'copias', antivirus: 'equipos', email: 'correo', mail: 'correo', ecommerce: 'tienda', chatbot: 'asistente', bot: 'asistente', chat: 'asistente', landing: 'una pagina', app: 'aplicacion', ordenador: 'ordenadores', pc: 'ordenadores', informatico: 'ordenadores', router: 'redes', wifi: 'redes', nube: 'aws', cloud: 'aws', excel: 'programa', crm: 'gestion de clientes', erp: 'programa', empleados: 'equipo', estafa: 'phishing', reserva: 'citas', logo: 'logotipo', maps: 'ficha', posicionamiento: 'seo', factura: 'correo protegido', hosting: 'dominio', alojamiento: 'dominio', velocidad: 'velocidad', rediseno: 'redisenada', cuota: 'cuotas', soporte: 'hora' };
+    const IGUAL = { firewall: 'escudo', cortafuegos: 'escudo', soc: 'alertas', vigilancia: 'alertas', monitorizacion: 'registro central', fuga: 'fugas', prevenir: 'prevencion', ransomware: 'equipos', sgsi: '27001', iso27001: '27001', iso42001: '42001', certificado: 'iso', certificacion: 'iso', certificar: 'iso', hacker: 'hackeada', hackeo: 'hackeada', hackeado: 'hackeada', virus: 'hackeada', malware: 'hackeada', backup: 'copias', antivirus: 'equipos', email: 'correo', mail: 'correo', ecommerce: 'tienda', chatbot: 'asistente', bot: 'asistente', chat: 'asistente', landing: 'una pagina', app: 'aplicacion', ordenador: 'ordenadores', pc: 'ordenadores', informatico: 'ordenadores', router: 'redes', wifi: 'redes', nube: 'aws', cloud: 'aws', excel: 'programa', crm: 'gestion de clientes', erp: 'programa', empleados: 'equipo', estafa: 'phishing', reserva: 'citas', logo: 'logotipo', maps: 'ficha', posicionamiento: 'seo', factura: 'correo protegido', hosting: 'alojamiento', velocidad: 'velocidad', rediseno: 'redisenada', cuota: 'cuotas', soporte: 'hora' };
     const mas = $$('.tf-mas', todo);
     const filas = grupos.flatMap((g) => $$('.tf-l>li', g).map((li) => ({ li, g, t: llano(`${$('.tf-x', li).textContent} ${$$('.tf-ops label', li).map((x) => x.textContent).join(' ')} ${$('dd', li).textContent} ${g.dataset.g}`) })));
     busca.hidden = false;

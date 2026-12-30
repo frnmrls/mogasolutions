@@ -12,6 +12,7 @@ el generador, también en las líneas «fuera».
   otros: lo que se paga aparte a otras empresas, con las claves de contenido/terceros.txt
   mas: sí, si en la página de precios va plegado en «También hacemos»
   grupo: solo en los packs, la necesidad donde también se enseña
+  luego: qué pasa y qué se paga cuando se acaba lo que entra en el precio
   lleva: solo en los packs, para calcular cuánto costaría por separado
 
 Los grupos son las necesidades de contenido/necesidades.txt.
@@ -22,11 +23,12 @@ y {p:Servicio/2} por el de su segunda opción.
 ## packs | Packs
 # Negocio local
 en: paginas-web
-hace: Web de hasta 5 páginas, ficha de Google y tres meses de mantenimiento básico
-fuera: Escribir los textos y hacer las fotos
-otros: dominio, alojamiento
-lleva: Web de hasta 5 páginas + Ficha de Google + 3 x Mantenimiento básico
-precio: cerrado | 690 €
+hace: Web de una página, ficha de Google, y el primer año la dirección de tu web (dominio .es o .com) y el sitio donde está guardada (alojamiento)
+fuera: Escribir los textos, hacer las fotos, el correo de empresa y los cambios después del primer mes
+suma: Que la web tenga hasta 5 páginas | 240 €
+luego: Te avisamos 30 días antes de que acabe el año y nada se renueva sin tu permiso. Puedes seguir por 90 €/año, añadir el mantenimiento por 29 €/mes más, o llevarte la web gratis, con el dominio a tu nombre. Si quieres que la instalemos en otro sitio, son 40 €/hora
+lleva: Web de una página + Ficha de Google + Alojamiento y dominio
+precio: cerrado | 440 €
 grupo: web
 # Empieza seguro
 en: seguridad-empresa, ciberseguridad, defensa-proactiva
@@ -38,10 +40,10 @@ precio: cerrado | 350 €
 grupo: proteger
 # Equipo preparado
 en: formacion-phishing
-hace: Correo protegido contra quien se hace pasar por ti, una formación de 2 horas y un simulacro de correo falso para hasta 25 personas
+hace: Enviamos un correo falso de prueba y damos una formación de 2 horas para que tu equipo sepa reconocerlos. Hasta 20 personas
 fuera: Más sesiones o más simulacros
-lleva: Correo protegido + Formación + Simulacro de correo falso
-precio: cerrado | 550 €
+lleva: Formación + Simulacro de correo falso
+precio: cerrado | 450 €
 grupo: proteger
 
 ## web | Una web o una tienda
@@ -75,6 +77,13 @@ en: mantenimiento-web, seguridad-web, wordpress
 precio: mes | 49 €/mes
 hace: Todo lo del mantenimiento básico, aviso si la web deja de funcionar o cambia sola, búsqueda de fallos cada mes y aviso si roban claves de tus correos
 fuera: Personas vigilando las 24 horas y arreglar ataques de antes de contratarlo
+# Alojamiento y dominio
+en: dominios-correo-hosting, paginas-web
+precio: cerrado | 90 €/año
+hace: Guardamos tu web en internet y renovamos su dirección (.es o .com) cada año. Para webs de hasta 5 páginas hechas por nosotros
+fuera: Las tiendas online, el correo de empresa y los cambios en la web
+luego: Te avisamos 30 días antes y no se renueva sin tu permiso
+mas: sí
 # Citas o reservas online
 en: paginas-web
 precio: cerrado | 90 €

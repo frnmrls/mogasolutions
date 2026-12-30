@@ -34,7 +34,7 @@ E: Las funciones: reservas, pagos, zona privada, idiomas
 E: Las conexiones con otros programas que ya uses
 N: Necesitas estar en internet mañana y con el menor gasto posible. Una ficha de Google bien rellena te sirve mientras tanto, y podemos empezar por ahí.
 N: Solo quieres vender productos. En ese caso lo tuyo es una tienda online.
-Q: ¿Cuánto cuesta una página web? :: Una web de una página cuesta {p:Web de una página}. Una de hasta 5 páginas, {p:Web de hasta 5 páginas}. Escribir los textos y hacer las fotos va aparte. También el dominio (la dirección) y el alojamiento (donde está guardada), que se pagan cada año a otra empresa. Si pides más páginas, reservas u otro idioma, se suma y lo sabes antes de empezar.
+Q: ¿Cuánto cuesta una página web? :: Una web de una página cuesta {p:Web de una página}. Una de hasta 5 páginas, {p:Web de hasta 5 páginas}. Escribir los textos y hacer las fotos va aparte. El dominio (la dirección) y el alojamiento (donde está guardada) se pagan cada año. Puedes contratarlos tú con otra empresa o dejárnoslos a nosotros, {p:Alojamiento y dominio}. En el pack Negocio local, {p:Negocio local}, el primer año ya entra. Si pides más páginas, reservas u otro idioma, se suma y lo sabes antes de empezar.
 Q: ¿Qué diferencia hay entre una web de una página y una completa? :: La de una página, que también llaman landing, está pensada para una acción concreta, como reservar una clase. La completa reparte cada servicio en su propia página, y por eso puede aparecer en muchas más búsquedas. Si empiezas con una página, se puede ampliar después sin tirar nada.
 Q: Ya tengo web. ¿Hay que hacerla de cero? :: No siempre. Primero la revisamos: si la base es buena, sale mejor arreglarla. Si es lenta, insegura o no se puede tocar sin romperla, te diremos que compensa rehacerla y por qué.
 Q: ¿Puedo cambiar yo los textos y las fotos? :: Sí, si lo quieres. Te dejamos una pantalla sencilla para cambiar las partes que cambian a menudo, como precios, horarios, trabajos o noticias. Si prefieres no tocar nada, nos escribes y lo hacemos nosotros.
@@ -158,7 +158,7 @@ Q: ¿Mantenéis webs que no habéis hecho vosotros? :: Sí. Antes hace falta la 
 Q: ¿Qué cambios entran en la cuota? :: Textos, fotos, horarios o precios, hasta media hora al mes. Los minutos no se acumulan. Lo que pase de ahí va por horas, {p:Hora de trabajo}, y te avisamos antes.
 Q: ¿Vigiláis la web las 24 horas? :: Los avisos automáticos funcionan todo el día. Las personas los atendemos en horario de trabajo.
 Q: ¿Qué pasa si no hago mantenimiento? :: Puede no pasar nada durante meses. El riesgo crece con cada actualización pendiente, sobre todo en WordPress. Limpiar una web hackeada cuesta {p:Limpieza de web hackeada}.
-Q: ¿El alojamiento va incluido? :: El alojamiento es el sitio donde está guardada tu web y se paga cada año a otra empresa. No va incluido, salvo en las webs que pagas en cuotas. Trabajamos con el que ya tengas.
+Q: ¿El alojamiento va incluido? :: El alojamiento es el sitio donde está guardada tu web y se paga cada año. No va en la cuota de mantenimiento. Trabajamos con el que ya tengas y, si la web la hemos hecho nosotros y no es una tienda, también podemos llevarlo junto con el dominio, {p:Alojamiento y dominio}. Va incluido en las webs que pagas en cuotas y, el primer año, en el pack Negocio local.
 R: wordpress, seguridad-web, dominios-correo-hosting
 
 # diseno-de-marca | Logotipo y marca | webs | marca

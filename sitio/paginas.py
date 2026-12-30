@@ -15,7 +15,7 @@ GENERALES = {
         ('¿Puede subir el precio a mitad de proyecto?', 'Solo si cambia lo que pides. Si calculamos mal las horas, lo asumimos nosotros. Si eres tú quien pide un cambio, te decimos cuánto cuesta el cambio y decides antes de que lo hagamos.'),
         ('¿Los precios llevan IVA?', 'Ponemos primero el precio sin IVA y, entre paréntesis, con IVA. En el presupuesto también salen las dos cifras.'),
         ('¿Puedo pagar la web en cuotas?', 'Sí, en 12 meses. La de una página, {p:Web de una página/2}, que suman {t:Web de una página/2}. La de hasta 5 páginas, {p:Web de hasta 5 páginas/2}, que suman {t:Web de hasta 5 páginas/2}. Es más que el pago único porque incluye el alojamiento y un año de mantenimiento básico. Al acabar, la web es tuya.'),
-        ('¿Qué gastos quedan después?', 'En una web, el dominio (la dirección, entre 10 y 20 € al año) y el alojamiento (el sitio donde está guardada, entre 70 y 150 € al año para una web pequeña). Según el caso, también el correo o algún programa. Los pagas tú directamente a esas empresas. En la página de precios están los importes orientativos, y te damos los tuyos antes de empezar. El mantenimiento es opcional.'),
+        ('¿Qué gastos quedan después?', 'En una web, el dominio (la dirección) y el alojamiento (el sitio donde está guardada). Si nos los dejas a nosotros, {p:Alojamiento y dominio}, y el primer año va incluido en el pack Negocio local. Si los contratas tú con otra empresa, el dominio suele costar entre 10 y 20 € al año, y el alojamiento de una web pequeña, entre 70 y 150 €. Según el caso, también el correo o algún programa. Eso lo pagas tú directamente a cada empresa. En la página de precios están los importes orientativos, y te damos los tuyos antes de empezar. El mantenimiento es opcional.'),
     ],
     'Plazos y cambios': [
         ('¿Cuándo empezáis?', 'Depende de lo que tengamos en marcha. Te damos una fecha real de inicio con el presupuesto.'),
@@ -68,10 +68,14 @@ def en_linea(t): return t['cuanto'][0].lower() + t['cuanto'][1:] if t['cuanto'].
 
 def aparte(i):
     """Lo que se paga a otras empresas, con su importe orientativo."""
-    return '' if not i['otros'] else '<div class="tf-ap"><dt>Qué pagas aparte, a otras empresas</dt><dd><ul>' + ''.join(f'<li><b>{esc(t["n"])}:</b> {esc(en_linea(t))}.</li>' for t in i['otros']) + '</ul></dd></div>'
+    return '' if not i['otros'] else '<div class="tf-ap"><dt>Qué pagas aparte, a otras empresas</dt><dd><ul>' + ''.join(f'<li><b>{esc(t["n"])}:</b> {esc(en_linea(t))}.</li>' for t in i['otros']) + (f'<li>O te llevamos nosotros los dos por {con_iva(ficha("Alojamiento y dominio")["ops"][0]["precio"])}.</li>' if TERCEROS['alojamiento'] in i['otros'] else '') + '</ul></dd></div>'
+
+
+def luego(i): return f'<div class="tf-ap"><dt>Y cuando acaba el año</dt><dd>{esc(con_iva(i["luego"]))}.</dd></div>' if i['luego'] else ''
 
 
 def en_pack(i):
+    if i['luego']: return f'<details class="tf-otros"><summary>Qué pagas después del primer año</summary><p>{esc(con_iva(i["luego"]))}.</p></details>' + ''.join(f'<p class="tf-no"><b>{esc(a)}:</b> {esc(con_iva(b))} más.</p>' for a, b in i['suma'])
     return '' if not i['otros'] else f'<details class="tf-otros"><summary>Qué pagas aparte, a otras empresas</summary><ul>{"".join(f"<li><b>{esc(t['n'])}:</b> {esc(en_linea(t))}.</li>" for t in i["otros"])}</ul></details>'
 
 
@@ -84,7 +88,7 @@ def fila(i, abierto=False):
     ops = ''
     if len(i['ops']) > 1:
         ops = f'<fieldset class="tf-ops"><legend class="oculto">Opciones de {esc(i["n"])}</legend>' + ''.join(f'''<label><input type="radio" name="op-{i['id']}" value="{k}"{'' if k else ' checked'}><span>{esc(o['et'])}{f"<small>{con_iva(euros(o['mes'] * 12))} en total</small>" if 'cuotas' in o['et'] else ''}</span>{importe(o, o['tipo'] == 'desde')}</label>''' for k, o in enumerate(i['ops'])) + '</fieldset>'
-    return f'''<li data-v="{esc(json.dumps(datos_t(i), ensure_ascii=False))}"><label class="tf-f"><input type="checkbox" data-t="{i['id']}"><b class="tf-x">{esc(i['n'])}</b>{importe(i['ops'][0])}</label>{ops}<dl class="tf-d"><div><dt>Qué hacemos por ese precio</dt><dd>{esc(i['hace'])}.</dd></div><div><dt>{fuera_t(i)}</dt><dd>{esc(con_iva(i['fuera']))}.</dd></div>{aparte(i)}</dl>{anade(i, abierto)}</li>'''
+    return f'''<li data-v="{esc(json.dumps(datos_t(i), ensure_ascii=False))}"><label class="tf-f"><input type="checkbox" data-t="{i['id']}"><b class="tf-x">{esc(i['n'])}</b>{importe(i['ops'][0])}</label>{ops}<dl class="tf-d"><div><dt>Qué hacemos por ese precio</dt><dd>{esc(i['hace'])}.</dd></div><div><dt>{fuera_t(i)}</dt><dd>{esc(con_iva(i['fuera']))}.</dd></div>{aparte(i)}{luego(i)}</dl>{anade(i, abierto)}</li>'''
 
 
 def BARRA(p): return f'''<div class="tf-barra" data-ir="{p.a('contacto/')}" role="region" aria-label="Lo que has marcado" hidden><p role="status"></p><button type="button" class="tf-quita">Vaciar</button><a class="boton" href="{p.a('contacto/')}">Pedir esto</a></div>
@@ -142,8 +146,8 @@ def ejemplos(p, solo=None):
         return f'''<article class="presu" id="ej-{e['id']}"><h3>{esc(e['titulo'])}</h3><p>{esc(e['lead'])}</p>
 <table><thead><tr><td></td><th scope="col">Sin IVA</th><th scope="col">Con IVA</th></tr></thead>
 <tbody><tr class="cab-h"><th colspan="3" scope="rowgroup">Nos paga a nosotros</th></tr>{lin}</tbody>
-<tbody><tr class="cab-h"><th colspan="3" scope="rowgroup">Paga a otras empresas el primer año, aproximado</th></tr>{ot}</tbody>
-<tfoot>{tr('Total del primer año', nos + e['ra'], nos + e['rb'], 'tot', 'unos ' if e['ra'] == e['rb'] else '')}{tr('Cada año después', d2 + e['ra'], d2 + e['rb'], unos='unos ' if e['ra'] == e['rb'] else '')}</tfoot></table>
+{f'<tbody><tr class="cab-h"><th colspan="3" scope="rowgroup">Paga a otras empresas el primer año, aproximado</th></tr>{ot}</tbody>' if ot else ''}
+<tfoot>{tr('Total del primer año', nos + e['ra'], nos + e['rb'], 'tot', 'unos ' if e['ra'] and e['ra'] == e['rb'] else '')}{tr('Cada año después', d2 + e['ra'], d2 + e['rb'], unos='unos ' if e['ra'] and e['ra'] == e['rb'] else '')}</tfoot></table>
 <p><b>Cómo nos paga.</b> {una} {men}</p><ul>{''.join(f'<li>{esc(x)}</li>' for x in e['notas'])}</ul></article>'''
     return f'''<section class="vino hojas" id="ejemplos"><h2>Cuatro presupuestos completos</h2><p class="lead">Los negocios son inventados y los precios son los nuestros. Así verías el tuyo: qué nos pagas a nosotros, qué pagas a otras empresas y cuánto suma el primer año.</p><div>{''.join(map(hoja, EJEMPLOS))}</div></section>'''
 
@@ -161,7 +165,7 @@ def casos(p):
 
 def terceros(p):
     li = ''.join(f'<div><dt>{esc(t["n"])}</dt><dd><b>{esc(t["cuanto"])}.</b> {esc(t["que"])}</dd></div>' for t in TERCEROS.values())
-    return f'''<section class="dos blanco" id="aparte"><div class="pega"><h2>Lo que no cobramos nosotros</h2><p>Una web o un programa necesita cosas que venden otras empresas. Las pagas tú directamente, a tu nombre, y no nos llevamos comisión.</p><p>Son importes orientativos sin IVA, consultados en diciembre de 2026. Los tuyos te los damos antes de empezar.</p></div><dl class="detalle">{li}</dl></section>'''
+    return f'''<section class="dos blanco" id="aparte"><div class="pega"><h2>Lo que no cobramos nosotros</h2><p>Una web o un programa necesita cosas que venden otras empresas. Las pagas tú directamente, a tu nombre, y no nos llevamos comisión.</p><p>Si tu web la hacemos nosotros y tiene hasta 5 páginas, también podemos llevar el dominio y el alojamiento por {con_iva(ficha('Alojamiento y dominio')['ops'][0]['precio'])}.</p><p>Son importes orientativos sin IVA, consultados en diciembre de 2026. Los tuyos te los damos antes de empezar.</p></div><dl class="detalle">{li}</dl></section>'''
 
 
 def palabras(p, texto):

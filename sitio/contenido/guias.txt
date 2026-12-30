@@ -14,7 +14,7 @@ Se paga una vez el diseño, la programación y la puesta en marcha. Se paga cada
 ## Cuidado con la cuota eterna
 Hay ofertas con poca entrada y una cuota mensual. Pueden estar bien, siempre que sepas cuánto suman en tres años y qué te queda si dejas de pagar. Si la respuesta es «nada», estás alquilando la web, no comprándola.
 ## Lo que cobramos nosotros
-Una web de una página, {p:Web de una página}. Una de hasta 5 páginas, {p:Web de hasta 5 páginas}. En los dos casos van aparte los textos, las fotos, el dominio y el alojamiento. En la página de precios está todo, con lo que entra y lo que no.
+Una web de una página, {p:Web de una página}. Una de hasta 5 páginas, {p:Web de hasta 5 páginas}. En los dos casos van aparte los textos, las fotos, el dominio y el alojamiento. El pack Negocio local, {p:Negocio local}, junta la web de una página, la ficha de Google, y el dominio y el alojamiento del primer año. En la página de precios está todo, con lo que entra y lo que no.
 ## Seis preguntas antes de firmar
 - ¿El dominio estará a mi nombre?
 - ¿Qué pasa con la web si cambio de proveedor?
