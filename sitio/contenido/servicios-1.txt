@@ -10,7 +10,7 @@ I: Versión para móvil :: Se diseña a la vez que la de ordenador. Botón de ll
 I: Base de SEO :: Títulos, direcciones limpias, datos estructurados, mapa del sitio y alta en Google Search Console. Cada servicio importante tiene su propia página.
 I: Carga rápida :: Imágenes a su tamaño, tipografías propias y nada de código que no se use. Medimos la velocidad antes de entregar y te damos el resultado.
 I: Formularios que llegan :: Probamos cada envío, filtramos el correo basura y te avisamos donde lo vayas a ver: correo o WhatsApp.
-I: Seguridad de serie :: Certificado, cabeceras de seguridad, copias y accesos con doble factor. Lo revisa un ingeniero de seguridad, no un complemento gratuito.
+I: Seguridad de serie :: Certificado, cabeceras de seguridad, copias y accesos con doble factor. Lo revisa un ingeniero de seguridad.
 I: Textos legales y cookies :: Dejamos montadas las páginas de aviso legal, privacidad y cookies. El contenido jurídico lo valida tu asesor si tu actividad lo necesita.
 V: Qué tipo de web te hace falta
 v: Landing page :: Una sola página con un objetivo: que reserven, llamen o compren. Va bien para campañas, lanzamientos, eventos y negocios con un único servicio. :: 1 a 2 semanas
@@ -119,7 +119,7 @@ H: Mantenimiento web: alguien pendiente de que todo siga en pie
 L: Nos ocupamos de las actualizaciones, las copias de seguridad, la vigilancia y los cambios de tu web, la hayamos hecho nosotros o no. Cada mes recibes un informe corto con lo que se ha hecho y lo que conviene hacer.
 C: Actualizaciones, copias, vigilancia y cambios. Cada mes te contamos en una página qué hemos hecho.
 I: Actualizaciones probadas :: Primero en una copia, después en tu web. Así una actualización no te deja sin formulario un viernes por la tarde.
-I: Copias que se restauran :: Copia diaria guardada fuera de tu alojamiento. Cada cierto tiempo restauramos una de prueba, porque una copia que nadie ha probado no es una copia.
+I: Copias que se restauran :: Copia diaria guardada fuera de tu alojamiento. Cada cierto tiempo restauramos una de prueba, para saber que funciona el día que haga falta.
 I: Vigilancia continua :: Si la web se cae o caduca un certificado, salta un aviso y lo miramos.
 I: Cambios de contenido :: Nos escribes «cambia el horario de agosto» y está hecho. Cada plan incluye un tiempo mensual.
 I: Revisión de seguridad :: Usuarios, versiones y archivos modificados. Lo que no debería estar ahí, fuera.

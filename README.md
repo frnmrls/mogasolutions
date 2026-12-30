@@ -4,7 +4,7 @@ Web de MOGA Solutions. HTML, CSS y JavaScript sin dependencias.
 
 ## La web completa: `web/`
 
-47 páginas: 18 servicios, 10 zonas, 7 guías, precios, preguntas, contacto y textos legales. `web/` se genera, así que los cambios se hacen en `sitio/`:
+48 páginas: 18 servicios, 11 zonas, 7 guías, precios, preguntas, contacto y textos legales. `web/` se genera, así que los cambios se hacen en `sitio/`:
 
 ```sh
 python3 sitio/generar.py      # escribe web/
@@ -16,7 +16,7 @@ python3 sitio/generar.py --vista /tmp/vista && node sitio/imagenes.js /tmp/vista
 - `sitio/contenido/`: textos de servicios, zonas y guías.
 - `sitio/paginas.py` y `sitio/generar.py`: plantillas, datos estructurados, `sitemap.xml`, `robots.txt` y `llms.txt`.
 - `sitio/negocios.json` y `sitio/pantallas/_tablero.html`: los cuatro negocios inventados de la portada y el tablero que recorre la cámara (`js/portada.js`).
-- `sitio/escenas/`: las fotos son renders propios hechos con Blender (`escenas.py`) y pasados a WebP (`a_webp.py`). Las apaisadas (`-ancha`) son las de las zonas y los cierres; cuál lleva cada página está en `FOTO_ZONA` y `CIERRE`, en `generar.py`.
+- `sitio/escenas/`: las fotos son renders propios hechos con Blender (`escenas.py`) y pasados a WebP (`a_webp.py`). Las apaisadas (`-ancha`) son las de las zonas y los cierres, y las verticales (`-alta`), las del proceso de cada servicio y las guías; cuál lleva cada página está en `FOTO_ZONA` y `CIERRE`, en `generar.py`.
 - `sitio/pantallas/`: las pantallas de ejemplo. `sitio/estatico/`: estilos, código, fotos y tipografía (Mona Sans, SIL OFL 1.1).
 
 ### Formulario, sin servidor

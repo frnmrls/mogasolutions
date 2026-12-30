@@ -53,7 +53,7 @@ v: Atención a clientes :: Preguntas repetidas, reservas y estado de pedidos, a 
 v: Buscador interno :: Preguntas a tus manuales, contratos o tarifas y te responde con la página. :: 2 a 5 semanas
 v: Ayuda a la oficina :: Clasifica correos, resume reuniones, extrae datos de facturas y redacta borradores. :: 1 a 4 semanas
 v: IA dentro de tu programa :: Añadimos funciones de IA a la web o al software que ya tienes. :: Según el caso
-P: Las preguntas de verdad :: Partimos de tus correos y mensajes, no de una lista inventada.
+P: Las preguntas de verdad :: Las sacamos de tus correos y mensajes.
 P: Límites :: Decidimos qué contesta y cuándo pasa a una persona.
 P: Prueba con tu equipo :: Lo intentáis engañar durante unos días. Es la mejor prueba.
 P: Apertura :: Primero en parte del horario, luego completo.
@@ -159,7 +159,7 @@ v: Pentesting :: Ataque controlado para saber hasta dónde se podría llegar. ::
 v: Respuesta a un incidente :: Ya ha pasado algo. Contenemos, averiguamos y recuperamos. :: Prioridad máxima
 P: Alcance y permiso :: Qué se prueba, cuándo, con qué límites y a quién avisar. Firmado antes de empezar.
 P: Pruebas :: Manuales y con herramientas, avisando al momento si aparece algo crítico.
-P: Informe :: Ordenado por riesgo real para tu negocio, no por la nota de una herramienta.
+P: Informe :: Ordenado por el daño que cada fallo haría a tu negocio.
 P: Corrección :: La hacemos nosotros o acompañamos a tu proveedor.
 P: Comprobación :: Repetimos la prueba y lo dejamos por escrito.
 E: Cuántas webs, aplicaciones, equipos o cuentas entran en el alcance
@@ -204,9 +204,9 @@ E: Cuántos equipos y personas sois
 E: Las piezas o licencias, que van aparte y con tu visto bueno
 N: El ordenador tiene diez años y la reparación cuesta la mitad que uno nuevo. Te diremos que no lo arregles.
 Q: ¿Atendéis a particulares? :: Estamos centrados en negocios y autónomos. Si eres de Seseña y tienes un problema concreto, pregunta y te decimos si podemos ayudarte.
-Q: ¿Hasta dónde os desplazáis? :: A unos veinte minutos de Seseña: Borox, Esquivias, Yeles, Illescas, Valdemoro, Ciempozuelos, Aranjuez, Pinto y Getafe. Más lejos, lo hablamos.
+Q: ¿Hasta dónde os desplazáis? :: A unos veinte minutos de Seseña: Borox, Esquivias, Yeles, Illescas, Valdemoro, Ciempozuelos, Aranjuez, Pinto, Parla y Getafe. Más lejos, lo hablamos.
 Q: ¿Es seguro que os conectéis a mi equipo? :: La conexión la autorizas tú cada vez y ves la pantalla en todo momento. Al terminar se cierra.
 Q: ¿Reparáis móviles? :: Configuramos correo, copias y seguridad en los móviles de trabajo. Cambiar una pantalla rota es cosa de un taller de móviles.
 Q: ¿Tenéis horario de urgencias? :: Con cuota mensual acordamos por escrito el horario y el tiempo de respuesta. Sin cuota atendemos según disponibilidad.
-Q: ¿Podéis llevar toda la informática de mi empresa? :: Sí. Muchas empresas pequeñas no necesitan una persona fija, sino alguien que conozca su sistema y responda.
+Q: ¿Podéis llevar toda la informática de mi empresa? :: Sí. A muchas empresas pequeñas les basta con alguien que conozca su sistema y responda.
 R: ciberseguridad, dominios-correo-hosting, transformacion-digital

@@ -4,7 +4,7 @@
     python3 sitio/generar.py            → web/      lista para publicar
     python3 sitio/generar.py --vista X  → X/        enlaces con index.html, para abrirla sin servidor
 """
-import html, json, re, shutil, sys
+import html, json, re, shutil, sys, unicodedata
 from datetime import date
 from pathlib import Path
 
@@ -132,7 +132,7 @@ def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, inde
     if callable(cuerpo): cuerpo = cuerpo(p)
     url = f'{BASE}/{ruta}'
     og = og or (ruta.strip('/').replace('/', '-') or 'inicio')
-    t = titulo if 'MOGA' in titulo else f'{titulo} | MOGA Solutions'
+    t = titulo if 'MOGA' in titulo else f'{titulo} | MOGA'
     grafo = [{'@type': 'WebSite', '@id': ID('web'), 'url': BASE + '/', 'name': 'MOGA Solutions', 'inLanguage': 'es', 'publisher': {'@id': ID('negocio')}},
              negocio(ruta), *([persona()] if ruta == 'quienes-somos/' else []), {'@type': 'WebPage', '@id': url + '#pagina', 'url': url, 'name': t, 'description': desc, 'inLanguage': 'es', 'isPartOf': {'@id': ID('web')}, 'dateModified': HOY}, *ld]
     ac = lambda r: ' aria-current="page"' if ruta == r else ''
@@ -171,7 +171,7 @@ def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, inde
 <footer><div class="gigante" aria-hidden="true">MOGA</div>
 <div class="pie"><div><b>MOGA Solutions</b><p>Webs, programas y seguridad para negocios. Desde Seseña, para La Sagra, el sur de Madrid y toda España.</p>{contacto}</div>
 <div><b>Servicios</b>{''.join(f'<a href="{p.a("servicios/", f)}">{n}</a>' for f, n, _ in FAMILIAS)}</div>
-<div><b>Zonas</b>{''.join(f'<a href="{p.a("zonas/" + z + "/")}">{ZONAS[z]["nombre"]}</a>' for z in ('sesena', 'borox', 'esquivias', 'valdemoro', 'aranjuez'))}<a href="{p.a('zonas/')}">Todas las zonas</a></div>
+<div class="p-zonas"><b>Zonas</b><div class="dos-c">{''.join(f'<a href="{p.a("zonas/" + z["slug"] + "/")}">{z["nombre"]}</a>' for z in ZONAS.values())}<a href="{p.a('zonas/')}">Ver el mapa</a></div></div>
 <div><b>MOGA</b><a href="{p.a('quienes-somos/')}">Quiénes somos</a><a href="{p.a('como-trabajamos/')}">Cómo trabajamos</a><a href="{p.a('precios/')}">Precios</a><a href="{p.a('preguntas/')}">Preguntas frecuentes</a><a href="{p.a('guias/')}">Guías</a><a href="{p.a('contacto/')}">Contacto</a></div></div>
 <div class="legal"><span>© {date.today().year} MOGA Solutions</span><a href="{p.a('aviso-legal/')}">Aviso legal</a><a href="{p.a('privacidad/')}">Privacidad</a><a href="{p.a('cookies/')}">Cookies</a></div></footer>
 <script src="{p.r('js/web.js')}" defer></script>
@@ -195,6 +195,7 @@ FOTO_ZONA = {
     'aranjuez': ('cafeteria-a', 'desayunar en aranjuez', 'Café Lucera', 'Cafetería con terraza'),
     'pinto': ('taller-c', 'cambiar neumáticos pinto', 'Taller Vega', 'Taller mecánico'),
     'getafe': ('taller-b', 'taller mecánico getafe', 'Taller Vega', 'Taller mecánico'),
+    'parla': ('reformas-c', 'reformas de baños parla', 'Reformas Alba', 'Empresa de reformas'),
     'borox': ('tienda-b', 'cerámica hecha a mano borox', 'Casa Tinaja', 'Taller y tienda de cerámica'),
     'yeles': ('cafeteria-b', 'merendar en yeles', 'Café Lucera', 'Cafetería de barrio'),
 }
@@ -230,11 +231,15 @@ def formulario(p):
 <div class="hecho" hidden><h2 tabindex="-1"></h2><p></p><pre></pre><button class="boton" type="button" id="copiar">Copiar mensaje</button></div></form>'''
 
 
+def pueblos(p, slugs=None):
+    return '<ul class="pueblos">' + ''.join(f'<li><a href="{p.a("zonas/" + z + "/")}">{ZONAS[z]["nombre"]}</a></li>' for z in slugs or ZONAS) + '</ul>'
+
+
 def vias(p, h='h3'):
     def linea(nombre, paradas, cl=''):
         li = ''.join(f'<a href="{p.a("zonas/" + z + "/")}"{" class=casa" if z == "sesena" else ""}>{ZONAS[z]["nombre"]}<small>{t}</small></a>' for z, t in paradas)
         return f'<div class="via{cl}" style="--k:{len(paradas)}"><b>{nombre}</b>{li}</div>'
-    return '<div class="vias">' + linea('A-4', [('getafe', 'Industria y tecnología'), ('pinto', 'Empresas de servicio'), ('valdemoro', 'Clínicas y academias'), ('ciempozuelos', 'Comercio y huerta'), ('sesena', 'Estamos aquí'), ('aranjuez', 'Hostelería y turismo')]) + linea('CM-4010', [('sesena', 'Estamos aquí'), ('borox', 'Comercio y casas rurales'), ('esquivias', 'Oficios y autónomos'), ('yeles', 'Vecinos recién llegados'), ('illescas', 'Industria y logística')], ' cm') + '</div>'
+    return '<div class="vias">' + linea('A-4', [('getafe', 'Industria y tecnología'), ('parla', 'Comercio de barrio'), ('pinto', 'Empresas de servicio'), ('valdemoro', 'Clínicas y academias'), ('ciempozuelos', 'Comercio y huerta'), ('sesena', 'Estamos aquí'), ('aranjuez', 'Hostelería y turismo')]) + linea('CM-4010', [('sesena', 'Estamos aquí'), ('borox', 'Comercio y casas rurales'), ('esquivias', 'Oficios y autónomos'), ('yeles', 'Vecinos recién llegados'), ('illescas', 'Industria y logística')], ' cm') + '</div>'
 
 
 exec((AQUI / 'paginas.py').read_text())

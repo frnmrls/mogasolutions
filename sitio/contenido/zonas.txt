@@ -31,7 +31,7 @@ T: Diseño web en Esquivias para negocios y autónomos
 D: Páginas web, fichas de Google, tiendas online y soporte informático para negocios y autónomos de Esquivias, a un paso de Seseña.
 H: Diseño web en Esquivias
 L: Hacemos páginas web, fichas de Google y tiendas online para negocios y autónomos de Esquivias. Estamos en el pueblo de al lado, así que la primera reunión puede ser en tu taller, en tu tienda o en la cocina de tu casa.
-X: Autónomos que trabajan en toda la comarca :: En Esquivias hay muchos oficios que tienen la base en casa y el trabajo repartido entre La Sagra y Madrid. Si es tu caso, no necesitas enseñar una dirección, sino dejar claro a qué pueblos vas, qué haces y en cuánto tiempo das precio.
+X: Autónomos que trabajan en toda la comarca :: En Esquivias hay muchos oficios que tienen la base en casa y el trabajo repartido entre La Sagra y Madrid. Si es tu caso, la dirección da igual. Deja claro a qué pueblos vas, qué haces y en cuánto tiempo das precio.
 X: Un pueblo con historia que se busca :: Miguel de Cervantes se casó en la parroquia de Esquivias en 1584 con Catalina de Palacios, y hay quien viene por eso. Si tienes un restaurante, una bodega, un alojamiento o una tienda, conviene que te encuentren cuando preparan la visita y no cuando ya se han ido.
 S: google-maps :: Ficha con zona de trabajo, sin publicar tu casa.
 S: paginas-web :: Una web de una sola página suele bastar para un oficio, y se puede ampliar luego.
@@ -116,13 +116,13 @@ D: Webs, software a medida, automatización y ciberseguridad para empresas y com
 H: Diseño web y software en Pinto
 L: Hacemos webs, programas a medida y automatizaciones para empresas y comercios de Pinto. Con la A-4 y la M-506 al lado, muchas empresas trabajan desde aquí para todo Madrid, y su web suele contar la mitad de lo que hacen.
 X: Empresas de servicio con técnicos en la calle :: Instaladores, mantenimiento, transporte, reformas. El trabajo se hace fuera y los papeles se quedan en la furgoneta. Una aplicación de partes en el móvil acorta el tiempo entre terminar un trabajo y cobrarlo.
-X: Una web que explique de verdad lo que haces :: Si vendes a empresas, tu cliente llega recomendado y entra en la web para confirmar. Tiene que encontrar sectores, trabajos, capacidad y contacto directo, no un «somos líderes en soluciones integrales».
+X: Una web que explique de verdad lo que haces :: Si vendes a empresas, tu cliente llega recomendado y entra en la web para confirmar. Tiene que encontrar sectores, trabajos, capacidad y contacto directo.
 S: aplicaciones-moviles :: Partes, fotos y firma desde el móvil, también sin cobertura.
 S: crm-erp :: Presupuestos con seguimiento, para que ninguno se quede sin llamar.
 S: paginas-web :: Web de empresa con una página por servicio y por sector.
 Q: ¿Podéis trabajar con el programa que ya tenemos? :: Primero miramos si permite conexión. Si la permite, evitamos cambiarlo.
 Q: ¿Hacéis proyectos pequeños para comercios de Pinto? :: Sí. Una página bien hecha y la ficha de Google son un buen comienzo.
-R: valdemoro, getafe, ciempozuelos
+R: valdemoro, parla, getafe, ciempozuelos
 
 # getafe | Getafe | Madrid | A-4
 T: Diseño web, software y ciberseguridad en Getafe
@@ -136,4 +136,21 @@ S: saas :: Primera versión con cobro real y buena base técnica.
 S: software-a-medida :: Paneles y herramientas internas para equipos de producción y oficina.
 Q: ¿Me sirve vuestro informe ante un cliente que pide garantías? :: Describe qué se ha revisado, qué se encontró y qué se ha corregido. No sustituye a una certificación oficial, y ayuda a responder a la mayoría de cuestionarios.
 Q: ¿Trabajáis a distancia? :: Sí, casi todo el desarrollo se hace en remoto. Para arrancar y para las entregas importantes podemos ir a Getafe.
-R: pinto, valdemoro, sesena
+R: parla, pinto, valdemoro, sesena
+
+# parla | Parla | Madrid | A-4
+T: Diseño web en Parla para comercios y pymes
+D: Páginas web, tiendas online, citas y soporte informático para comercios, hostelería y pymes de Parla. Estudio en Seseña, a menos de media hora.
+H: Diseño web en Parla
+L: Hacemos páginas web, tiendas online y sistemas de citas para comercios, hostelería y pymes de Parla. Es una ciudad de más de ciento treinta mil habitantes donde casi todo son negocios pequeños, y la mayoría de clientes llega con el móvil en la mano.
+X: Mensajes a todas horas :: Barberías, restaurantes, talleres y tiendas de Parla reciben decenas de mensajes al día. Contestar uno a uno quita tiempo de trabajo. Con reservas online y respuestas automáticas bien hechas, los mensajes repetidos se resuelven solos.
+X: Barrio a barrio :: Entre el centro y Parla Este hay paradas de tranvía de por medio, y la gente elige lo que le queda cerca. Indicar la parada, el aparcamiento y el barrio ayuda a que te elijan.
+X: Del taller al polígono :: No todo en Parla es tienda a pie de calle. También hay instaladores, talleres y pequeñas empresas que siguen llevando los partes en papel y los presupuestos en una hoja de cálculo. Ahí suele dar más resultado ordenar el trabajo de dentro que cambiar la web.
+S: google-maps :: En una ciudad con tantos negocios parecidos, la ficha con fotos, horario y reseñas contestadas es lo que se mira primero.
+S: automatizaciones :: Citas, confirmaciones y recordatorios sin estar pendiente del móvil.
+S: tiendas-online :: Pedidos para recoger o repartir, sin comisión por cada venta.
+S: paginas-web :: Una web sencilla que se abre rápido con cualquier teléfono.
+Q: ¿Venís a Parla? :: Sí. Salimos de Seseña y nos vemos en tu local, y luego seguimos por teléfono o videollamada para no hacerte perder tiempo.
+Q: ¿Puedo empezar con poco presupuesto? :: Sí. Empezamos por la parte que más clientes te traiga y dejamos el resto preparado para después.
+Q: ¿Podéis hacer la web en más de un idioma? :: Sí, y en Parla puede tener sentido según tu clientela. Lo decidimos mirando quién te compra.
+R: pinto, getafe, valdemoro
