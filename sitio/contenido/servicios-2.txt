@@ -206,4 +206,4 @@ Q: ¿Pedís una parte de la empresa? :: No. Cobramos por el trabajo y el product
 Q: ¿Cuánto cuesta mantenerlo funcionando? :: Al principio, poco: servidores, correo y pasarela de pago. Sube con los usuarios. Te damos una estimación por tramos antes de empezar.
 Q: ¿Y si la idea no funciona? :: Es una posibilidad real. Por eso la primera versión es pequeña: se aprende pronto y con menos dinero en juego.
 Q: ¿Podéis coger un proyecto que empezó otro equipo? :: Sí, después de revisar el código. Te decimos si conviene seguir, reordenar o volver a empezar.
-R: software-a-medida, aplicaciones-moviles, ciberseguridad
+R: software-a-medida, aplicaciones-moviles, iso-27001

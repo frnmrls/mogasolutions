@@ -213,3 +213,13 @@
 .folio strong{font-size:min(8.4cqw,12.5cqh);line-height:.95;letter-spacing:-.055em;font-stretch:110%}.folio ol{counter-reset:f}.folio li{counter-increment:f;display:grid;grid-template-columns:1.7em 1fr;column-gap:.6em;padding:min(1.5cqh,.7em) 0;border-top:2px solid #241a1d}.folio li::before{content:counter(f);grid-row:1/3;font-size:1.7em;font-weight:900;line-height:1;color:#c04114}.folio li b{font-size:1.12em}.folio li span,.folio>p{color:#5f5056}
 .mueve .folio li{opacity:0;transform:translateY(16px);transition:opacity .3s,transform .45s}.mueve .folio li.ya{opacity:1;transform:none}
 @media(max-width:860px){.semaf strong{font-size:10cqw}.semaf>div{gap:4cqw}.semaf p{gap:.3em}.fr.fr p{max-width:none}.fr em{position:static;align-self:start}.at-u{font-size:9cqw}.at-f strong{font-size:11cqw}.tfm strong,.phis strong,.folio strong{font-size:9.4cqw}.folio{inset:0 2cqw 0 0}.fraude{padding-bottom:16cqh}}
+
+/* ISO 27001: los 93 controles. ISO 42001: inventario de usos */
+.soa{height:100%;padding:3.4cqw;display:flex;flex-direction:column;justify-content:space-between;gap:1em;font-size:clamp(14px,2.1cqw,21px);line-height:1.3}
+.soa>strong{font-size:min(5.6cqw,10cqh);font-stretch:108%;letter-spacing:-.045em;line-height:1}
+.soa-g>div{display:grid;grid-template-columns:7em 2em minmax(0,1fr);gap:.8em;align-items:start;padding:.8em 0;border-top:2px solid #241a1d}.soa-g span{font-weight:700}
+.soa-g p{display:flex;flex-wrap:wrap;gap:.35em}.soa i{width:1.15em;height:1.15em;border-radius:.3em;background:#2f9a68}@media(min-width:861px){.soa-g i{width:1.62em;height:1.62em}.soa-g>div{padding:1em 0}}.soa-g i{background:color-mix(in srgb,#2f9a68 calc(clamp(0,var(--q)*140 - var(--i),1)*100%),#e4dcd7)}
+.soa .no{background:#fff;box-shadow:inset 0 0 0 2px #8b7a80}
+.soa-l{display:flex;flex-wrap:wrap;gap:.4em 1.6em}.soa-l span{display:flex;align-items:center;gap:.5em}.soa-l i{flex:none}
+.usos .fallo{grid-template-columns:5.6em minmax(0,1fr) minmax(0,.9fr)}.usos .fallo b{background:none}.usos small{display:block;font-size:1em;font-weight:400;color:#6d5d63}
+@media(max-width:860px){.soa>strong{font-size:7.4cqw}.soa-g>div{grid-template-columns:6.4em minmax(0,1fr);gap:.2em .8em;padding:.45em 0}.soa-g p{grid-column:1/-1;gap:3px}.soa-g i{width:11px;height:11px;border-radius:3px}.usos .fallo{grid-template-columns:4.8em minmax(0,1fr)}.usos .fallo>span{grid-column:2}}

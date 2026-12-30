@@ -100,7 +100,7 @@ PROBLEMAS = [
     ('La web no trae ni una llamada', 'seo'), ('Vendemos por mensajes y se nos pierden pedidos', 'tiendas-online'), ('No salimos en el mapa cuando nos buscan', 'google-maps'),
     ('Copiamos los mismos datos en tres sitios', 'automatizaciones'), ('Los presupuestos se quedan sin llamar', 'crm'), ('Nuestro Excel solo lo entiende una persona', 'software-a-medida'),
     ('Contestamos lo mismo por WhatsApp todo el día', 'inteligencia-artificial'), ('Los partes de trabajo llegan tarde y mal', 'aplicaciones-moviles'), ('Nos han entrado en la web o en el correo', 'ciberseguridad'),
-    ('WordPress va lento y nadie se atreve a tocarlo', 'wordpress'), ('No sabemos quién tiene las claves del dominio', 'dominios-correo-hosting'), ('Cada vez que falla algo, llamamos a un cuñado', 'servicio-tecnico'),
+    ('WordPress va lento y nadie se atreve a tocarlo', 'wordpress'), ('No sabemos quién tiene las claves del dominio', 'dominios-correo-hosting'), ('Cada vez que falla algo, llamamos a un cuñado', 'servicio-tecnico'), ('Un cliente grande nos pide la ISO 27001', 'iso-27001'),
 ]
 
 
@@ -153,7 +153,7 @@ MUESTRA = {'webs': 'tienda', 'google': 'maps', 'software': 'app', 'automatizar':
 
 def indice_servicios(p):
     m, _ = migas(p, [('Inicio', ''), ('Servicios', 'servicios/')])
-    s = f'<section class="p-hero naranja">{m}<h1>Todo lo que podemos hacer por tu negocio</h1><p class="lead">Veintitrés servicios en cinco grupos. Cada uno tiene su página con lo que incluye, el precio, lo que lo hace subir y cuándo no te conviene. Si no sabes cuál es el tuyo, <a href="{p.a("contacto/")}">cuéntanos qué te pasa</a>.</p></section>'
+    s = f'<section class="p-hero naranja">{m}<h1>Todo lo que podemos hacer por tu negocio</h1><p class="lead">Veinticinco servicios en cinco grupos. Cada uno tiene su página con lo que incluye, el precio, lo que lo hace subir y cuándo no te conviene. Si no sabes cuál es el tuyo, <a href="{p.a("contacto/")}">cuéntanos qué te pasa</a>.</p></section>'
     for f, n, c in FAMILIAS:
         li = ''.join(f'<li><a href="{p.a("servicios/" + x["slug"] + "/")}"><b>{esc(x["nombre"])}</b><span>{esc(x["corto"])}</span></a></li>' for x in DE[f])
         s += f'<section id="{f}" class="{"blanco" if c == "naranja" else c}"><div><h2>{esc(n)}</h2><ul class="lista">{li}</ul></div>{mock(MUESTRA[f], True)}</section>'
@@ -168,7 +168,7 @@ escribe('servicios/', 'Servicios de diseño web, software y seguridad', 'Página
 PROCESO = {'webs': ['tienda-c', 'cafeteria-b', 'reformas-c', 'taller-c', 'cafeteria-c', 'reformas-b'], 'google': ['reformas-b', 'taller-b'], 'software': ['reformas-c', 'taller-c', 'tienda-c', 'cafeteria-c'], 'automatizar': ['tienda-c', 'taller-b', 'cafeteria-c', 'reformas-b'], 'seguridad': ['taller-b', 'reformas-b']}
 
 # Color del lateral en la cabecera de cada servicio
-PANEL = {'paginas-web': '#2c4f48', 'tiendas-online': '#1f3f94', 'wordpress': '#d99a22', 'mantenimiento-web': '#c04114', 'diseno-de-marca': '#d99a22', 'dominios-correo-hosting': '#164391', 'automatizaciones': '#164391', 'inteligencia-artificial': '#0f4a3b', 'transformacion-digital': '#0f4a3b', 'seguridad-web': '#c04114', 'seguridad-empresa': '#164391', 'formacion-phishing': '#d99a22', 'normas-seguridad': '#0f4a3b'}
+PANEL = {'paginas-web': '#2c4f48', 'tiendas-online': '#1f3f94', 'wordpress': '#d99a22', 'mantenimiento-web': '#c04114', 'diseno-de-marca': '#d99a22', 'dominios-correo-hosting': '#164391', 'automatizaciones': '#164391', 'inteligencia-artificial': '#0f4a3b', 'transformacion-digital': '#0f4a3b', 'seguridad-web': '#c04114', 'seguridad-empresa': '#164391', 'formacion-phishing': '#d99a22', 'normas-seguridad': '#0f4a3b', 'iso-27001': '#164391', 'iso-42001': '#c04114'}
 VIVOS = {'wordpress', 'ia'}
 AVISO = {'wordpress': 'Pruébalo: cambia el titular o el color. El negocio es inventado.', 'ia': 'Pruébalo: pulsa una pregunta. Es una demostración con respuestas preparadas.'}
 
@@ -299,7 +299,7 @@ def precios(p):
 <p class="tf-nada" role="status"></p>{''.join(grupo(p, g) for g in GRUPOS.values())}</section>
 {tres_pruebas(p)}{cuotas(p)}
 <section class="dos blanco"><h2>Condiciones para todos</h2>{dl(CONDICIONES)}</section>
-<section class="mitades"><div class="vino"><h2>Cómo pagar menos por lo mismo</h2><ul><li>Trae los textos y las fotos preparados.</li><li>Empieza por la parte que más dinero o tiempo te devuelva.</li><li>Decide quién aprueba, y que sea una persona.</li><li>Usa un programa del mercado cuando cubra casi todo. Te diremos cuál.</li></ul></div><div class="naranja"><h2>Lo que no ofrecemos</h2><ul><li>Vigilancia humana las 24 horas ni urgencias garantizadas.</li><li>Certificaciones oficiales.</li><li>Dominios a nuestro nombre.</li><li>Comisiones ocultas por los programas que te recomendamos.</li></ul></div></section>
+<section class="mitades"><div class="vino"><h2>Cómo pagar menos por lo mismo</h2><ul><li>Trae los textos y las fotos preparados.</li><li>Empieza por la parte que más dinero o tiempo te devuelva.</li><li>Decide quién aprueba, y que sea una persona.</li><li>Usa un programa del mercado cuando cubra casi todo. Te diremos cuál.</li></ul></div><div class="naranja"><h2>Lo que no ofrecemos</h2><ul><li>Vigilancia humana las 24 horas ni urgencias garantizadas.</li><li>Emitir certificados oficiales. Te preparamos para la ISO y los firma una entidad acreditada.</li><li>Dominios a nuestro nombre.</li><li>Comisiones ocultas por los programas que te recomendamos.</li></ul></div></section>
 <section class="dos blanco"><h2>Dudas sobre dinero</h2><div>{faqs(GENERALES['Precio y pagos'])}</div></section>
 {final(p, '¿No sabes qué marcar?', 'Cuéntanos qué te pasa y te decimos qué servicio es, cuánto cuesta y si te compensa.')}'''
 

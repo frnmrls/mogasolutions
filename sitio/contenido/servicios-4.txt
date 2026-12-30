@@ -134,7 +134,7 @@ Q: ¿Necesitáis entrar como administradores? :: Para revisar, no. Basta un perm
 Q: ¿Cuánto cuesta revisar una cuenta de AWS? :: {p:Revisión de AWS} para una cuenta con hasta 10 servicios, con informe y reunión. Si hay más, te damos el precio después de ver el inventario.
 Q: ¿Trabajáis con Azure o Google Cloud? :: Nuestra especialidad es AWS. En otras nubes te decimos con franqueza si podemos ayudarte antes de presupuestar nada.
 Q: ¿Se puede cortar el servicio al corregir? :: Los cambios se prueban antes, se aplican por partes y se pueden deshacer. Lo delicado se hace a la hora que elijas.
-R: pentesting, saas, normas-seguridad
+R: pentesting, saas, iso-27001
 
 # normas-seguridad | Normas y plan ante un ataque | seguridad | plan
 T: Plan ante un ciberataque y normas para tu equipo
@@ -152,11 +152,80 @@ P: Borrador :: Documento corto, con tus herramientas y tus nombres.
 P: Ensayo :: Repasamos un caso contigo: el lunes no arranca nada, ¿a quién llamas?
 E: Cuántas preguntas trae el cuestionario
 E: Las medidas que falten, que se ponen aparte
-N: Necesitas un certificado de seguridad. Lo emite una entidad acreditada.
+N: Necesitas un certificado de seguridad. Para eso está la preparación de la ISO 27001.
 N: Quieres responder que sí a todo en un cuestionario. Solo ponemos lo que se cumple.
 Q: Un cliente me ha enviado un cuestionario de seguridad. ¿Me ayudáis? :: Sí. Hasta 50 preguntas, {p:Cuestionarios}. Sales con las respuestas preparadas y una lista de lo que te falta. Poner esas medidas va aparte.
 Q: ¿Me atendéis mientras me atacan? :: No es un servicio de guardia. El plan te dice qué hacer en las primeras horas y a quién llamar. INCIBE atiende gratis en el 017.
 Q: ¿Sirve como documento legal? :: No. Son normas de uso y un plan práctico. La parte legal la revisa tu asesor.
 Q: ¿Qué hace un responsable de seguridad por horas? :: Lleva la lista de pendientes, resuelve dudas y revisa cambios importantes durante cuatro horas al mes. Cuesta {p:Responsable de seguridad}. Las horas no se acumulan y no cubre urgencias.
-R: formacion-phishing, seguridad-empresa, ciberseguridad
+R: formacion-phishing, seguridad-empresa, iso-27001
 
+# iso-27001 | Certificación ISO 27001 | seguridad | soa
+T: Certificación ISO 27001 para pymes: precio y pasos
+D: Implantación, mantenimiento y auditoría interna de ISO 27001 con un Lead Implementer. Qué entra en cada precio, plazos y quién emite el certificado.
+H: Consigue la ISO 27001 y mantenla sin ahogarte en papeles
+L: La ISO 27001 demuestra a tus clientes que cuidas la información. Un Lead Implementer monta el sistema con tu equipo, te acompaña en la auditoría y, si quieres, lo mantiene al día. El certificado lo emite una entidad acreditada.
+C: Implantación, mantenimiento y auditoría interna, con un Lead Implementer.
+V: Implantar, mantener o auditar
+v: Implantación :: Empiezas de cero o con papeles sueltos y necesitas llegar a la certificación. :: 3 a 6 meses
+v: Mantenimiento :: Ya tienes el certificado y hay que llegar bien a la revisión de cada año. :: Cada mes
+v: Auditoría interna :: La norma la exige antes de certificarte y después de forma periódica. :: 1 a 3 semanas
+I: Alcance :: Qué parte del negocio se certifica. Acotarlo bien ahorra dinero y trabajo.
+I: Riesgos :: Qué puede salir mal, cuánto daño haría y qué se hace con cada caso.
+I: Los 93 controles :: Cuáles se aplican, cuáles no y por qué. Es la declaración de aplicabilidad que pide la norma.
+I: Documentos que se usan :: Cortos, con tus herramientas y los nombres de tu equipo.
+I: Medidas técnicas :: Accesos, copias, equipos, nube y proveedores. Te decimos qué falta y lo que cuesta ponerlo.
+I: Equipo :: Una sesión para que cada persona sepa qué le toca y qué le pueden preguntar.
+I: Auditoría de certificación :: Preparamos las pruebas, estamos contigo ese día y ayudamos a responder a lo que salga.
+P: Punto de partida :: Vemos qué tienes hecho, definimos el alcance y te damos el precio final por escrito.
+P: Riesgos y plan :: Decidimos contigo qué controles aplican, quién se encarga y cuándo.
+P: Puesta en marcha :: Se ponen las medidas y se guardan pruebas de que funcionan.
+P: Auditoría interna :: La hace alguien que no ha montado el sistema. Lo que encuentre se corrige antes de seguir.
+P: Certificación :: La entidad acreditada audita en dos fases. Te acompañamos en las dos.
+E: Cuántas personas, sedes y servicios entran en el alcance
+E: Lo que ya tengas hecho: copias, accesos, contratos y normas
+E: Las medidas técnicas que falten
+E: La entidad que certifica, que cobra aparte
+N: Nadie te la pide y buscas mejorar tu seguridad. Empieza por las cuentas, el correo y las copias, que cuestan mucho menos.
+N: Quieres los documentos hechos para pasar la auditoría sin cambiar nada. El auditor pide pruebas de que se cumplen.
+Q: ¿Vosotros emitís el certificado ISO 27001? :: No. Lo emite una entidad de certificación acreditada y tiene que ser distinta de quien te ayuda a prepararlo. Nosotros montamos el sistema, te ayudamos a comparar entidades y te acompañamos en la auditoría.
+Q: ¿Cuánto cuesta certificarse en ISO 27001? :: La implantación, {p:Implantación de ISO 27001} para una empresa de hasta 15 personas con una sede. Aparte van la auditoría interna y la entidad que certifica. Te conseguimos esos presupuestos antes de que decidas, para que veas el total.
+Q: ¿Cuánto se tarda? :: Una empresa pequeña suele necesitar entre tres y seis meses. Depende sobre todo del tiempo que pueda dedicar tu equipo y de las medidas que falten.
+Q: ¿Qué es un Lead Implementer? :: Una persona formada para dirigir la implantación de la norma de principio a fin: alcance, riesgos, controles y preparación de la auditoría.
+Q: ¿Cuánto dura el certificado? :: Tres años, con una auditoría de seguimiento cada año. Al tercero se renueva. El mantenimiento sirve para llegar a esas fechas con todo al día.
+Q: ¿Podéis auditar un sistema que habéis montado vosotros? :: No. La norma pide que la auditoría sea imparcial. Si lo hemos montado o lo mantenemos, la hace un auditor independiente y te damos su precio antes. Si lo montó otro, la hacemos nosotros.
+R: iso-42001, normas-seguridad, seguridad-nube-aws
+
+# iso-42001 | Certificación ISO 42001 | seguridad | usos-ia
+T: Certificación ISO 42001 de inteligencia artificial
+D: Implantación, mantenimiento y auditoría interna de ISO 42001, la norma para gestionar la inteligencia artificial, con un Lead Implementer y precio claro.
+H: Demuestra que usas la inteligencia artificial con control
+L: La ISO 42001 es la norma internacional para gestionar la inteligencia artificial en una empresa, tanto si la desarrollas como si la usas. Un Lead Implementer monta el sistema, lo mantiene y te acompaña hasta la certificación, que emite una entidad acreditada.
+C: La norma para gestionar la inteligencia artificial, de la implantación a la auditoría.
+V: Implantar, mantener o auditar
+v: Implantación :: Usas o vendes inteligencia artificial y quieres llegar a la certificación. :: 3 a 6 meses
+v: Mantenimiento :: El sistema ya funciona y cada herramienta nueva tiene que entrar en él. :: Cada mes
+v: Auditoría interna :: Una revisión imparcial antes de que venga la entidad que certifica. :: 1 a 3 semanas
+I: Inventario :: Qué inteligencia artificial se usa, quién la usa, para qué y con qué datos. Suele haber más de la que se cree.
+I: Riesgos :: Errores, sesgos, datos que se escapan y dependencia de un proveedor.
+I: Impacto en las personas :: Qué pasa si el sistema se equivoca con un cliente, un candidato o un empleado.
+I: Los 38 controles :: Cuáles se aplican a tu caso y cómo se demuestra que se cumplen.
+I: Supervisión humana :: Qué decisiones no toma nunca una máquina y quién las revisa.
+I: Proveedores :: Qué hacen con tus datos y qué te garantizan por contrato.
+P: Punto de partida :: Hacemos el inventario, definimos el alcance y te damos el precio final por escrito.
+P: Riesgos e impacto :: Se valora cada uso y se decide si sigue, cambia o se retira.
+P: Puesta en marcha :: Normas de uso, responsables, controles y pruebas de que funcionan.
+P: Auditoría interna :: La hace alguien que no ha montado el sistema.
+P: Certificación :: La entidad acreditada audita y te acompañamos durante el proceso.
+E: Cuántos usos de inteligencia artificial tienes
+E: Si la desarrollas tú o usas la de otros
+E: Si ya tienes la ISO 27001, porque se aprovecha buena parte del trabajo
+E: La entidad que certifica, que cobra aparte
+N: Solo usas un asistente para redactar correos. Te basta con unas normas de uso y una sesión de formación.
+N: Esperas que el certificado sustituya a la ley. Ayuda a ordenar el trabajo, y el Reglamento europeo de IA se cumple aparte.
+Q: ¿Qué relación tiene con el Reglamento europeo de IA? :: Son cosas distintas. El reglamento es obligatorio y la norma es voluntaria. La ISO 42001 te deja hecho el inventario, los riesgos y los responsables, que también ayudan con el reglamento. La interpretación legal la hace tu asesor.
+Q: ¿Necesito la ISO 27001 antes? :: No es obligatorio. Si ya la tienes, se aprovechan la forma de gestionar riesgos, los documentos y las auditorías, y la implantación baja: {p:Implantación de ISO 42001/2}.
+Q: ¿Cuánto cuesta la ISO 42001? :: Desde cero, {p:Implantación de ISO 42001} con hasta 5 usos de inteligencia artificial. Aparte van la auditoría interna y la entidad que certifica. Te conseguimos esos presupuestos antes de que decidas.
+Q: ¿Quién emite el certificado? :: Una entidad de certificación acreditada, distinta de quien te prepara. Es una norma reciente, así que comprobamos contigo qué entidades tienen la acreditación para certificarla.
+Q: ¿Puedo certificar las dos normas a la vez? :: Sí, comparten estructura. Se hace una sola gestión de riesgos y se coordinan las auditorías. Te damos un presupuesto conjunto.
+R: iso-27001, inteligencia-artificial, formacion-phishing

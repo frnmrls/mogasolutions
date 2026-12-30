@@ -227,6 +227,7 @@ def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, inde
     if fichero == '404.html' and not VISTA: p.sube = '/'  # se sirve desde cualquier dirección que no exista
     if callable(cuerpo): cuerpo = cuerpo(p)
     cuerpo = re.sub(r'(\d) €', '\\1\u00a0€', cuerpo)
+    cuerpo = re.sub(r'ISO (\d{5})', 'ISO\u00a0\\1', cuerpo)
     url = f'{BASE}/{ruta}'
     og = og or (ruta.strip('/').replace('/', '-') or 'inicio')
     t = titulo if 'MOGA' in titulo else f'{titulo} | MOGA'
