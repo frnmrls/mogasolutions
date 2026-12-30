@@ -58,7 +58,7 @@ R: esquivias, illescas, borox, sesena
 T: Diseño web y software en Illescas
 D: Páginas web, software a medida, automatización y soporte informático para empresas de Illescas: industria, logística, comercio y servicios de La Sagra.
 H: Diseño web y software para empresas de Illescas
-L: Hacemos webs, programas a medida y automatizaciones para empresas de Illescas. Es la cabecera económica de La Sagra, con industria y logística junto a la A-42, y eso pide algo más que una web bonita: pedidos, partes y documentos que no se atasquen.
+L: Hacemos webs, programas a medida y automatizaciones para empresas de Illescas. Es la cabecera económica de La Sagra, con mucha industria y logística, y eso pide algo más que una web bonita: pedidos, partes y documentos que no se atasquen.
 X: Industria y logística que venden a otras empresas :: Un comprador de Toledo o Getafe no te elige por una foto de portada. Quiere saber qué fabricas, qué plazos manejas, qué certificados tienes y a quién llamar. Montamos webs con fichas técnicas, documentación descargable y formularios que llegan ya clasificados.
 X: Comercio que compite con el centro comercial :: Quien tiene tienda en Illescas pelea con grandes superficies y con internet. Enseñar qué tienes en stock, permitir la reserva y contestar rápido por WhatsApp es más útil que un catálogo enorme.
 S: software-a-medida :: Albaranes, rutas, turnos o trazabilidad en un programa que se adapta a tu nave.
