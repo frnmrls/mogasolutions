@@ -23,7 +23,7 @@ y {p:Servicio/2} por el de su segunda opción.
 ## packs | Packs
 # Negocio local
 en: paginas-web
-hace: Web de una página, ficha de Google, y el primer año la dirección de tu web (dominio .es o .com) y el sitio donde está guardada (alojamiento)
+hace: Web de una página, ficha de Google, y el primer año la dirección de tu web (dominio .es o .com) y el sitio donde está guardada (alojamiento). Si la ficha es nueva, saldrá en Google cuando Google la verifique
 fuera: Escribir los textos, hacer las fotos, el correo de empresa y los cambios después del primer mes
 suma: Que la web tenga hasta 5 páginas | 240 €
 luego: Te avisamos 30 días antes de que acabe el año y nada se renueva sin tu permiso. Puedes seguir por 90 €/año, añadir el mantenimiento por 29 €/mes más, o llevarte la web gratis, con el dominio a tu nombre. Si quieres que la instalemos en otro sitio, son 40 €/hora
@@ -125,7 +125,7 @@ mas: sí
 # Ficha de Google
 en: google-maps
 precio: cerrado | 90 €
-hace: Alta o mejora de una ficha, servicios, horarios, fotos que envías y enlace para pedir reseñas
+hace: Alta o mejora de una ficha, servicios, horarios, fotos que envías y enlace para pedir reseñas. Si es nueva, saldrá en Google cuando Google la verifique
 fuera: Seguimiento mensual y reseñas compradas
 # Trabajo mensual en Google (SEO local)
 en: seo, google-maps

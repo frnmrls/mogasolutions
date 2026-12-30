@@ -370,7 +370,7 @@ escribe('como-trabajamos/', 'Cómo trabajamos, paso a paso', 'Así es un proyect
 CONDICIONES = [
     ('Si nos equivocamos al calcular', 'Si calculamos mal las horas, lo asumimos nosotros. Tú pagas el precio que aceptaste por escrito.'),
     ('Pago', 'La mitad al empezar y la mitad al entregar. Los servicios mensuales, como el mantenimiento, se pagan cada mes.'),
-    ('Plazos', 'Una página en 7 días y hasta 5 páginas en 15, desde que tenemos tus textos y fotos.'),
+    ('Plazos', 'Una página en 7 días y hasta 5 páginas en 15, desde que tenemos tus textos y fotos. La ficha de Google, de 3 a 5 días de trabajo nuestro. Si es nueva, después hay que esperar a que Google la verifique, y ese plazo no depende de nosotros.'),
     ('Cambios fuera de lo descrito', 'Se hacen por horas o con presupuesto, siempre con tu visto bueno antes.'),
     ('Costes de otros proveedores', 'Te decimos cuánto son antes de contratar nada, y quedan a tu nombre.'),
     ('Mantenimiento sin permanencia', 'Puedes dejarlo cuando quieras.'),

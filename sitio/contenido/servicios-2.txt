@@ -49,7 +49,7 @@ G: La ficha completa
 G: Un enlace para pedir reseñas
 F: Tus datos son correctos en Google
 F: Ves las búsquedas, visitas y llamadas que registra la ficha
-I: Alta y verificación :: Si no tienes ficha, la creamos. Si la tiene otra persona o hay duplicadas, lo resolvemos con Google.
+I: Alta y verificación :: Si no tienes ficha, la creamos y te guiamos para verificarla. Si la tiene otra persona o hay duplicadas, hacemos la reclamación a Google. El plazo y la decisión son de Google.
 I: Categorías y servicios :: Es lo que más influye en para qué búsquedas apareces, y lo que más se rellena a la ligera.
 I: Zona de trabajo :: Si vas a casa del cliente, configuramos la zona sin publicar tu domicilio.
 I: Fotos :: Elegimos entre las que nos envías y las subimos con el tamaño y el orden correctos.
@@ -57,7 +57,7 @@ I: Sistema de reseñas :: Enlace corto, código QR para el mostrador y un mensaj
 I: Respuestas :: Te dejamos modelos para contestar, también a las malas. Si prefieres que contestemos nosotros, entra en el trabajo mensual en Google.
 I: Medición :: Te enseñamos dónde ver las llamadas, las rutas y las visitas que llegan desde la ficha.
 V: Cómo lo prefieres
-v: Puesta a punto :: Una vez y la llevas tú. Incluye una guía de una página. :: 3 a 5 días
+v: Puesta a punto :: Una vez y la llevas tú. Incluye una guía de una página. Si la ficha es nueva, después hay que esperar a que Google la verifique. :: 3 a 5 días de trabajo nuestro
 v: Gestión mensual :: Publicaciones, fotos, respuestas y seguimiento. Va dentro del trabajo mensual en Google. :: Mes a mes
 P: Revisión :: Comparamos tu ficha con las que salen por encima.
 P: Ajuste :: Completamos y corregimos todo lo que se puede tocar.
@@ -70,6 +70,7 @@ N: Vendes solo por internet a toda España y nadie te busca «cerca». Te convie
 Q: ¿Se puede borrar una reseña negativa? :: Solo Google puede retirarla, y solo si incumple sus normas: insultos, publicidad, interés de un competidor o si no la ha escrito un cliente. Te ayudamos a denunciarla cuando corresponde y a contestarla bien cuando no.
 Q: ¿Compráis reseñas? :: No. Va contra las normas de Google, puede costarte la ficha y además engaña a tus clientes.
 Q: Trabajo desde casa. ¿Puedo tener ficha? :: Sí, como negocio de servicio en una zona. Se verifica tu dirección, pero no se muestra.
+Q: ¿Cuánto tarda en salir mi ficha? :: Nuestra parte lleva de 3 a 5 días desde que tenemos tus datos y tus fotos. Si la ficha es nueva, Google tiene que verificar antes que el negocio existe, y tú tendrás que hacer algún paso, como grabar un vídeo del local. Ese plazo lo pone Google y puede alargarse, así que no te prometemos una fecha.
 Q: ¿Es gratis la ficha de Google? :: Sí, Google no cobra por ella. Si alguien te llama diciendo que hay que pagar para mantenerla, desconfía.
 Q: ¿Basta con la ficha o necesito web? :: Para empezar basta. La web te permite explicar cada servicio, aparecer en más búsquedas y no depender de una sola plataforma.
 Q: ¿Cuántas reseñas necesito? :: No hay un número. Mira cuántas tienen los tres negocios que salen primero en tu búsqueda y empieza por acercarte, con constancia. Diez reseñas en un día y ninguna más en un año queda raro.
