@@ -129,7 +129,7 @@ def inicio(p):
     ruta = ''.join(f'<button type="button"><span>{x}</span></button>' for x in ('Web', 'Móvil', 'Google', 'Pedidos', 'Asistente', 'Panel', 'Seguridad'))
     datos = json.dumps(NEGOCIOS, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     return f"""<section class="viaje" data-n="{n0}"><div class="escena">{tablero}
-<div class="ini"><h1>La web de tu negocio y todo lo que hay detrás</h1><p>MOGA es un estudio de desarrollo web, software y ciberseguridad en Seseña. Elige un negocio, ponle nombre y mira cómo lo montamos.</p>
+<div class="ini"><h1>La web de tu negocio y todo lo que hay detrás</h1><p>MOGA es un estudio de desarrollo web, software y ciberseguridad. Elige un negocio, ponle nombre y mira cómo lo montamos.</p>
 <form class="elige" data-img="{p.r('img/')}"><fieldset aria-label="Tipo de negocio">{chips}</fieldset><label class="pon" for="nombre-negocio"><span>que se llama</span><input id="nombre-negocio" maxlength="22" autocomplete="off" placeholder="{esc(d0['nombre'])}"></label><button class="boton" type="submit">Montarlo</button></form></div>
 <div class="paradas">{par}</div><nav class="ruta" aria-label="Recorrido">{ruta}</nav></div></section>
 <script type="application/json" id="negocios">{datos}</script>
