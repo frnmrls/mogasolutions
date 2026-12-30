@@ -49,18 +49,16 @@ grupo: proteger
 ## web | Una web o una tienda
 # Web de una página
 en: paginas-web
-hace: Diseño propio con hasta 6 apartados, versión móvil, formulario, WhatsApp y mapa. Dos rondas de cambios y un mes para corregir fallos
-fuera: Escribir los textos y hacer las fotos. En cuotas entran también el alojamiento y el mantenimiento básico
+hace: Diseño propio con hasta 6 apartados, versión móvil, formulario, WhatsApp y mapa. Dos rondas de cambios y un mes para corregir fallos. Se paga una sola vez
+fuera: Escribir los textos y hacer las fotos
 otros: dominio, alojamiento
-precio: cerrado | 350 € | Pago único
-precio: mes | 45 €/mes | En 12 cuotas
+precio: cerrado | 290 €
 # Web de hasta 5 páginas, nueva o rediseñada
 en: paginas-web, wordpress
-hace: Lo mismo que la web de una página, con páginas propias para tus servicios y preparación básica para Google. Con WordPress si quieres editarla tú
-fuera: Escribir los textos y hacer las fotos. Más de 5 páginas se presupuesta. En cuotas entran también el alojamiento y el mantenimiento básico
+hace: Lo mismo que la web de una página, con páginas propias para tus servicios y preparación básica para Google. Con WordPress si quieres editarla tú. Se paga una sola vez
+fuera: Escribir los textos y hacer las fotos. Más de 5 páginas se presupuesta
 otros: dominio, alojamiento
-precio: cerrado | 590 € | Pago único
-precio: mes | 69 €/mes | En 12 cuotas
+precio: cerrado | 590 €
 # Tienda online
 en: tiendas-online
 hace: Hasta 30 productos con las fotos y los textos que envías, pago con tarjeta, un precio de envío para una zona y una sesión para aprender a usarla

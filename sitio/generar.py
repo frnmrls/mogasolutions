@@ -131,14 +131,13 @@ def precio_txt(o):
 
 
 def con_precios(t):
-    """{p:Servicio} y {s:Servicio}, precio con y sin IVA; {t:Servicio}, total de las 12 cuotas; {n:todo}, número de servicios."""
+    """{p:Servicio} y {s:Servicio}, precio con y sin IVA; {n:todo}, número de servicios."""
     def pon(m):
         n, _, k = m[2].partition('/')
         o = ficha(n)['ops'][int(k or 1) - 1]
-        if m[1] == 't': return con_iva(euros(o['mes'] * 12))
         x = precio_txt(o) if m[1] == 'p' else ('desde ' if o['tipo'] == 'desde' else '') + o['precio']
         return x[0].upper() + x[1:] if re.search(r'(^|[.?:] )$', t[:m.start()]) else x
-    return re.sub(r'\{n:(\w+)\}', lambda m: str(CUANTOS[m[1]]), re.sub(r'\{([pst]):([^}]+)\}', pon, t))
+    return re.sub(r'\{n:(\w+)\}', lambda m: str(CUANTOS[m[1]]), re.sub(r'\{([ps]):([^}]+)\}', pon, t))
 
 
 # ---------- Contenido ----------

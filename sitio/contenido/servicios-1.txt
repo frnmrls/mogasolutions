@@ -153,12 +153,12 @@ E: El estado en que esté la web al empezar
 N: Tu web es una página fija que casi nunca cambia y no tiene formularios. Te bastará con una revisión al año.
 N: Tienes equipo técnico propio. Puede que solo necesites una auditoría de vez en cuando.
 Q: ¿Cuál de los dos planes necesito? :: El básico, {p:Mantenimiento básico}, si tu web solo te presenta. El de seguridad, {p:Mantenimiento con seguridad}, si es un WordPress con varios complementos, guarda datos de clientes o vendes con ella.
-Q: ¿Hay permanencia? :: No. Puedes dejarlo cuando quieras. Al irte te entregamos la última copia y los accesos. Solo las webs pagadas en cuotas tienen compromiso de 12 meses.
+Q: ¿Hay permanencia? :: No. Puedes dejarlo cuando quieras. Al irte te entregamos la última copia y los accesos.
 Q: ¿Mantenéis webs que no habéis hecho vosotros? :: Sí. Antes hace falta la revisión completa, {p:Revisión completa de tu web}, para saber en qué estado está.
 Q: ¿Qué cambios entran en la cuota? :: Textos, fotos, horarios o precios, hasta media hora al mes. Los minutos no se acumulan. Lo que pase de ahí va por horas, {p:Hora de trabajo}, y te avisamos antes.
 Q: ¿Vigiláis la web las 24 horas? :: Los avisos automáticos funcionan todo el día. Las personas los atendemos en horario de trabajo.
 Q: ¿Qué pasa si no hago mantenimiento? :: Puede no pasar nada durante meses. El riesgo crece con cada actualización pendiente, sobre todo en WordPress. Limpiar una web hackeada cuesta {p:Limpieza de web hackeada}.
-Q: ¿El alojamiento va incluido? :: El alojamiento es el sitio donde está guardada tu web y se paga cada año. No va en la cuota de mantenimiento. Trabajamos con el que ya tengas y, si la web la hemos hecho nosotros y no es una tienda, también podemos llevarlo junto con el dominio, {p:Alojamiento y dominio}. Va incluido en las webs que pagas en cuotas y, el primer año, en el pack Negocio local.
+Q: ¿El alojamiento va incluido? :: El alojamiento es el sitio donde está guardada tu web y se paga cada año. No va en la cuota de mantenimiento. Trabajamos con el que ya tengas y, si la web la hemos hecho nosotros y no es una tienda, también podemos llevarlo junto con el dominio, {p:Alojamiento y dominio}. El primer año va incluido en el pack Negocio local.
 R: wordpress, seguridad-web, dominios-correo-hosting
 
 # diseno-de-marca | Logotipo y marca | webs | marca

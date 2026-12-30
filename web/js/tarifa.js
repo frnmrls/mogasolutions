@@ -30,7 +30,7 @@
     const fichas = new Map(casillas.map((c) => [c.dataset.t, JSON.parse(c.closest('li').dataset.v)]));
     /* Lo marcado en otra página se conserva aunque aquí no salga: id → [opción, ficha] */
     let elegidos = new Map();
-    try { elegidos = new Map(JSON.parse(guarda.lee('tarifa-5') || '[]')); } catch { /* datos de otra versión */ }
+    try { elegidos = new Map(JSON.parse(guarda.lee('tarifa-6') || '[]')); } catch { /* datos de otra versión */ }
     const pinta = () => {
       const n = elegidos.size;
       casillas.forEach((c) => {
@@ -45,7 +45,7 @@
         p.replaceChildren(b, ` ${[n === 1 ? '1 servicio' : `${n} servicios`, s.iva, s.notas].filter(Boolean).join(', ')}`);
         $('a', barra).href = `${barra.dataset.ir}#pide=${[...elegidos].map(([id, [k]]) => id + (+k ? `:${+k + 1}` : '')).join(',')}`;
       }
-      guarda.pon('tarifa-5', JSON.stringify([...elegidos]));
+      guarda.pon('tarifa-6', JSON.stringify([...elegidos]));
     };
     casillas.forEach((c) => {
       const id = c.dataset.t, ops = $$(`[name="op-${id}"]`);

@@ -11,10 +11,10 @@ GENERALES = {
     ],
     'Precio y pagos': [
         ('¿Cómo ponéis el precio?', 'Con precio cerrado pagas lo que pone si tu caso encaja en lo descrito. «Desde» es el precio del caso más sencillo: al lado está cuánto suma cada cosa que lo hace subir, y el importe final te lo damos por escrito antes de empezar.'),
-        ('¿Cómo se paga?', 'La mitad al empezar y la mitad al entregar. Las cuotas se pagan cada mes. Los proyectos largos se dividen por fases.'),
+        ('¿Cómo se paga?', 'La mitad al empezar y la mitad al entregar. Los servicios mensuales, como el mantenimiento, se pagan cada mes. Los proyectos largos se dividen por fases.'),
         ('¿Puede subir el precio a mitad de proyecto?', 'Solo si cambia lo que pides. Si calculamos mal las horas, lo asumimos nosotros. Si eres tú quien pide un cambio, te decimos cuánto cuesta el cambio y decides antes de que lo hagamos.'),
         ('¿Los precios llevan IVA?', 'Ponemos primero el precio sin IVA y, entre paréntesis, con IVA. En el presupuesto también salen las dos cifras.'),
-        ('¿Puedo pagar la web en cuotas?', 'Sí, en 12 meses. La de una página, {p:Web de una página/2}, que suman {t:Web de una página/2}. La de hasta 5 páginas, {p:Web de hasta 5 páginas/2}, que suman {t:Web de hasta 5 páginas/2}. Es más que el pago único porque incluye el alojamiento y un año de mantenimiento básico. Al acabar, la web es tuya.'),
+        ('¿La web se paga cada mes?', 'No. Se paga una sola vez, la mitad al empezar y la mitad al entregar, y es tuya. Solo pagas al mes si quieres el mantenimiento, que es opcional, {p:Mantenimiento básico}.'),
         ('¿Qué gastos quedan después?', 'En una web, el dominio (la dirección) y el alojamiento (el sitio donde está guardada). Si nos los dejas a nosotros, {p:Alojamiento y dominio}, y el primer año va incluido en el pack Negocio local. Si los contratas tú con otra empresa, el dominio suele costar entre 10 y 20 € al año, y el alojamiento de una web pequeña, entre 70 y 150 €. Según el caso, también el correo o algún programa. Eso lo pagas tú directamente a cada empresa. En la página de precios están los importes orientativos, y te damos los tuyos antes de empezar. El mantenimiento es opcional.'),
     ],
     'Plazos y cambios': [
@@ -87,7 +87,7 @@ def anade(i, abierto=False):
 def fila(i, abierto=False):
     ops = ''
     if len(i['ops']) > 1:
-        ops = f'<fieldset class="tf-ops"><legend class="oculto">Opciones de {esc(i["n"])}</legend>' + ''.join(f'''<label><input type="radio" name="op-{i['id']}" value="{k}"{'' if k else ' checked'}><span>{esc(o['et'])}{f"<small>{con_iva(euros(o['mes'] * 12))} en total</small>" if 'cuotas' in o['et'] else ''}</span>{importe(o, o['tipo'] == 'desde')}</label>''' for k, o in enumerate(i['ops'])) + '</fieldset>'
+        ops = f'<fieldset class="tf-ops"><legend class="oculto">Opciones de {esc(i["n"])}</legend>' + ''.join(f'''<label><input type="radio" name="op-{i['id']}" value="{k}"{'' if k else ' checked'}><span>{esc(o['et'])}</span>{importe(o, o['tipo'] == 'desde')}</label>''' for k, o in enumerate(i['ops'])) + '</fieldset>'
     return f'''<li data-v="{esc(json.dumps(datos_t(i), ensure_ascii=False))}"><label class="tf-f"><input type="checkbox" data-t="{i['id']}"><b class="tf-x">{esc(i['n'])}</b>{importe(i['ops'][0])}</label>{ops}<dl class="tf-d"><div><dt>Qué hacemos por ese precio</dt><dd>{esc(i['hace'])}.</dd></div><div><dt>{fuera_t(i)}</dt><dd>{esc(con_iva(i['fuera']))}.</dd></div>{aparte(i)}{luego(i)}</dl>{anade(i, abierto)}</li>'''
 
 
@@ -172,11 +172,6 @@ def palabras(p, texto):
     """Las palabras técnicas que salen en una página, explicadas."""
     v = [(n, x) for n, rx, x in GLOSARIO if rx.search(texto)]
     return f'<section class="dos blanco voces"><div class="pega"><h2>Palabras que salen en esta página</h2><p>Si alguna otra no se entiende, dínoslo. Es fallo nuestro.</p></div>{dl(v)}</section>' if v else ''
-
-
-def cuotas(p):
-    fil = ''.join(f'''<tr><th scope="row">{n}</th><td>{importe(i['ops'][0], False)}</td><td>{importe(i['ops'][1], False)}<span class="tf-tot">{con_iva(euros(i['ops'][1]['mes'] * 12))} en total</span></td></tr>''' for n, i in (('Una página', ficha('Web de una página')), ('Hasta 5 páginas', ficha('Web de hasta 5 páginas'))))
-    return f'<section class="dos blush"><div class="pega"><h2>Pagar la web en cuotas</h2><p>Es la misma web y otra forma de pagarla. Sale más que el pago único porque las cuotas incluyen el alojamiento y un año de mantenimiento básico.</p><p>Hay un compromiso de 12 meses y después la web es tuya.</p></div><table class="tf-cuotas"><thead><tr><td></td><th scope="col">Pago único</th><th scope="col">En 12 cuotas</th></tr></thead><tbody>{fil}</tbody></table></section>'
 
 
 # ---------- Inicio ----------
@@ -298,7 +293,7 @@ for s in SERVICIOS.values():
 <section class="llevas" style="--c:{ESCENA[slug][0]}"><div><h2>Qué te llevas</h2><ul>{''.join(f'<li>{esc(x[0])}</li>' for x in d['G'])}</ul></div><div><h2>Qué puedes esperar</h2><ul>{''.join(f'<li>{esc(x[0])}</li>' for x in d['F'])}</ul></div></section>
 <section class="hechura blush"><div class="lado-f">{escena(p, slug, 'ancha')}</div><div><h2>Cómo lo hacemos</h2><ol class="pasos en-v">{''.join(f'<li><h3>{esc(a)}</h3><p>{esc(b)}</p></li>' for a, b in d['P'])}</ol></div></section>
 {f'''<section class="sigue blush"><h2>Elige por dónde empezar</h2><ul>{"".join(f'<li><a href="{p.a("servicios/" + x["slug"] + "/")}"><b>{esc(x["nombre"])}</b><span>{esc(x["corto"])}</span></a></li>' for x in frentes)}</ul></section>''' if frentes else ''}{dos_planes(p) if pro else ''}<section class="dos {'blush' if pro else 'blanco'} tf-serv" id="precios"><div class="pega"><h2>{'Antes, lo básico' if pro else 'Qué se hace por cada precio'}</h2><p>{'Correo, cuentas y copias van antes que lo demás. Si ya los tienes, puedes contratar un plan o cualquiera de sus piezas. ' if pro else 'Con precio cerrado pagas lo que pone si tu caso encaja en lo descrito. ' if any(o['tipo'] == 'cerrado' for i in suyos for o in i['ops']) else ''}{'«Desde» es el caso más sencillo. Debajo está cuánto suma cada cosa, y tu precio va por escrito antes de empezar.' if any(o['tipo'] == 'desde' for i in suyos for o in i['ops']) else ''}</p><p><a class="enlace" href="{p.a('precios/', nec['id'])}">Ver toda la tarifa</a><br><a class="enlace" href="{p.a('precios/', 'ejemplos')}">Ver presupuestos de ejemplo</a></p></div><div><ul class="tf-l">{''.join(fila(i, True) for i in mios)}</ul>{plegado(resto, 'Cada protección, por separado' if pro else 'También te puede servir')}</div></section>
-{cuotas(p) if slug == 'paginas-web' else tres_pruebas(p) if slug in ('ciberseguridad', 'seguridad-web', 'pentesting') else ''}<section class="dos {'blanco' if slug in ('defensa-proactiva', 'paginas-web', 'ciberseguridad', 'seguridad-web', 'pentesting') else 'blush'}" id="incluye"><div class="pega"><h2>Qué sabemos hacer</h2><p>Lo que entra en cada precio está más arriba. Si necesitas algo que no sale allí, te lo presupuestamos antes.</p></div>{dl(d['I'])}</section>
+{tres_pruebas(p) if slug in ('ciberseguridad', 'seguridad-web', 'pentesting') else ''}<section class="dos {'blanco' if slug in ('defensa-proactiva', 'ciberseguridad', 'seguridad-web', 'pentesting') else 'blush'}" id="incluye"><div class="pega"><h2>Qué sabemos hacer</h2><p>Lo que entra en cada precio está más arriba. Si necesitas algo que no sale allí, te lo presupuestamos antes.</p></div>{dl(d['I'])}</section>
 {'' if not tipos else f'''<section class="tipos vino"><h2>{esc(uno(d, 'V'))}</h2><ul>{''.join(f'<li><h3>{esc(a)}</h3><p>{esc(b)}</p><em>{esc(z)}</em></li>' for a, b, z in tipos)}</ul>{'' if pro else '<p class="nota-ej" style="margin-top:20px">Los plazos son orientativos. El tuyo va por escrito en el presupuesto.</p>'}</section>'''}
 <section class="mitades"><div class="granate"><h2>Qué hace que cueste más o menos</h2><ul>{''.join(f'<li>{esc(x[0])}</li>' for x in d['E'])}</ul><p>Antes de empezar tienes el precio final por escrito.</p>{lig}</div><div class="naranja"><h2>Cuándo no te lo recomendamos</h2><ul>{''.join(f'<li>{esc(x[0])}</li>' for x in d['N'])}</ul></div></section>
 <section class="dos blanco"><h2>Preguntas sobre {esc(s['nombre'][0].lower() + s['nombre'][1:] if not s['nombre'].startswith(('CRM', 'SaaS', 'WordPress', 'Google')) else s['nombre'])}</h2><div>{faqs(fq)}</div></section>
@@ -364,11 +359,11 @@ escribe('como-trabajamos/', 'Cómo trabajamos, paso a paso', 'Así es un proyect
 # ---------- Precios ----------
 CONDICIONES = [
     ('Si nos equivocamos al calcular', 'Si calculamos mal las horas, lo asumimos nosotros. Tú pagas el precio que aceptaste por escrito.'),
-    ('Pago', 'La mitad al empezar y la mitad al entregar. Las cuotas se pagan cada mes.'),
+    ('Pago', 'La mitad al empezar y la mitad al entregar. Los servicios mensuales, como el mantenimiento, se pagan cada mes.'),
     ('Plazos', 'Una página en 7 días y hasta 5 páginas en 15, desde que tenemos tus textos y fotos.'),
     ('Cambios fuera de lo descrito', 'Se hacen por horas o con presupuesto, siempre con tu visto bueno antes.'),
     ('Costes de otros proveedores', 'Te decimos cuánto son antes de contratar nada, y quedan a tu nombre.'),
-    ('Mantenimiento sin permanencia', 'Puedes dejarlo cuando quieras. Solo las webs en cuotas tienen compromiso de 12 meses.'),
+    ('Mantenimiento sin permanencia', 'Puedes dejarlo cuando quieras.'),
     ('Webs hechas por otros', 'Antes de empezar el mantenimiento hace falta la revisión completa, {p:Revisión completa de tu web}.'),
     ('Pruebas de seguridad', 'Solo en sistemas tuyos y con autorización firmada. Ninguna prueba garantiza que no exista ningún fallo.'),
     ('Aviso a tu plantilla', 'Antes de poner controles en los ordenadores o en internet hay que informar a la plantilla. Te damos un texto base para que lo revise tu asesoría.'),
@@ -393,8 +388,7 @@ def precios(p):
 {casos(p)}
 {terceros(p)}
 <section class="tf-inicio blanco"><div class="tf-cab"><h2>Packs que salen mejor que por separado</h2><p>Lo que casi todos los negocios pequeños necesitan primero, junto y con un solo precio.</p></div>{packs(p)}</section>
-{cuotas(p)}
-<section class="dos blanco"><h2>Condiciones para todos</h2>{dl(CONDICIONES)}</section>
+<section class="dos blush"><h2>Condiciones para todos</h2>{dl(CONDICIONES)}</section>
 <section class="mitades"><div class="vino"><h2>Cómo pagar menos por lo mismo</h2><ul><li>Trae los textos y las fotos preparados.</li><li>Empieza por la parte que más dinero o tiempo te devuelva.</li><li>Decide quién aprueba, y que sea una persona.</li><li>Usa un programa del mercado cuando cubra casi todo. Te diremos cuál.</li></ul></div><div class="naranja"><h2>Lo que no ofrecemos</h2><ul><li>Vigilancia humana las 24 horas ni urgencias garantizadas.</li><li>Emitir certificados oficiales. Te preparamos para la ISO y los firma una entidad acreditada.</li><li>Dominios a nuestro nombre.</li><li>Comisiones ocultas por los programas que te recomendamos.</li></ul></div></section>
 <section class="dos blanco"><h2>Dudas sobre dinero</h2><div>{faqs(GENERALES['Precio y pagos'])}</div></section>
 {palabras(p, ' '.join(i['n'] + ' ' + i['hace'] + ' ' + i['fuera'] + ' ' + ' '.join(t['n'] + ' ' + t['que'] for t in i['otros']) for i in TARIFA.values()))}
