@@ -24,7 +24,11 @@ python3 sitio/generar.py --vista /tmp/vista && node sitio/imagenes.js /tmp/vista
 
 El formulario se envía con [Web3Forms](https://web3forms.com) (plan gratuito, 250 mensajes al mes). Para activarlo, crear allí una clave con el correo que recibirá los mensajes, pegarla en `WEB3FORMS` dentro de `sitio/config.py` y generar de nuevo. La clave puede ser pública. Con ella vacía no se envía nada: el formulario enseña el mensaje para copiarlo y lo avisa.
 
-Antes de publicar: rellenar `DOMINIO` (mientras esté vacío, la web pide a los buscadores que no la indexen), el contacto y los datos del titular en los textos legales.
+### Alojamiento
+
+`wrangler.jsonc` publica la carpeta `web/` en Cloudflare Workers, sin compilar nada. Conectado el repositorio en Cloudflare, cada cambio en la rama de producción se publica solo. Las cabeceras de seguridad están en `CABECERAS`, en `sitio/generar.py`.
+
+Mientras `INDEXAR` sea `False` en `sitio/config.py`, la web pide a los buscadores que no la muestren. Antes de ponerlo en `True`: dominio definitivo en `DOMINIO`, contacto, clave del formulario y datos del titular en los textos legales.
 
 # Propuestas anteriores
 

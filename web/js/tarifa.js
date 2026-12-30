@@ -25,7 +25,7 @@
   }
 
   /* ---------- Marcar y sumar ---------- */
-  const casillas = $$('[data-t]'), barra = $('.tf-barra');
+  const casillas = $$('input[data-t]'), barra = $('.tf-barra');
   if (barra) {
     const fichas = new Map(casillas.map((c) => [c.dataset.t, JSON.parse(c.closest('li').dataset.v)]));
     /* Lo marcado en otra página se conserva aunque aquí no salga: id → [opción, ficha] */

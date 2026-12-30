@@ -1,0 +1,9 @@
+{
+  // Publica la carpeta web/ tal cual: no hay nada que compilar.
+  "name": "mogasolutions",
+  "compatibility_date": "2026-12-29",
+  "assets": {
+    "directory": "./web",
+    "not_found_handling": "404-page"
+  }
+}

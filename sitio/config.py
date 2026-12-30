@@ -1,6 +1,7 @@
 """Lo único que hay que rellenar antes de publicar la web."""
 
-DOMINIO = ''        # 'https://www.tudominio.es' (sin barra final). Vacío: vista previa, sin indexar
+DOMINIO = ''        # 'https://www.tudominio.es' (sin barra final), o la dirección provisional del alojamiento
+INDEXAR = False     # True cuando estén el dominio definitivo, el contacto y los textos legales
 CORREO = ''         # 'hola@tudominio.es'
 WHATSAPP = ''       # con prefijo y sin espacios: '34600000000'
 # Clave del formulario. Se crea gratis en https://web3forms.com con el correo que recibirá

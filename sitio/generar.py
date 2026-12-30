@@ -15,7 +15,15 @@ import config as C
 VISTA = '--vista' in sys.argv
 SALIDA = Path(sys.argv[sys.argv.index('--vista') + 1]) if VISTA else AQUI.parent / 'web'
 BASE = C.DOMINIO or 'https://mogasolutions.example'
-INDEXAR = bool(C.DOMINIO)
+INDEXAR = bool(C.DOMINIO) and C.INDEXAR
+# Cabeceras que añade el alojamiento (fichero _headers de Cloudflare)
+CABECERAS = '''/*
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://api.web3forms.com; manifest-src 'self'; form-action 'self' https://api.web3forms.com; base-uri 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  Strict-Transport-Security: max-age=31536000
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+'''
 HOY = date.today().isoformat()
 esc = html.escape
 paginas = []
@@ -216,6 +224,7 @@ NAV = [('Quiénes somos', 'quienes-somos/'), ('Cómo trabajamos', 'como-trabajam
 
 def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, indexar=True, og=None, extra_body='', fichero=None, prioridad=.7):
     p = Pag(ruta)
+    if fichero == '404.html' and not VISTA: p.sube = '/'  # se sirve desde cualquier dirección que no exista
     if callable(cuerpo): cuerpo = cuerpo(p)
     cuerpo = re.sub(r'(\d) €', '\\1\u00a0€', cuerpo)
     url = f'{BASE}/{ruta}'
@@ -349,11 +358,13 @@ css = (E / 'css/estilos.css').read_text() + (E / 'css/pantallas.css').read_text(
 if not VISTA:
     idx = [x for x in paginas if x['indexar']]
     (SALIDA / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{BASE}/{x["ruta"]}</loc><lastmod>{HOY}</lastmod></url>\n' for x in idx) + '</urlset>\n')
-    (SALIDA / 'robots.txt').write_text(('User-agent: *\nAllow: /\n' if INDEXAR else 'User-agent: *\nDisallow: /\n') + f'\nSitemap: {BASE}/sitemap.xml\n')
+    (SALIDA / 'robots.txt').write_text('User-agent: *\nAllow: /\n' + (f'\nSitemap: {BASE}/sitemap.xml\n' if INDEXAR else ''))  # sin indexar, los buscadores tienen que poder entrar para leer el noindex
+    (SALIDA / '_headers').write_text(CABECERAS + ('' if INDEXAR else '  X-Robots-Tag: noindex\n'))
     (SALIDA / 'llms.txt').write_text('# MOGA Solutions\n\n> Estudio de Seseña (Toledo) que hace páginas web, tiendas online, aplicaciones, software a medida, automatizaciones y ciberseguridad para negocios. Lo dirige un ingeniero de seguridad en la nube.\n\nTrabaja en persona en Seseña, La Sagra y el sur de Madrid, y a distancia en toda España.\n\n' +
         '## Servicios\n' + ''.join(f'- [{s["nombre"]}]({BASE}/servicios/{s["slug"]}/): {uno(s["d"], "L")}\n' for s in SERVICIOS.values()) +
         '\n## Zonas\n' + ''.join(f'- [{z["nombre"]}]({BASE}/zonas/{z["slug"]}/): {uno(z["d"], "D")}\n' for z in ZONAS.values()) +
         '\n## Guías\n' + ''.join(f'- [{uno(g["d"], "T")}]({BASE}/guias/{g["slug"]}/): {uno(g["d"], "D")}\n' for g in GUIAS.values()))
 print(len(paginas), 'páginas en', SALIDA)
+if C.DOMINIO and not INDEXAR: print('INDEXAR está en False: la web pide a los buscadores que no la muestren')
 if not C.DOMINIO: print('Falta DOMINIO en config.py: la web sale con noindex y direcciones de ejemplo')
 (AQUI / '.paginas.json').write_text(json.dumps(paginas, ensure_ascii=False))
