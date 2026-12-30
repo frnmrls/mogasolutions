@@ -272,24 +272,25 @@ fuera: Urgencias 24 horas. Las horas no se acumulan
 ## seg-iso | Certificación ISO
 # Implantación de ISO 27001
 en: iso-27001, ciberseguridad
-precio: desde | 3.900 €
-hace: Un Lead Implementer monta el sistema con tu equipo, hasta 15 personas y una sede: alcance, riesgos, controles, documentos y acompañamiento el día de la auditoría de certificación
+precio: desde | 2.400 € | Hasta 10 personas
+precio: desde | 3.200 € | De 11 a 25 personas
+hace: Un Lead Implementer certificado monta el sistema con tu equipo, en una sede: alcance, riesgos, controles, documentos y acompañamiento el día de la auditoría de certificación
 fuera: La entidad que certifica, la auditoría interna y las herramientas o arreglos técnicos. Sube con más personas, sedes o servicios
 # Implantación de ISO 42001
 en: iso-42001, inteligencia-artificial
-precio: desde | 3.900 € | Desde cero
-precio: desde | 2.400 € | Si ya tienes la ISO 27001
-hace: Un Lead Implementer monta el sistema de gestión de la inteligencia artificial, hasta 5 usos de IA: inventario, riesgos, impacto en las personas, controles y acompañamiento en la certificación
+precio: desde | 2.900 € | Desde cero
+precio: desde | 1.900 € | Si ya tienes la ISO 27001
+hace: Un Lead Implementer certificado monta el sistema de gestión de la inteligencia artificial, hasta 25 personas y 5 usos de IA: inventario, riesgos, impacto en las personas, controles y acompañamiento en la certificación
 fuera: La entidad que certifica, la auditoría interna y la asesoría legal. Sube con más usos de IA o si la desarrollas tú
 # Mantenimiento de ISO
 en: iso-27001, iso-42001
 precio: mes | 190 €/mes | Una norma
 precio: mes | 290 €/mes | Las dos normas
 hace: Riesgos, documentos, indicadores e incidencias al día, una reunión al mes y la preparación de la auditoría de cada año
-fuera: La entidad que certifica, la auditoría interna y los cambios de alcance
+fuera: La entidad que certifica, la auditoría interna y los cambios de alcance. Precio para empresas de hasta 25 personas
 # Auditoría interna de ISO
 en: iso-27001, iso-42001
 precio: desde | 690 € | Una norma
 precio: desde | 990 € | Las dos normas
-hace: Revisamos un sistema que ha montado otro: documentos, entrevistas y pruebas, con informe de fallos y mejoras antes de la auditoría de certificación
+hace: Revisamos un sistema que ha montado otro, hasta 10 personas y una sede: documentos, entrevistas y pruebas, con informe de fallos y mejoras antes de la auditoría de certificación
 fuera: Corregir lo encontrado. Sube con más personas o sedes. Si el sistema lo montamos o mantenemos nosotros, la hace un auditor independiente y te damos su precio antes

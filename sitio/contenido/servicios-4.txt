@@ -162,10 +162,10 @@ R: formacion-phishing, seguridad-empresa, iso-27001
 
 # iso-27001 | Certificación ISO 27001 | seguridad | soa
 T: Certificación ISO 27001 para pymes: precio y pasos
-D: Implantación, mantenimiento y auditoría interna de ISO 27001 con un Lead Implementer. Qué entra en cada precio, plazos y quién emite el certificado.
+D: Implantación, mantenimiento y auditoría interna de ISO 27001 con un Lead Implementer certificado. Qué entra en cada precio, plazos y quién emite el certificado.
 H: Consigue la ISO 27001 y mantenla sin ahogarte en papeles
-L: La ISO 27001 demuestra a tus clientes que cuidas la información. Un Lead Implementer monta el sistema con tu equipo, te acompaña en la auditoría y, si quieres, lo mantiene al día. El certificado lo emite una entidad acreditada.
-C: Implantación, mantenimiento y auditoría interna, con un Lead Implementer.
+L: La ISO 27001 demuestra a tus clientes que cuidas la información. Un Lead Implementer certificado de nuestro equipo monta el sistema con tu equipo, te acompaña en la auditoría y, si quieres, lo mantiene al día. El certificado lo emite una entidad acreditada.
+C: Implantación, mantenimiento y auditoría interna, con un Lead Implementer certificado.
 V: Implantar, mantener o auditar
 v: Implantación :: Empiezas de cero o con papeles sueltos y necesitas llegar a la certificación. :: 3 a 6 meses
 v: Mantenimiento :: Ya tienes el certificado y hay que llegar bien a la revisión de cada año. :: Cada mes
@@ -189,18 +189,18 @@ E: La entidad que certifica, que cobra aparte
 N: Nadie te la pide y buscas mejorar tu seguridad. Empieza por las cuentas, el correo y las copias, que cuestan mucho menos.
 N: Quieres los documentos hechos para pasar la auditoría sin cambiar nada. El auditor pide pruebas de que se cumplen.
 Q: ¿Vosotros emitís el certificado ISO 27001? :: No. Lo emite una entidad de certificación acreditada y tiene que ser distinta de quien te ayuda a prepararlo. Nosotros montamos el sistema, te ayudamos a comparar entidades y te acompañamos en la auditoría.
-Q: ¿Cuánto cuesta certificarse en ISO 27001? :: La implantación, {p:Implantación de ISO 27001} para una empresa de hasta 15 personas con una sede. Aparte van la auditoría interna y la entidad que certifica. Te conseguimos esos presupuestos antes de que decidas, para que veas el total.
+Q: ¿Cuánto cuesta certificarse en ISO 27001? :: La implantación, {p:Implantación de ISO 27001} para una empresa de hasta 10 personas y {p:Implantación de ISO 27001/2} si sois entre 11 y 25, con una sede. Aparte van la auditoría interna y la entidad que certifica. Te conseguimos esos presupuestos antes de que decidas, para que veas el total.
 Q: ¿Cuánto se tarda? :: Una empresa pequeña suele necesitar entre tres y seis meses. Depende sobre todo del tiempo que pueda dedicar tu equipo y de las medidas que falten.
-Q: ¿Qué es un Lead Implementer? :: Una persona formada para dirigir la implantación de la norma de principio a fin: alcance, riesgos, controles y preparación de la auditoría.
+Q: ¿Quién lleva el proyecto? :: Un Lead Implementer certificado de nuestro equipo, con título en ISO 27001 y en ISO 42001. Es la persona preparada para dirigir la implantación de principio a fin: alcance, riesgos, controles y preparación de la auditoría.
 Q: ¿Cuánto dura el certificado? :: Tres años, con una auditoría de seguimiento cada año. Al tercero se renueva. El mantenimiento sirve para llegar a esas fechas con todo al día.
 Q: ¿Podéis auditar un sistema que habéis montado vosotros? :: No. La norma pide que la auditoría sea imparcial. Si lo hemos montado o lo mantenemos, la hace un auditor independiente y te damos su precio antes. Si lo montó otro, la hacemos nosotros.
 R: iso-42001, normas-seguridad, seguridad-nube-aws
 
 # iso-42001 | Certificación ISO 42001 | seguridad | usos-ia
 T: Certificación ISO 42001 de inteligencia artificial
-D: Implantación, mantenimiento y auditoría interna de ISO 42001, la norma para gestionar la inteligencia artificial, con un Lead Implementer y precio claro.
+D: Implantación, mantenimiento y auditoría interna de ISO 42001, la norma para gestionar la inteligencia artificial, con un Lead Implementer certificado y precio claro.
 H: Demuestra que usas la inteligencia artificial con control
-L: La ISO 42001 es la norma internacional para gestionar la inteligencia artificial en una empresa, tanto si la desarrollas como si la usas. Un Lead Implementer monta el sistema, lo mantiene y te acompaña hasta la certificación, que emite una entidad acreditada.
+L: La ISO 42001 es la norma internacional para gestionar la inteligencia artificial en una empresa, tanto si la desarrollas como si la usas. Un Lead Implementer certificado de nuestro equipo monta el sistema, lo mantiene y te acompaña hasta la certificación, que emite una entidad acreditada.
 C: La norma para gestionar la inteligencia artificial, de la implantación a la auditoría.
 V: Implantar, mantener o auditar
 v: Implantación :: Usas o vendes inteligencia artificial y quieres llegar a la certificación. :: 3 a 6 meses
@@ -225,7 +225,8 @@ N: Solo usas un asistente para redactar correos. Te basta con unas normas de uso
 N: Esperas que el certificado sustituya a la ley. Ayuda a ordenar el trabajo, y el Reglamento europeo de IA se cumple aparte.
 Q: ¿Qué relación tiene con el Reglamento europeo de IA? :: Son cosas distintas. El reglamento es obligatorio y la norma es voluntaria. La ISO 42001 te deja hecho el inventario, los riesgos y los responsables, que también ayudan con el reglamento. La interpretación legal la hace tu asesor.
 Q: ¿Necesito la ISO 27001 antes? :: No es obligatorio. Si ya la tienes, se aprovechan la forma de gestionar riesgos, los documentos y las auditorías, y la implantación baja: {p:Implantación de ISO 42001/2}.
-Q: ¿Cuánto cuesta la ISO 42001? :: Desde cero, {p:Implantación de ISO 42001} con hasta 5 usos de inteligencia artificial. Aparte van la auditoría interna y la entidad que certifica. Te conseguimos esos presupuestos antes de que decidas.
+Q: ¿Cuánto cuesta la ISO 42001? :: Desde cero, {p:Implantación de ISO 42001} con hasta 25 personas y 5 usos de inteligencia artificial. Aparte van la auditoría interna y la entidad que certifica. Te conseguimos esos presupuestos antes de que decidas.
+Q: ¿Quién lleva el proyecto? :: Un Lead Implementer certificado de nuestro equipo, con título en ISO 42001 y en ISO 27001. Si buscas las dos normas, tratas con la misma persona.
 Q: ¿Quién emite el certificado? :: Una entidad de certificación acreditada, distinta de quien te prepara. Es una norma reciente, así que comprobamos contigo qué entidades tienen la acreditación para certificarla.
-Q: ¿Puedo certificar las dos normas a la vez? :: Sí, comparten estructura. Se hace una sola gestión de riesgos y se coordinan las auditorías. Te damos un presupuesto conjunto.
+Q: ¿Puedo certificar las dos normas a la vez? :: Sí, comparten estructura. Se hace una sola gestión de riesgos y se coordinan las auditorías. La ISO 42001 se cobra entonces al precio de quien ya tiene la ISO 27001.
 R: iso-27001, inteligencia-artificial, formacion-phishing
