@@ -4,7 +4,7 @@ Web de MOGA Solutions. HTML, CSS y JavaScript sin dependencias.
 
 ## La web completa: `web/`
 
-48 páginas: 18 servicios, 11 zonas, 7 guías, precios, preguntas, contacto y textos legales. `web/` se genera, así que los cambios se hacen en `sitio/`:
+54 páginas: 24 servicios, 11 zonas, 7 guías, precios, preguntas, contacto y textos legales. `web/` se genera, así que los cambios se hacen en `sitio/`:
 
 ```sh
 python3 sitio/generar.py      # escribe web/
@@ -12,7 +12,8 @@ python3 sitio/generar.py      # escribe web/
 python3 sitio/generar.py --vista /tmp/vista && node sitio/imagenes.js /tmp/vista
 ```
 
-- `sitio/config.py`: dominio, correo, WhatsApp, teléfono, perfiles y precios. Lo vacío no se enseña.
+- `sitio/tarifa.txt`: **todos los precios**. Se cambia ahí y se genera de nuevo: la página de precios, los servicios, la portada, los packs, las preguntas y los datos para Google los leen de ese fichero. `sitio/estatico/js/tarifa.js` busca, suma, aplica el IVA y pasa lo elegido al formulario.
+- `sitio/config.py`: dominio, correo, WhatsApp, teléfono y perfiles. Lo vacío no se enseña.
 - `sitio/contenido/`: textos de servicios, zonas y guías.
 - `sitio/paginas.py` y `sitio/generar.py`: plantillas, datos estructurados, `sitemap.xml`, `robots.txt` y `llms.txt`.
 - `sitio/negocios.json` y `sitio/pantallas/_tablero.html`: los cuatro negocios inventados de la portada y el tablero que recorre la cámara (`js/portada.js`).

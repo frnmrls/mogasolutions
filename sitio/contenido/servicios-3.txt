@@ -68,7 +68,7 @@ Q: ¿Se inventa las respuestas? :: Cualquier modelo puede equivocarse. Lo reduci
 Q: ¿El cliente sabrá que habla con una máquina? :: Sí. El asistente se presenta como tal. Ocultarlo es mala idea y además la normativa europea va en esa dirección.
 Q: ¿Qué diferencia hay con un chatbot de botones? :: El de botones sigue un guion fijo y vale para cosas muy simples. El asistente entiende la pregunta aunque venga mal escrita y busca la respuesta en tu información.
 Q: ¿Mis datos se usan para entrenar modelos? :: Trabajamos con servicios profesionales cuyas condiciones permiten excluirlo, y te indicamos cuál usamos y dónde trata los datos.
-Q: ¿Cuánto cuesta al mes? :: Hay un coste de puesta en marcha y uno mensual que depende del número de conversaciones. Te damos una estimación con tu volumen y ponemos un tope de gasto.
+Q: ¿Cuánto cuesta? :: El asistente en la web, {p:Asistente en la web}. En WhatsApp, {p:Asistente en WhatsApp}, con el consumo aparte. Son precios sin IVA. Te damos una estimación con tu volumen y ponemos un tope de gasto.
 Q: ¿Funciona con mi WhatsApp actual? :: Puede usarse un número existente o uno nuevo. Depende de cómo lo tengas hoy, y lo miramos antes para que no pierdas conversaciones.
 R: centralitas-voz, automatizaciones, aplicaciones-moviles
 
@@ -119,10 +119,6 @@ I: Orden en documentos :: Carpetas compartidas, permisos y nombres que todo el m
 I: Traslado de datos :: De papel, hojas y programas antiguos al sitio definitivo.
 I: Formación :: Por puesto, con vuestros ejemplos y en vuestro sitio.
 I: Seguimiento :: A los tres meses volvemos a medir.
-V: Hasta dónde quieres llegar
-v: Diagnóstico :: Un informe claro que puedes ejecutar con nosotros o con quien quieras. :: 1 a 2 semanas
-v: Plan acompañado :: Diagnóstico y puesta en marcha de las primeras mejoras. :: 2 a 4 meses
-v: Responsable externo :: No tienes persona de informática y quieres a alguien que decida contigo cada mes. :: Mes a mes
 P: Mirar :: Una visita y conversaciones con quien hace el trabajo.
 P: Contar :: Cuántas horas se van en cada cosa. Con números es más fácil decidir.
 P: Cambiar una cosa :: La que más alivie. El equipo gana confianza.
@@ -138,11 +134,11 @@ Q: ¿Tendré que contratar a alguien? :: Normalmente no. Buscamos herramientas q
 Q: ¿Venís a la empresa? :: Sí. Vamos a los pueblos que están a unos veinte minutos de Seseña, desde Illescas hasta Aranjuez y Getafe.
 R: automatizaciones, crm-erp, servicio-tecnico
 
-# ciberseguridad | Ciberseguridad y pentesting | seguridad | informe
-T: Auditoría de seguridad y pentesting para empresas
-D: Auditorías de seguridad y pentesting de webs, aplicaciones, redes y nube para empresas. Informe con prioridades en lenguaje claro, corrección y nueva prueba.
+# ciberseguridad | Ciberseguridad | seguridad | informe
+T: Ciberseguridad para empresas: servicios y precios
+D: Seguridad para webs, correo, equipos, plantillas, aplicaciones y nube. {n:seguridad} servicios con precio y un chequeo externo gratis para empezar.
 H: Encontramos los fallos antes que quien los aprovecha
-L: Revisamos la seguridad de tu web, tus aplicaciones, tu red y tu nube, y te entregamos un informe que dice qué arreglar primero. Lo hace un ingeniero de seguridad con experiencia en banca y certificación AWS Security Specialty, y si quieres también lo corregimos.
+L: Protegemos tu web, tu correo, tu equipo, tus aplicaciones y tu nube. Puedes empezar por un chequeo externo gratis y seguir solo con lo que haga falta. Lo hace un ingeniero de seguridad con experiencia en banca y certificación AWS Security Specialty, y si quieres también lo corregimos.
 C: Buscamos los fallos antes que un atacante y te decimos cuál arreglar primero.
 I: Auditoría de web y aplicación :: Accesos, permisos, formularios, versiones, configuración y las diez categorías de riesgo de OWASP.
 I: Pentesting :: Intentamos entrar como lo haría un atacante, con tu autorización por escrito y límites acordados.
@@ -152,11 +148,6 @@ I: Correo y suplantación :: SPF, DKIM y DMARC, doble factor y reglas raras en l
 I: Red y equipos :: Wifi, accesos remotos, copias y equipos sin actualizar.
 I: Informe en dos partes :: Una página para quien decide y el detalle técnico para quien lo arregla.
 I: Nueva prueba :: Corregido el fallo, volvemos a comprobarlo.
-V: Qué revisión necesitas
-v: Chequeo inicial :: Una mirada rápida a lo que se ve desde fuera: web, correo y dominio. :: 2 a 3 días
-v: Auditoría :: Revisión ordenada de configuración, versiones, accesos y copias. :: 1 a 2 semanas
-v: Pentesting :: Ataque controlado para saber hasta dónde se podría llegar. :: 1 a 3 semanas
-v: Respuesta a un incidente :: Ya ha pasado algo. Contenemos, averiguamos y recuperamos. :: Prioridad máxima
 P: Alcance y permiso :: Qué se prueba, cuándo, con qué límites y a quién avisar. Firmado antes de empezar.
 P: Pruebas :: Manuales y con herramientas, avisando al momento si aparece algo crítico.
 P: Informe :: Ordenado por el daño que cada fallo haría a tu negocio.
@@ -175,11 +166,11 @@ Q: ¿Con qué frecuencia hay que hacerlo? :: Una revisión al año es un buen pu
 Q: ¿Qué hago si he sufrido un ataque? :: Desconecta de la red el equipo afectado sin apagarlo, cambia las claves desde otro equipo y no borres nada. Escríbenos. Si hay datos personales afectados puede haber un plazo de 72 horas para notificarlo a la Agencia Española de Protección de Datos, y tu asesor debe saberlo ya. INCIBE atiende dudas gratis en el 017.
 Q: ¿Guardáis la información que encontráis? :: Solo lo necesario para el informe, cifrado, y se borra en el plazo que acordemos. Firmamos confidencialidad.
 Q: ¿Quién hace las pruebas? :: Un ingeniero de seguridad en la nube con experiencia en el sector bancario desde 2021. Puedes leer más en la página «Quiénes somos».
-R: mantenimiento-web, servicio-tecnico, software-a-medida
+R: mantenimiento-web, servicio-tecnico, dominios-correo-hosting
 
 # servicio-tecnico | Servicio técnico informático | seguridad | soporte
 T: Servicio técnico informático para empresas en Seseña
-D: Soporte informático para negocios de Seseña y alrededores: equipos, redes, wifi, correo, copias y seguridad. En remoto o en tu local, por horas o con cuota.
+D: Soporte informático para negocios de Seseña y alrededores: equipos, redes, wifi, correo, copias y seguridad. En remoto o en tu local, por horas.
 H: Alguien a quien llamar cuando la informática se planta
 L: Damos soporte informático a negocios de Seseña, La Sagra y el sur de Madrid: equipos, redes, wifi, impresoras, correo y copias. En remoto lo resolvemos casi todo; cuando no, vamos.
 C: Escribes, te contesta una persona y lo arregla. Equipos, redes, correo y copias.
@@ -191,10 +182,6 @@ I: Copias de seguridad :: Automáticas, en dos sitios y con prueba de recuperaci
 I: Correo y cuentas :: Altas, bajas, contraseñas, doble factor y buzones que no reciben.
 I: Altas y bajas de personal :: El primer día todo listo, y el último día los accesos cerrados.
 I: Protección :: Antivirus gestionado, actualizaciones y permisos adecuados.
-V: Cómo contratarlo
-v: Por horas :: Algo puntual. Te decimos cuánto tiempo calculamos antes de empezar. :: Cuando lo necesites
-v: Bono de horas :: Lo usas cuando te hace falta y ves lo que queda. :: Sin cuota
-v: Cuota mensual :: Revisamos equipos, copias y seguridad cada mes, y tienes respuesta preferente. :: Mes a mes
 P: Nos cuentas :: Por mensaje o teléfono, con una foto del error si la tienes.
 P: Diagnóstico :: Te decimos qué parece, cuánto puede costar y si merece la pena.
 P: Arreglo :: En remoto o en tu local.
@@ -207,6 +194,6 @@ Q: ¿Atendéis a particulares? :: Estamos centrados en negocios y autónomos. Si
 Q: ¿Hasta dónde os desplazáis? :: A unos veinte minutos de Seseña: Borox, Esquivias, Yeles, Illescas, Valdemoro, Ciempozuelos, Aranjuez, Pinto, Parla y Getafe. Más lejos, lo hablamos.
 Q: ¿Es seguro que os conectéis a mi equipo? :: La conexión la autorizas tú cada vez y ves la pantalla en todo momento. Al terminar se cierra.
 Q: ¿Reparáis móviles? :: Configuramos correo, copias y seguridad en los móviles de trabajo. Cambiar una pantalla rota es cosa de un taller de móviles.
-Q: ¿Tenéis horario de urgencias? :: Con cuota mensual acordamos por escrito el horario y el tiempo de respuesta. Sin cuota atendemos según disponibilidad.
+Q: ¿Tenéis horario de urgencias? :: No garantizamos urgencias. Atendemos en horario de trabajo y te decimos cuándo podemos ponernos antes de que decidas.
 Q: ¿Podéis llevar toda la informática de mi empresa? :: Sí. A muchas empresas pequeñas les basta con alguien que conozca su sistema y responda.
 R: ciberseguridad, dominios-correo-hosting, transformacion-digital

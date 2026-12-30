@@ -13,6 +13,4 @@ FICHA_GOOGLE = ''   # enlace a la ficha de Google, cuando exista
 # Titular para el aviso legal y la privacidad
 TITULAR = {'nombre': 'Francisco Morales Galindo', 'nif': '', 'direccion': ''}
 
-# Precios visibles. Con None no se enseña nada; con un texto aparece en la página
-# del servicio y en la de precios. Ejemplo: 'Desde 500 € + IVA'
-PRECIOS = {}
+# Los precios están en tarifa.txt

@@ -96,7 +96,7 @@ E: El estado de los datos que ya tenéis
 E: Lo que debe pasar cuando algo falla: sin cobertura, duplicados, cambios a la vez
 N: Existe un programa que hace el ochenta por ciento de lo que necesitas por una cuota razonable. Úsalo, y si acaso te conectamos el resto.
 N: Todavía no tenéis claro el proceso. Un programa no ordena un desorden, solo lo hace más rápido.
-Q: ¿Cuánto cuesta un software a medida? :: Una herramienta para una tarea concreta es un proyecto pequeño; un sistema para toda la empresa, no. Por eso lo partimos en fases con precio cerrado cada una, y puedes parar al final de cualquiera con algo que funciona.
+Q: ¿Cuánto cuesta un software a medida? :: Una herramienta para resolver un proceso, {p:Software a medida} sin IVA. Una herramienta para una tarea concreta es un proyecto pequeño; un sistema para toda la empresa, no. Por eso lo partimos en fases con precio cerrado cada una, y puedes parar al final de cualquiera con algo que funciona.
 Q: ¿De quién es el código? :: Tuyo, una vez pagado. Te lo entregamos en un repositorio con su documentación.
 Q: ¿Y si dejáis de estar disponibles? :: Usamos tecnologías comunes y dejamos todo documentado para que otro profesional pueda seguir. Es una pregunta que deberías hacer a cualquier proveedor.
 Q: ¿Tenemos que dejar de usar Excel? :: No de golpe. Muchas veces lo primero es que Excel siga ahí y el programa recoja lo importante. Cuando el equipo se fía, se deja solo.
@@ -166,7 +166,7 @@ E: Si funciona sin conexión
 E: El panel de gestión y las conexiones con otros programas
 E: Pagos dentro de la app, mapas, mensajería
 N: Quieres una app porque la tiene la competencia. Si tus clientes la abrirían dos veces al año, es mejor una buena web.
-Q: ¿Cuánto cuesta hacer una app? :: Más que una web, porque hay que diseñar, programar, probar en muchos móviles y mantenerla. Una versión pequeña con lo esencial permite empezar con una inversión controlada y ampliar cuando la gente la use.
+Q: ¿Cuánto cuesta hacer una app? :: Una aplicación sencilla para Android e iPhone, {p:Aplicación móvil} sin IVA. Es más que una web porque hay que diseñar, programar, probar en muchos móviles y mantenerla. Una versión pequeña con lo esencial permite empezar con una inversión controlada y ampliar cuando la gente la use.
 Q: ¿Qué cobran Apple y Google? :: Apple cobra una cuota anual de 99 dólares por la cuenta de desarrollador y Google un pago único de 25. Si vendes contenido digital dentro de la app, además se quedan una comisión.
 Q: ¿La app será mía? :: Sí. Las cuentas de las tiendas se crean a tu nombre y el código es tuyo cuando está pagado.
 Q: ¿Cuánto tarda en publicarse? :: La revisión de las tiendas suele resolverse en pocos días, aunque pueden pedir cambios. Lo contamos en el calendario.

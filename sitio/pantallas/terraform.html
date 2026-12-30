@@ -1,0 +1,8 @@
+<div class="win osc"><div class="barra"><i></i><i></i><i></i><span>almacen.tf</span></div><div class="cuerpo"><div class="tfm"><strong>Copias de clientes, abiertas a internet</strong><pre><span>resource "aws_s3_bucket_public_access_block" "copias" {</span>
+<span class="t-x" style="--e:.2">-  block_public_acls       = false</span>
+<span class="t-x" style="--e:.28">-  restrict_public_buckets = false</span>
+<span class="t-v" style="--e:.44">+  block_public_acls       = true</span>
+<span class="t-v" style="--e:.52">+  block_public_policy     = true</span>
+<span class="t-v" style="--e:.6">+  ignore_public_acls      = true</span>
+<span class="t-v" style="--e:.68">+  restrict_public_buckets = true</span>
+<span>}</span></pre><p class="t-f" style="--e:.84"><b>Cerrado</b> 1 cambio revisado y aplicado</p></div></div></div>

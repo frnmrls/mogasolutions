@@ -13,8 +13,8 @@ I: Formularios que llegan :: Probamos cada envío, filtramos el correo basura y 
 I: Seguridad de serie :: Certificado, cabeceras de seguridad, copias y accesos con doble factor. Lo revisa un ingeniero de seguridad.
 I: Textos legales y cookies :: Dejamos montadas las páginas de aviso legal, privacidad y cookies. El contenido jurídico lo valida tu asesor si tu actividad lo necesita.
 V: Qué tipo de web te hace falta
-v: Landing page :: Una sola página con un objetivo: que reserven, llamen o compren. Va bien para campañas, lanzamientos, eventos y negocios con un único servicio. :: 1 a 2 semanas
-v: Web de empresa :: Inicio, una página por servicio, quiénes sois y contacto. Es la que mejor funciona en Google, porque cada servicio compite por su propia búsqueda. :: 3 a 5 semanas
+v: Landing page :: Una sola página con un objetivo: que reserven, llamen o compren. Va bien para campañas, lanzamientos, eventos y negocios con un único servicio. :: 7 días
+v: Web de empresa :: Inicio, una página por servicio, quiénes sois y contacto. Es la que mejor funciona en Google, porque cada servicio compite por su propia búsqueda. :: 15 días
 v: Rediseño :: Ya tienes web y se ha quedado vieja. Conservamos lo que Google valora, redirigimos las direcciones antiguas y cambiamos lo demás. :: 3 a 5 semanas
 v: Web con funciones :: Reservas, zona de clientes, varios idiomas, buscador de productos o calculadora de precios. :: Desde 5 semanas
 P: Te escuchamos :: Media hora para saber qué vendes, a quién y qué preguntan tus clientes antes de decidirse.
@@ -28,11 +28,11 @@ E: Las funciones: reservas, pagos, zona privada, idiomas
 E: Las conexiones con otros programas que ya uses
 N: Necesitas estar en internet mañana y con el menor gasto posible. Una ficha de Google bien rellena te sirve mientras tanto, y podemos empezar por ahí.
 N: Solo quieres vender productos. En ese caso lo tuyo es una tienda online.
-Q: ¿Cuánto cuesta una página web? :: Depende de cuántas páginas distintas lleve, de quién ponga textos y fotos y de si necesita funciones como reservas o pagos. Tras la primera conversación te damos un precio cerrado y por escrito, con lo que entra y lo que no.
+Q: ¿Cuánto cuesta una página web? :: Una web de una página cuesta {p:Web de una página} y una de hasta 5 páginas, {p:Web de hasta 5 páginas}, sin IVA. También puedes pagarlas en cuotas de {p:Web de una página en cuota} o {p:Web de hasta 5 páginas en cuota}, y tras 12 cuotas son tuyas. Si necesitas reservas, idiomas o pagos, se suma aparte. Tras la primera conversación te damos un precio cerrado y por escrito, con lo que entra y lo que no.
 Q: ¿Qué diferencia hay entre una landing y una web completa? :: La landing es una sola página pensada para una acción concreta, como reservar una clase. La web completa reparte cada servicio en su propia página, y por eso puede aparecer en muchas más búsquedas. Si empiezas con una landing, se puede ampliar después sin tirar nada.
 Q: Ya tengo web. ¿Hay que hacerla de cero? :: No siempre. Primero la revisamos: si la base es buena, sale mejor arreglarla. Si es lenta, insegura o no se puede tocar sin romperla, te diremos que compensa rehacerla y por qué.
 Q: ¿Puedo cambiar yo los textos y las fotos? :: Sí, si lo quieres. Te dejamos un panel sencillo para las partes que cambian a menudo, como precios, horarios, trabajos o noticias. Si prefieres no tocar nada, nos escribes y lo hacemos nosotros.
-Q: ¿Cuánto se tarda? :: Una landing suele estar en una o dos semanas y una web de empresa entre tres y cinco. Lo que más alarga un proyecto es la espera de fotos y textos, por eso los pedimos al principio.
+Q: ¿Cuánto se tarda? :: Una página está en 7 días y una web de hasta 5 páginas en 15, contados desde que tenemos los textos y las fotos. Las tiendas y las webs con funciones llevan más. Lo que más alarga un proyecto es la espera de fotos y textos, por eso los pedimos al principio.
 Q: ¿Es mía la web? :: Sí. El dominio se registra a tu nombre y, cuando el proyecto está pagado, el código es tuyo. Si un día quieres irte con otro profesional, te lo llevas todo.
 Q: ¿Hacéis webs con plantilla? :: Trabajamos a medida o con WordPress. Si tu presupuesto pide partir de una base ya hecha, te lo proponemos con sus límites por delante, y no te cobramos como diseño propio algo que no lo es.
 R: seo, mantenimiento-web, google-maps
@@ -90,9 +90,9 @@ I: Limpieza tras un ataque :: Sacamos el código malicioso, cerramos la puerta p
 I: Traslados :: Cambiamos la web de alojamiento o de dominio sin cortes ni pérdida de posiciones.
 I: Formación :: Una sesión grabada con tu propia web para que recuerdes cómo se hace cada cosa.
 V: Qué hacemos con WordPress
-v: Web nueva :: Quieres publicar a menudo y tocar la web tú mismo sin depender de nadie. :: 3 a 5 semanas
+v: Web nueva :: Quieres publicar a menudo y tocar la web tú mismo sin depender de nadie. :: 15 días
 v: Puesta a punto :: Va lenta, sale un error o nadie la ha actualizado en dos años. :: 3 a 7 días
-v: Rescate :: Redirige a páginas raras, Google avisa de peligro o no puedes entrar. :: Empezamos el mismo día si hay hueco
+v: Rescate :: Redirige a páginas raras, Google avisa de peligro o no puedes entrar. :: Según el daño
 v: Rediseño :: La base sirve y solo quieres otra imagen. :: 2 a 4 semanas
 P: Copia de todo :: Antes de tocar nada guardamos una copia completa fuera de tu alojamiento.
 P: Revisión :: Miramos versiones, plugins, usuarios, velocidad y restos de código sospechoso.
@@ -126,10 +126,6 @@ I: Revisión de seguridad :: Usuarios, versiones y archivos modificados. Lo que 
 I: Control de velocidad :: Seguimos los tiempos de carga y avisamos si algo nuevo la está frenando.
 I: Dominio y certificado :: Controlamos las fechas para que no caduquen. El dominio sigue a tu nombre.
 I: Informe mensual :: Una página, sin gráficos de relleno: qué se ha hecho, qué ha pasado y qué recomendamos.
-V: Planes según lo que dependa de tu web
-v: Tranquilidad :: Web de presentación que cambia poco. Actualizaciones, copias, vigilancia y pequeños cambios. :: Revisión mensual
-v: Activa :: Publicas, cambias precios o haces campañas. Más tiempo de cambios y respuesta más rápida. :: Revisión semanal
-v: Tienda :: Vendes por internet. Vigilancia de pedidos y pagos, y actualizaciones fuera de tus horas de venta. :: Revisión semanal
 P: Revisión de entrada :: Miramos en qué estado está la web y arreglamos lo urgente antes de empezar.
 P: Puesta en orden :: Copias, accesos, vigilancia y lista de lo que hay instalado.
 P: Rutina :: Actualizaciones y revisiones en las fechas acordadas.

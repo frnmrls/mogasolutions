@@ -31,9 +31,51 @@ COLOR = {f: c for f, _, c in FAMILIAS}
 CLASE_MOCK = {'web': 'm-web', 'tienda': 'm-tienda'}
 
 
+# ---------- Tarifa ----------
+def ancla_de(t):
+    t = unicodedata.normalize('NFD', t.lower()).encode('ascii', 'ignore').decode()
+    return re.sub(r'[^a-z0-9]+', '-', t).strip('-')
+
+
+GRUPOS, TARIFA = {}, {}
+IMPORTE = re.compile(r'(\d[\d.]*) €')
+for l in (AQUI / 'tarifa.txt').read_text().split('\n## ')[1:]:
+    cab, *filas = l.strip().split('\n')
+    gid, gnom = [x.strip() for x in cab.split('|')]
+    GRUPOS[gid] = dict(id=gid, nombre=gnom, filas=[])
+    for f in filas:
+        n, inc, precio, tipo, slugs, *lleva = [x.strip() for x in f.split('|')]
+        assert tipo in ('desde', 'cerrado') and n not in TARIFA, f
+        uno_, mes = 0, 0
+        for m in IMPORTE.finditer(precio):
+            v, resto = int(m[1].replace('.', '')), precio[m.end():]
+            if resto.startswith('/mes'): mes += v
+            elif not resto.startswith('/hora'): uno_ += v * (4 if resto.startswith('/equipo') else 1)
+        TARIFA[n] = dict(id=ancla_de(n), n=n, inc=inc, precio=precio, desde=tipo == 'desde', slugs=[x.strip() for x in slugs.split(',')], lleva=lleva[0] if lleva else '', uno=uno_, mes=mes, g=gid)
+        GRUPOS[gid]['filas'].append(TARIFA[n])
+for i in TARIFA.values():
+    suma = 0
+    for x in i['lleva'].split(' + ') if i['lleva'] else []:
+        k, _, n = x.rpartition(' x ')
+        suma += int(k or 1) * (TARIFA[n]['uno'] + TARIFA[n]['mes'])
+    i['suelto'] = suma
+PACKS = GRUPOS.pop('packs')['filas']
+SEG = [g for g in GRUPOS if g.startswith('seg-')]
+CUANTOS = {'seguridad': sum(len(GRUPOS[g]['filas']) for g in SEG), 'todo': sum(len(g['filas']) for g in GRUPOS.values())}
+
+
+def con_precios(t):
+    """Cambia {p:Servicio} por su precio y {n:todo} por el número de servicios."""
+    def pon(m):
+        i = TARIFA[m[1]]
+        x = ('desde ' if i['desde'] else '') + i['precio']
+        return x[0].upper() + x[1:] if re.search(r'(^|[.?:] )$', t[:m.start()]) else x
+    return re.sub(r'\{n:(\w+)\}', lambda m: str(CUANTOS[m[1]]), re.sub(r'\{p:([^}]+)\}', pon, t))
+
+
 # ---------- Contenido ----------
 def bloques(fichero):
-    for trozo in re.split(r'^# ', (AQUI / 'contenido' / fichero).read_text(), flags=re.M)[1:]:
+    for trozo in re.split(r'^# ', con_precios((AQUI / 'contenido' / fichero).read_text()), flags=re.M)[1:]:
         cab, _, cuerpo = trozo.partition('\n')
         yield [x.strip() for x in cab.split('|')], cuerpo.strip().split('\n')
 
@@ -50,10 +92,11 @@ def uno(d, k): return d[k][0][0]
 
 
 SERVICIOS = {}
-for f in ('servicios-1.txt', 'servicios-2.txt', 'servicios-3.txt'):
+for f in ('servicios-1.txt', 'servicios-2.txt', 'servicios-3.txt', 'servicios-4.txt'):
     for (slug, nombre, fam, mock), l in bloques(f):
         d = campos(l)
         SERVICIOS[slug] = dict(slug=slug, nombre=nombre, fam=fam, mock=mock, d=d, corto=uno(d, 'C'))
+SERVICIOS['servicio-tecnico'] = SERVICIOS.pop('servicio-tecnico')  # al final de su grupo
 DE = {f: [s for s in SERVICIOS.values() if s['fam'] == f] for f, _, _ in FAMILIAS}
 
 ZONAS = {}
@@ -174,7 +217,8 @@ def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, inde
 <div class="p-zonas"><b>Zonas</b><div class="dos-c">{''.join(f'<a href="{p.a("zonas/" + z["slug"] + "/")}">{z["nombre"]}</a>' for z in ZONAS.values())}<a href="{p.a('zonas/')}">Ver el mapa</a></div></div>
 <div><b>MOGA</b><a href="{p.a('quienes-somos/')}">Quiénes somos</a><a href="{p.a('como-trabajamos/')}">Cómo trabajamos</a><a href="{p.a('precios/')}">Precios</a><a href="{p.a('preguntas/')}">Preguntas frecuentes</a><a href="{p.a('guias/')}">Guías</a><a href="{p.a('contacto/')}">Contacto</a></div></div>
 <div class="legal"><span>© {date.today().year} MOGA Solutions</span><a href="{p.a('aviso-legal/')}">Aviso legal</a><a href="{p.a('privacidad/')}">Privacidad</a><a href="{p.a('cookies/')}">Cookies</a></div></footer>
-<script src="{p.r('js/web.js')}" defer></script>
+{BARRA(p) if 'data-t="' in cuerpo else ''}<script src="{p.r('js/web.js')}" defer></script>
+{f'<script src="{p.r("js/tarifa.js")}" defer></script>' if 'data-t="' in cuerpo or 'id="tarifa"' in cuerpo else ''}
 {f'<script src="{p.r("js/portada.js")}" defer></script>' if 'class="viaje"' in cuerpo else ''}
 </body>
 </html>
@@ -211,14 +255,18 @@ def final(p, h, texto, ancla='', foto=None):
     return f'''<section class="final t-{f.split('-')[0]}"><img src="{p.r(ancha(f))}" width="1600" height="1000" alt="" loading="lazy" decoding="async"><div><h2>{esc(h)}</h2><p>{esc(texto)}</p><a class="boton" href="{p.a('contacto/', ancla)}">Contar mi caso</a></div></section>'''
 
 
+AFINA = [r['slug'] for r in DE['seguridad'] if r['slug'] not in ('ciberseguridad', 'servicio-tecnico')]  # salen al marcar Ciberseguridad
+
+
 def formulario(p):
     """Dos pasos. Con WEB3FORMS vacío no se envía nada: enseña el mensaje para copiarlo."""
-    ops = ''.join(f'<label><input type="checkbox" name="servicio" data-s="{s["slug"]}" value="{esc(s["nombre"])}"><span>{esc(s["nombre"])}</span></label>' for s in SERVICIOS.values())
+    ops = ''.join(f'<label{" class=afina" if s["slug"] in AFINA else ""}><input type="checkbox" name="servicio" data-s="{s["slug"]}" value="{esc(s["nombre"])}"><span>{esc(s["nombre"])}</span></label>' for s in SERVICIOS.values())
     envio = f' action="https://api.web3forms.com/submit" method="post"' if C.WEB3FORMS else ''
     clave = f'<input type="hidden" name="access_key" value="{esc(C.WEB3FORMS)}"><input type="hidden" name="subject" value="Consulta desde la web de MOGA"><input type="hidden" name="from_name" value="Web de MOGA Solutions">' if C.WEB3FORMS else ''
     wa = f'<a class="enlace" href="https://wa.me/{C.WHATSAPP}">Prefiero WhatsApp</a>' if C.WHATSAPP else ''
     return f'''<form id="formulario" novalidate{envio}>{clave}<label class="trampa" aria-hidden="true">No rellenes esto<input type="checkbox" name="botcheck" tabindex="-1"></label>
 <ol class="marcha" aria-hidden="true"><li class="on">Qué necesitas</li><li>Cómo te contestamos</li></ol>
+<div class="tf-pide" hidden></div>
 <div class="paso" data-paso="1" role="group" aria-labelledby="t-p1"><h2 id="t-p1" tabindex="-1">¿En qué te ayudamos?</h2><fieldset><legend>Marca lo que quieras, o nada si no lo tienes claro.</legend><div class="opciones">{ops}</div></fieldset>
 <div class="campos"><label for="mensaje">Cuéntanos qué pasa<textarea id="mensaje" name="message" rows="5" placeholder="Tengo una tienda en Valdemoro y vendo por Instagram, pero se me pierden pedidos." aria-describedby="e-mensaje"></textarea></label><p class="error" id="e-mensaje"></p></div>
 <div class="envio solo-js"><button class="boton" type="button" id="seguir">Seguir</button><span>Paso 1 de 2</span></div></div>
@@ -242,7 +290,7 @@ def vias(p, h='h3'):
     return '<div class="vias">' + linea('A-4', [('getafe', 'Industria y tecnología'), ('parla', 'Comercio de barrio'), ('pinto', 'Empresas de servicio'), ('valdemoro', 'Clínicas y academias'), ('ciempozuelos', 'Comercio y huerta'), ('sesena', 'Estamos aquí'), ('aranjuez', 'Hostelería y turismo')]) + linea('CM-4010', [('sesena', 'Estamos aquí'), ('borox', 'Comercio y casas rurales'), ('esquivias', 'Oficios y autónomos'), ('yeles', 'Vecinos recién llegados'), ('illescas', 'Industria y logística')], ' cm') + '</div>'
 
 
-exec((AQUI / 'paginas.py').read_text())
+exec(con_precios((AQUI / 'paginas.py').read_text()))
 
 # ---------- Ficheros comunes ----------
 E = AQUI / 'estatico'
@@ -250,7 +298,7 @@ for sub in ('js', 'fonts', 'img', 'og'):
     if (E / sub).exists(): shutil.copytree(E / sub, SALIDA / sub, dirs_exist_ok=True)
 for f in E.glob('*.*'): shutil.copy(f, SALIDA / f.name)
 (SALIDA / 'css').mkdir(parents=True, exist_ok=True)
-css = (E / 'css/estilos.css').read_text() + (E / 'css/pantallas.css').read_text() + (E / 'css/portada.css').read_text()
+css = (E / 'css/estilos.css').read_text() + (E / 'css/pantallas.css').read_text() + (E / 'css/portada.css').read_text() + (E / 'css/tarifa.css').read_text()
 (SALIDA / 'css/web.css').write_text(css)
 
 if not VISTA:
