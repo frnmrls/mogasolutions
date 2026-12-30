@@ -7,7 +7,7 @@ GENERALES = {
         ('¿La primera reunión se paga?', 'No. Sirve para saber si podemos ayudarte y si encajamos. Puede ser en tu negocio, por teléfono o por videollamada.'),
         ('No sé qué necesito. ¿Os puedo escribir igual?', 'Sí, es lo más habitual. Cuéntanos qué te está dando problemas y nosotros le ponemos nombre.'),
         ('¿Trabajáis con autónomos y negocios pequeños?', 'Sí. Hay proyectos de una página y proyectos de meses. Lo importante es que te compense.'),
-        ('¿Trabajáis fuera de Seseña?', 'En persona nos movemos por La Sagra, Aranjuez, Toledo y el sur de Madrid. A distancia trabajamos con toda España.'),
+        ('¿Trabajáis fuera de Seseña?', 'En persona vamos a los pueblos que tenemos a unos veinte minutos: Borox, Esquivias, Yeles, Illescas, Valdemoro, Ciempozuelos, Aranjuez, Pinto y Getafe. A distancia trabajamos con toda España.'),
     ],
     'Precio y pagos': [
         ('¿Cómo ponéis el precio?', 'Calculamos las horas de cada parte y te damos un precio cerrado y por escrito. Si algo no se puede cerrar todavía, lo separamos en una fase aparte en vez de inflar el total.'),
@@ -213,12 +213,12 @@ escribe('precios/', 'Precios de páginas web, software y seguridad', 'Cómo calc
 # ---------- Zonas ----------
 def zonas(p):
     m, _ = migas(p, [('Inicio', ''), ('Zonas', 'zonas/')])
-    return f'''<section class="p-hero blush">{m}<h1>Cerca, para poder ir a verlo</h1><p class="lead">Estamos en Seseña. En estos municipios podemos reunirnos en tu negocio, ver el problema delante y volver si hace falta. Elige el tuyo y te contamos qué hacemos allí.</p>{vias(p)}<p class="nota-ej" style="margin-top:44px">Esquema por carreteras, no está a escala. También vamos a Borox, Yeles, Numancia de la Sagra, San Martín de la Vega, Ocaña y otros pueblos cercanos.</p></section>
+    return f'''<section class="p-hero blush">{m}<h1>Cerca, para poder ir a verlo</h1><p class="lead">Estamos en Seseña. En estos municipios podemos reunirnos en tu negocio, ver el problema delante y volver si hace falta. Elige el tuyo y te contamos qué hacemos allí.</p>{vias(p)}<p class="nota-ej" style="margin-top:44px">Esquema por carreteras, no está a escala. Si tu pueblo no sale y está a unos veinte minutos de Seseña, también vamos.</p></section>
 <section class="dos blanco"><h2>Qué ganas con alguien de la zona</h2>{dl([('Vemos el problema delante', 'Cómo entra un pedido en el almacén o por qué no llega la wifi al fondo no se entiende en una videollamada.'), ('Conocemos a tu clientela', 'Sabemos que en Seseña se dice «El Quiñón» y que a mucha gente le pilla mejor Valdemoro que Toledo. Eso acaba en la web y Google lo agradece.'), ('Respuesta presencial', 'Para equipos, redes y arranques difíciles, vamos.'), ('Y si estás lejos', 'Trabajamos igual por videollamada. La mayor parte de una web o un programa se hace a distancia.')])}</section>
 {final(p, '¿Quedamos en tu negocio?', 'Dinos en qué pueblo estás y qué necesitas.')}'''
 
 
-escribe('zonas/', 'Diseño web en La Sagra y el sur de Madrid', 'Trabajamos en persona en Seseña, Illescas, Esquivias, Valdemoro, Ciempozuelos, Aranjuez, Pinto, Parla, Getafe y Toledo. Elige tu municipio.', zonas, [migas(Pag('zonas/'), [('Inicio', ''), ('Zonas', 'zonas/')])[1]])
+escribe('zonas/', 'Diseño web en La Sagra y el sur de Madrid', 'Trabajamos en persona en Seseña, Borox, Esquivias, Yeles, Illescas, Valdemoro, Ciempozuelos, Aranjuez, Pinto y Getafe. Elige tu municipio.', zonas, [migas(Pag('zonas/'), [('Inicio', ''), ('Zonas', 'zonas/')])[1]])
 
 for z in ZONAS.values():
     d, ruta = z['d'], f'zonas/{z["slug"]}/'

@@ -135,7 +135,7 @@ Q: ¿Qué es la transformación digital en una empresa pequeña? :: Dejar de esc
 Q: ¿Hay ayudas para digitalizar? :: Las convocatorias cambian cada año y dependen de tu tamaño y tu comunidad. Miramos cuáles están abiertas en el momento y te decimos si encajas, aunque no planteamos un proyecto que solo tenga sentido con subvención.
 Q: Mi equipo es reacio a los cambios. :: Suele tener motivos. Empezamos por algo que les quite trabajo a ellos, no a la dirección, y lo decidimos con ellos delante.
 Q: ¿Tendré que contratar a alguien? :: Normalmente no. Buscamos herramientas que pueda llevar el equipo que ya tienes, con nuestro apoyo si lo quieres.
-Q: ¿Venís a la empresa? :: Sí. Desde Seseña nos movemos por La Sagra, Aranjuez, Toledo y el sur de Madrid.
+Q: ¿Venís a la empresa? :: Sí. Vamos a los pueblos que están a unos veinte minutos de Seseña, desde Illescas hasta Aranjuez y Getafe.
 R: automatizaciones, crm-erp, servicio-tecnico
 
 # ciberseguridad | Ciberseguridad y pentesting | seguridad | informe
@@ -204,7 +204,7 @@ E: Cuántos equipos y personas sois
 E: Las piezas o licencias, que van aparte y con tu visto bueno
 N: El ordenador tiene diez años y la reparación cuesta la mitad que uno nuevo. Te diremos que no lo arregles.
 Q: ¿Atendéis a particulares? :: Estamos centrados en negocios y autónomos. Si eres de Seseña y tienes un problema concreto, pregunta y te decimos si podemos ayudarte.
-Q: ¿Hasta dónde os desplazáis? :: Seseña, Esquivias, Illescas, Valdemoro, Ciempozuelos, Aranjuez, Pinto, Parla y alrededores. Más lejos, lo hablamos.
+Q: ¿Hasta dónde os desplazáis? :: A unos veinte minutos de Seseña: Borox, Esquivias, Yeles, Illescas, Valdemoro, Ciempozuelos, Aranjuez, Pinto y Getafe. Más lejos, lo hablamos.
 Q: ¿Es seguro que os conectéis a mi equipo? :: La conexión la autorizas tú cada vez y ves la pantalla en todo momento. Al terminar se cierra.
 Q: ¿Reparáis móviles? :: Configuramos correo, copias y seguridad en los móviles de trabajo. Cambiar una pantalla rota es cosa de un taller de móviles.
 Q: ¿Tenéis horario de urgencias? :: Con cuota mensual acordamos por escrito el horario y el tiempo de respuesta. Sin cuota atendemos según disponibilidad.

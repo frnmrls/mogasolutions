@@ -171,7 +171,7 @@ def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, inde
 <footer><div class="gigante" aria-hidden="true">MOGA</div>
 <div class="pie"><div><b>MOGA Solutions</b><p>Webs, programas y seguridad para negocios. Desde Seseña, para La Sagra, el sur de Madrid y toda España.</p>{contacto}</div>
 <div><b>Servicios</b>{''.join(f'<a href="{p.a("servicios/", f)}">{n}</a>' for f, n, _ in FAMILIAS)}</div>
-<div><b>Zonas</b>{''.join(f'<a href="{p.a("zonas/" + z + "/")}">{ZONAS[z]["nombre"]}</a>' for z in ('sesena', 'illescas', 'valdemoro', 'aranjuez'))}<a href="{p.a('zonas/')}">Todas las zonas</a></div>
+<div><b>Zonas</b>{''.join(f'<a href="{p.a("zonas/" + z + "/")}">{ZONAS[z]["nombre"]}</a>' for z in ('sesena', 'borox', 'esquivias', 'valdemoro', 'aranjuez'))}<a href="{p.a('zonas/')}">Todas las zonas</a></div>
 <div><b>MOGA</b><a href="{p.a('quienes-somos/')}">Quiénes somos</a><a href="{p.a('como-trabajamos/')}">Cómo trabajamos</a><a href="{p.a('precios/')}">Precios</a><a href="{p.a('preguntas/')}">Preguntas frecuentes</a><a href="{p.a('guias/')}">Guías</a><a href="{p.a('contacto/')}">Contacto</a></div></div>
 <div class="legal"><span>© {date.today().year} MOGA Solutions</span><a href="{p.a('aviso-legal/')}">Aviso legal</a><a href="{p.a('privacidad/')}">Privacidad</a><a href="{p.a('cookies/')}">Cookies</a></div></footer>
 <script src="{p.r('js/web.js')}" defer></script>
@@ -194,9 +194,9 @@ FOTO_ZONA = {
     'ciempozuelos': ('tienda-c', 'cerámica ciempozuelos', 'Casa Tinaja', 'Tienda y taller de cerámica'),
     'aranjuez': ('cafeteria-a', 'desayunar en aranjuez', 'Café Lucera', 'Cafetería con terraza'),
     'pinto': ('taller-c', 'cambiar neumáticos pinto', 'Taller Vega', 'Taller mecánico'),
-    'parla': ('cafeteria-b', 'merendar en parla', 'Café Lucera', 'Cafetería de barrio'),
     'getafe': ('taller-b', 'taller mecánico getafe', 'Taller Vega', 'Taller mecánico'),
-    'toledo': ('tienda-b', 'cerámica artesanal toledo', 'Casa Tinaja', 'Taller y tienda de cerámica'),
+    'borox': ('tienda-b', 'cerámica hecha a mano borox', 'Casa Tinaja', 'Taller y tienda de cerámica'),
+    'yeles': ('cafeteria-b', 'merendar en yeles', 'Café Lucera', 'Cafetería de barrio'),
 }
 CIERRES = ['cafeteria-c', 'tienda-b', 'taller-b', 'reformas-b', 'cafeteria-b', 'tienda-c', 'taller-c', 'reformas-c']
 CIERRE = {'webs': 'tienda-b', 'google': 'cafeteria-c', 'software': 'taller-b', 'automatizar': 'cafeteria-b', 'seguridad': 'taller-c'}
@@ -234,7 +234,7 @@ def vias(p, h='h3'):
     def linea(nombre, paradas, cl=''):
         li = ''.join(f'<a href="{p.a("zonas/" + z + "/")}"{" class=casa" if z == "sesena" else ""}>{ZONAS[z]["nombre"]}<small>{t}</small></a>' for z, t in paradas)
         return f'<div class="via{cl}" style="--k:{len(paradas)}"><b>{nombre}</b>{li}</div>'
-    return '<div class="vias">' + linea('A-4', [('pinto', 'Empresas de servicio'), ('valdemoro', 'Clínicas y academias'), ('ciempozuelos', 'Comercio y huerta'), ('sesena', 'Estamos aquí'), ('aranjuez', 'Hostelería y turismo')]) + linea('A-42', [('getafe', 'Industria y tecnología'), ('parla', 'Comercio de barrio'), ('illescas', 'Industria y logística'), ('toledo', 'Artesanía y turismo')]) + linea('CM-4010', [('sesena', 'Estamos aquí'), ('esquivias', 'Oficios y autónomos')], ' corta') + '</div>'
+    return '<div class="vias">' + linea('A-4', [('getafe', 'Industria y tecnología'), ('pinto', 'Empresas de servicio'), ('valdemoro', 'Clínicas y academias'), ('ciempozuelos', 'Comercio y huerta'), ('sesena', 'Estamos aquí'), ('aranjuez', 'Hostelería y turismo')]) + linea('CM-4010', [('sesena', 'Estamos aquí'), ('borox', 'Comercio y casas rurales'), ('esquivias', 'Oficios y autónomos'), ('yeles', 'Vecinos recién llegados'), ('illescas', 'Industria y logística')], ' cm') + '</div>'
 
 
 exec((AQUI / 'paginas.py').read_text())

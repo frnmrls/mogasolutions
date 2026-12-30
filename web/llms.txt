@@ -26,15 +26,15 @@ Trabaja en persona en Seseña, La Sagra y el sur de Madrid, y a distancia en tod
 
 ## Zonas
 - [Seseña](https://mogasolutions.example/zonas/sesena/): MOGA Solutions está en Seseña. Páginas web, tiendas online, software a medida, SEO local, ciberseguridad y servicio técnico para negocios del pueblo.
-- [Illescas](https://mogasolutions.example/zonas/illescas/): Páginas web, software a medida, automatización y soporte informático para empresas de Illescas: industria, logística, comercio y servicios de La Sagra.
+- [Borox](https://mogasolutions.example/zonas/borox/): Páginas web, tiendas online, fichas de Google y soporte informático para comercios, oficios y casas rurales de Borox. Estamos al lado, en Seseña.
 - [Esquivias](https://mogasolutions.example/zonas/esquivias/): Páginas web, fichas de Google, tiendas online y soporte informático para negocios y autónomos de Esquivias, a un paso de Seseña.
+- [Yeles](https://mogasolutions.example/zonas/yeles/): Páginas web, fichas de Google, automatización y soporte informático para comercios, oficios y empresas de Yeles, entre Esquivias e Illescas.
+- [Illescas](https://mogasolutions.example/zonas/illescas/): Páginas web, software a medida, automatización y soporte informático para empresas de Illescas: industria, logística, comercio y servicios de La Sagra.
 - [Valdemoro](https://mogasolutions.example/zonas/valdemoro/): Páginas web, tiendas online y SEO local para clínicas, academias, comercios y empresas de Valdemoro. Estudio en Seseña, a unos minutos por la A-4.
 - [Ciempozuelos](https://mogasolutions.example/zonas/ciempozuelos/): Páginas web, tiendas online, fichas de Google y soporte informático para comercios, oficios y productores de Ciempozuelos.
 - [Aranjuez](https://mogasolutions.example/zonas/aranjuez/): Webs con reservas, varios idiomas y SEO local para restaurantes, alojamientos, comercios y empresas de Aranjuez.
 - [Pinto](https://mogasolutions.example/zonas/pinto/): Webs, software a medida, automatización y ciberseguridad para empresas y comercios de Pinto. Desde Seseña, por la A-4.
-- [Parla](https://mogasolutions.example/zonas/parla/): Páginas web, tiendas online, citas y soporte informático para comercios, hostelería y pymes de Parla.
 - [Getafe](https://mogasolutions.example/zonas/getafe/): Webs, software a medida, ciberseguridad y nube para empresas de Getafe: industria, tecnología, servicios y comercio.
-- [Toledo](https://mogasolutions.example/zonas/toledo/): Páginas web, tiendas online y software para artesanos, hostelería, comercios y empresas de Toledo y su provincia.
 
 ## Guías
 - [Cuánto cuesta una página web y de qué depende](https://mogasolutions.example/guias/cuanto-cuesta-una-pagina-web/): Qué hace que una web cueste más o menos, qué gastos quedan después de publicarla y qué preguntar para comparar dos presupuestos.
