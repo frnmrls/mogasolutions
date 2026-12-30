@@ -114,7 +114,6 @@ footer{overflow:hidden;background:var(--vino)}
 .indice section[id]{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5vw;align-items:center;overflow:clip}.indice section[id] .lista a{grid-template-columns:minmax(0,1fr);gap:4px;padding:15px 0}.indice section[id] .lista b{font-size:clamp(22px,1.9vw,34px)}.indice .mock{height:min(70vh,46vw)}
 
 @media(max-width:1180px){.cab nav{gap:18px}.mega{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:1060px){.cab nav{gap:13px}.cab nav>a{white-space:nowrap}}
 @media(max-width:1000px){
   .cab .boton{margin-left:auto}.cab .logo{margin:0}.abre{display:flex;align-items:center;min-height:46px;padding:0 4px;border:0;background:none;color:inherit;font:700 17px/1 Mona,system-ui,sans-serif;cursor:pointer}
   .cab nav{position:fixed;inset:0;height:100vh;height:100dvh;padding:86px var(--margen) 40px;background:var(--vino);color:var(--blush);display:none;overflow-y:auto;flex-direction:column;align-items:stretch;gap:0}
@@ -151,25 +150,6 @@ footer{overflow:hidden;background:var(--vino)}
 
 .cuidado h2{font-size:clamp(42px,7.4vw,146px);max-width:9.5em}.cuidado>div{display:grid;grid-template-columns:1fr 1fr;gap:24px 5vw;margin-top:6vh;font-size:clamp(18px,1.45vw,23px);line-height:1.45}.cuidado .acc{grid-column:1/-1}
 @media(max-width:860px){.cuidado>div{grid-template-columns:minmax(0,1fr)}}
-
-/* Trabajos: webs reales */
-.tit-t{background:#fff;color:var(--vino);padding-bottom:clamp(44px,8vh,90px)}.tit-t h2{font-size:clamp(42px,7.4vw,146px);max-width:9em}.tit-t p{margin-top:24px;font-size:clamp(18px,1.5vw,24px)}
-.cartel{position:relative;display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:4vw;align-items:center;min-height:100vh;min-height:100svh;padding-block:100px 70px;background:var(--fc);color:var(--tc,#fff);overflow:clip}
-.cartel h2{font-size:clamp(46px,6.4vw,124px);color:var(--lc)}.cartel h1{font-size:clamp(38px,min(4.5vw,8.6vh),88px);color:var(--lc)}
-.cartel .txt>p{margin-top:22px;font-size:clamp(18px,1.45vw,24px);line-height:1.42;max-width:27em}
-.cartel .boton{background:var(--tc,#fff);color:var(--bc,var(--vino))}.cartel .boton:hover{background:var(--naranja);color:var(--vino)}
-.vis{position:relative;margin-right:calc(var(--margen)*-1 - 5vw);padding-bottom:7vh}
-.nav-t{display:block;overflow:hidden;border-radius:14px;background:#fff;box-shadow:0 40px 90px -30px #000a}.nav-t img{width:100%;height:auto}
-.fono{display:block;overflow:hidden;border-radius:clamp(20px,2.2vw,34px);border:clamp(5px,.5vw,8px) solid #0c0c10;background:#0c0c10;box-shadow:0 34px 60px -18px #000b}.fono img{width:100%;height:auto;border-radius:clamp(15px,1.75vw,27px)}
-.vis .fono{position:absolute;left:-3vw;bottom:0;width:24%}
-.pila .cartel{position:sticky;top:0}
-.dentro{display:grid;gap:clamp(80px,14vh,170px)}
-.pz-t{margin:0;display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:5vw;align-items:center}.pz-t:nth-of-type(even) figcaption{order:2}.pz-t:nth-of-type(even){grid-template-columns:minmax(0,1.38fr) minmax(0,.62fr)}
-.pz-t h2{font-size:clamp(30px,3.1vw,58px)}.pz-t p{margin-top:18px;font-size:clamp(18px,1.3vw,21px)}.pz-t .nav-t{box-shadow:0 30px 70px -28px #2b071380,0 0 0 1px #2b07131f}
-.en-movil{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6vw;align-items:center;background:var(--fc);color:var(--tc,#fff);overflow:clip}.en-movil h2{color:var(--lc);font-size:clamp(38px,5vw,96px)}.en-movil p{margin-top:24px;font-size:clamp(18px,1.5vw,24px);line-height:1.42;max-width:26em}
-.fonos{display:grid;grid-template-columns:1fr 1fr;gap:3vw;width:100%;max-width:640px;justify-self:center;align-items:start}.fonos .fono:last-child{margin-top:9vh}
-@media(max-width:860px){.cartel,.en-movil,.pz-t,.pz-t:nth-of-type(even){grid-template-columns:minmax(0,1fr)}.cartel{min-height:0;padding-block:84px 56px;gap:40px;align-content:center}.pila .cartel{min-height:100svh}.vis{margin-right:calc(var(--margen)*-1 - 12vw);margin-left:8vw;padding-bottom:46px}.vis .fono{left:-8vw;width:34%}.pz-t:nth-of-type(even) figcaption{order:0}.pz-t{gap:26px}.fonos .fono:last-child{margin-top:44px}}
-@media(max-height:560px){.pila .cartel{position:relative}}
 /* Pantallas de ejemplo. Cada una lee --q (0 a 1) y se anima con ella. */
 /* Ventana y móvil */
 .win{position:absolute;inset:0;display:flex;flex-direction:column;background:#fff;color:#241a1d;border-radius:18px;overflow:hidden;box-shadow:0 30px 70px -20px #1a030a80}

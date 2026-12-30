@@ -67,7 +67,6 @@ for (slug, serv), l in bloques('guias.txt'):
 
 MOCKS = {p.stem: p.read_text() for p in (AQUI / 'pantallas').glob('*.html')}
 NEGOCIOS = json.loads((AQUI / 'negocios.json').read_text())
-TRABAJOS = json.loads((AQUI / 'trabajos.json').read_text())  # webs reales, con capturas en estatico/img/trabajos/
 
 
 # ---------- Utilidades ----------
@@ -125,7 +124,7 @@ def persona():
     return d
 
 
-NAV = [('Trabajos', 'trabajos/'), ('Quiénes somos', 'quienes-somos/'), ('Cómo trabajamos', 'como-trabajamos/'), ('Precios', 'precios/'), ('Zonas', 'zonas/'), ('Guías', 'guias/')]
+NAV = [('Quiénes somos', 'quienes-somos/'), ('Cómo trabajamos', 'como-trabajamos/'), ('Precios', 'precios/'), ('Zonas', 'zonas/'), ('Guías', 'guias/')]
 
 
 def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, indexar=True, og=None, extra_body='', fichero=None, prioridad=.7):
@@ -173,7 +172,7 @@ def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, inde
 <div class="pie"><div><b>MOGA Solutions</b><p>Webs, programas y seguridad para negocios. Desde Seseña, para La Sagra, el sur de Madrid y toda España.</p>{contacto}</div>
 <div><b>Servicios</b>{''.join(f'<a href="{p.a("servicios/", f)}">{n}</a>' for f, n, _ in FAMILIAS)}</div>
 <div><b>Zonas</b>{''.join(f'<a href="{p.a("zonas/" + z + "/")}">{ZONAS[z]["nombre"]}</a>' for z in ('sesena', 'illescas', 'valdemoro', 'aranjuez'))}<a href="{p.a('zonas/')}">Todas las zonas</a></div>
-<div><b>MOGA</b><a href="{p.a('trabajos/')}">Trabajos</a><a href="{p.a('quienes-somos/')}">Quiénes somos</a><a href="{p.a('como-trabajamos/')}">Cómo trabajamos</a><a href="{p.a('precios/')}">Precios</a><a href="{p.a('preguntas/')}">Preguntas frecuentes</a><a href="{p.a('guias/')}">Guías</a><a href="{p.a('contacto/')}">Contacto</a></div></div>
+<div><b>MOGA</b><a href="{p.a('quienes-somos/')}">Quiénes somos</a><a href="{p.a('como-trabajamos/')}">Cómo trabajamos</a><a href="{p.a('precios/')}">Precios</a><a href="{p.a('preguntas/')}">Preguntas frecuentes</a><a href="{p.a('guias/')}">Guías</a><a href="{p.a('contacto/')}">Contacto</a></div></div>
 <div class="legal"><span>© {date.today().year} MOGA Solutions</span><a href="{p.a('aviso-legal/')}">Aviso legal</a><a href="{p.a('privacidad/')}">Privacidad</a><a href="{p.a('cookies/')}">Cookies</a></div></footer>
 <script src="{p.r('js/web.js')}" defer></script>
 {f'<script src="{p.r("js/portada.js")}" defer></script>' if 'class="viaje"' in cuerpo else ''}
@@ -238,27 +237,6 @@ def vias(p, h='h3'):
     return '<div class="vias">' + linea('A-4', [('pinto', 'Empresas de servicio'), ('valdemoro', 'Clínicas y academias'), ('ciempozuelos', 'Comercio y huerta'), ('sesena', 'Estamos aquí'), ('aranjuez', 'Hostelería y turismo')]) + linea('A-42', [('getafe', 'Industria y tecnología'), ('parla', 'Comercio de barrio'), ('illescas', 'Industria y logística'), ('toledo', 'Artesanía y turismo')]) + linea('CM-4010', [('sesena', 'Estamos aquí'), ('esquivias', 'Oficios y autónomos')], ' corta') + '</div>'
 
 
-# Servicio -> trabajo real que lo enseña
-CASO = {'tiendas-online': 'recovain', 'wordpress': 'recovain', 'paginas-web': 'taxi-sesena', 'saas': 'relevy'}
-
-
-def tono(t): return f"--fc:{t['fondo']};--lc:{t['luz']}" + (f";--tc:{t['tinta']};--bc:{t['boton']}" if 'tinta' in t else '')
-
-
-def movil_t(p, k, n, alt='', pronto=False):
-    return f'<span class="fono"><img src="{p.r(f"img/trabajos/{k}-m{n}.webp")}" width="693" height="1290" alt="{esc(alt)}"{"" if pronto else ' loading="lazy"'} decoding="async"></span>'
-
-
-def cartel(p, k, cab=None):
-    """Panel a pantalla completa de un trabajo. Con `cab` (migas) es la cabecera de su página."""
-    t = TRABAJOS[k]
-    alto = 664 if k == 'taxi-sesena' else 800
-    txt = (f'{cab}<h1>{esc(t["h1"])}</h1><p>{esc(t["lead"])}</p><div class="acc"><a class="boton" href="https://{t["web"]}/" target="_blank" rel="noopener">Abrir {t["web"]}</a><a class="enlace" href="#por-dentro">Verla por dentro</a></div>' if cab else
-           f'<h2>{esc(t["nombre"])}</h2><p>{esc(t["corta"])}</p><div class="acc"><a class="boton" href="{p.a(f"trabajos/{k}/")}">Ver {esc(t["nombre"])} por dentro</a></div>')
-    return f'''<section class="cartel{' cab-c' if cab else ''}" style="{tono(t)}"><div class="txt">{txt}</div>
-<div class="vis"><span class="nav-t"><img src="{p.r(f'img/trabajos/{k}.webp')}" width="1280" height="{alto}" alt="{esc(t['alt'])}"{' fetchpriority="high"' if cab else ' loading="lazy"'} decoding="async"></span>{movil_t(p, k, 1, '', bool(cab))}</div></section>'''
-
-
 exec((AQUI / 'paginas.py').read_text())
 
 # ---------- Ficheros comunes ----------
@@ -276,7 +254,6 @@ if not VISTA:
     (SALIDA / 'robots.txt').write_text(('User-agent: *\nAllow: /\n' if INDEXAR else 'User-agent: *\nDisallow: /\n') + f'\nSitemap: {BASE}/sitemap.xml\n')
     (SALIDA / 'llms.txt').write_text('# MOGA Solutions\n\n> Estudio de Seseña (Toledo) que hace páginas web, tiendas online, aplicaciones, software a medida, automatizaciones y ciberseguridad para negocios. Lo dirige un ingeniero de seguridad en la nube.\n\nTrabaja en persona en Seseña, La Sagra y el sur de Madrid, y a distancia en toda España.\n\n' +
         '## Servicios\n' + ''.join(f'- [{s["nombre"]}]({BASE}/servicios/{s["slug"]}/): {uno(s["d"], "L")}\n' for s in SERVICIOS.values()) +
-        '\n## Trabajos\n' + ''.join(f'- [{t["nombre"]}]({BASE}/trabajos/{k}/): {t["corta"]}\n' for k, t in TRABAJOS.items()) +
         '\n## Zonas\n' + ''.join(f'- [{z["nombre"]}]({BASE}/zonas/{z["slug"]}/): {uno(z["d"], "D")}\n' for z in ZONAS.values()) +
         '\n## Guías\n' + ''.join(f'- [{uno(g["d"], "T")}]({BASE}/guias/{g["slug"]}/): {uno(g["d"], "D")}\n' for g in GUIAS.values()))
 print(len(paginas), 'páginas en', SALIDA)

@@ -82,14 +82,12 @@ def inicio(p):
 <form class="elige" data-img="{p.r('img/')}"><fieldset aria-label="Tipo de negocio">{chips}</fieldset><label class="pon" for="nombre-negocio"><span>que se llama</span><input id="nombre-negocio" maxlength="22" autocomplete="off" placeholder="{esc(d0['nombre'])}"></label><button class="boton" type="submit">Montarlo</button></form></div>
 <div class="paradas">{par}</div><nav class="ruta" aria-label="Recorrido">{ruta}</nav></div></section>
 <script type="application/json" id="negocios">{datos}</script>
-<section class="tit-t"><h2>Webs reales, para abrir y tocar</h2><p>Lo de arriba era un ejemplo. Estas tres existen y puedes entrar en ellas.</p></section>
-<div class="pila">{''.join(cartel(p, k) for k in TRABAJOS)}</div>
 <section class="todo"><h2>Todo lo que hacemos</h2><div>{cols}</div></section>
 <section class="pasa"><div class="fotos" aria-hidden="true">{fotos}</div><div><h2>¿Qué te está pasando?</h2><ul>{prob}</ul></div></section>
 <section class="cuidado naranja"><h2>Hecho con el cuidado que exige un banco</h2><div><p>La seguridad en la nube es nuestro oficio, y lo hemos aprendido en el sector bancario, donde un permiso de más o una copia sin probar se pagan caros. Hacemos webs y programas para negocios con esa misma manera de trabajar.</p><p>Nos cuentas qué necesitas, te decimos qué haríamos y cuánto cuesta. Si algo no te hace falta, también te lo decimos.</p><div class="acc"><a class="boton" href="{p.a('quienes-somos/')}">Quiénes somos</a></div></div></section>
 <section class="metodo vino"><h2>Cómo trabajamos</h2><ol><li><h3>Escuchar</h3><p>Nos cuentas qué pasa, sin tecnicismos. Mejor en tu negocio que en una sala de reuniones.</p></li><li><h3>Proponer</h3><p>Qué se hace, cuándo se entrega y cuánto cuesta. Por escrito y con las dudas resueltas.</p></li><li><h3>Construir</h3><p>Ves cada avance en un enlace privado y opinas cuando cambiar todavía es fácil.</p></li><li><h3>Cuidar</h3><p>Publicamos, te enseñamos a usarlo y seguimos pendientes si quieres que lo estemos.</p></li></ol></section>
 <section class="blush"><h2>De Seseña a donde haga falta</h2><p style="margin-top:22px;font-size:21px;max-width:40em">Nos vemos en tu negocio en estos municipios y alrededores. Con el resto de España trabajamos a distancia.</p>{vias(p)}</section>
-<section class="dos blanco"><div class="pega"><h2>Antes de escribirnos</h2><p><a class="enlace" href="{p.a('preguntas/')}">Todas las preguntas</a></p><p class="nota-ej">Recovain, Taxi Seseña y Relevy son webs reales. La cafetería, la tienda, la reforma, el taller y sus datos son ejemplos inventados.</p></div><div>{faqs(PORTADA_FAQ)}</div></section>
+<section class="dos blanco"><div class="pega"><h2>Antes de escribirnos</h2><p><a class="enlace" href="{p.a('preguntas/')}">Todas las preguntas</a></p><p class="nota-ej">Los negocios y los datos de las pantallas son ejemplos inventados.</p></div><div>{faqs(PORTADA_FAQ)}</div></section>
 {final(p, 'Cuéntanoslo.', 'Con dos líneas basta: a qué te dedicas y qué te gustaría que funcionara mejor.', foto='cafeteria-c')}"""
 
 
@@ -136,7 +134,6 @@ for s in SERVICIOS.values():
 <div>{mock(s['mock'], True, s['mock'] in VIVOS)}<p class="nota-ej" style="margin-top:14px">{aviso}</p></div></section>
 <section class="dos blanco" id="incluye"><h2>Qué incluye</h2>{dl(d['I'])}</section>
 <section class="tipos vino"><h2>{esc(hv[0])}</h2><ul>{''.join(f'<li><h3>{esc(a)}</h3><p>{esc(b)}</p><em>{esc(z)}</em></li>' for a, b, z in tipos)}</ul><p class="nota-ej" style="margin-top:20px">Los plazos son orientativos. El tuyo va por escrito en el presupuesto.</p></section>
-{cartel(p, CASO[slug]) if slug in CASO else ''}
 <section class="{'rosa' if c == 'blush' else 'blush'}"><h2>Cómo lo hacemos</h2><ol class="pasos" style="--k:{k}">{''.join(f'<li><h3>{esc(a)}</h3><p>{esc(b)}</p></li>' for a, b in d['P'])}</ol></section>
 <section class="mitades"><div class="granate"><h2>Qué hace que cueste más o menos</h2><ul>{''.join(f'<li>{esc(x[0])}</li>' for x in d['E'])}</ul><p>Te damos un precio cerrado y por escrito después de la primera conversación.</p>{lig}</div><div class="naranja"><h2>Cuándo no te lo recomendamos</h2><ul>{''.join(f'<li>{esc(x[0])}</li>' for x in d['N'])}</ul></div></section>
 <section class="dos blanco"><h2>Preguntas sobre {esc(s['nombre'][0].lower() + s['nombre'][1:] if not s['nombre'].startswith(('CRM', 'SaaS', 'WordPress', 'Google')) else s['nombre'])}</h2><div>{faqs(fq)}</div></section>
@@ -146,35 +143,6 @@ for s in SERVICIOS.values():
     oferta = {'@type': 'Service', '@id': f'{BASE}/{ruta}#servicio', 'name': s['nombre'], 'serviceType': s['nombre'], 'description': uno(d, 'L'), 'url': f'{BASE}/{ruta}', 'provider': {'@id': ID('negocio')}, 'areaServed': AREAS,
               'hasOfferCatalog': {'@type': 'OfferCatalog', 'name': uno(d, 'V'), 'itemListElement': [{'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': a, 'description': b}} for a, b, _ in d['v']]}}
     escribe(ruta, uno(d, 'T'), uno(d, 'D'), servicio, [migas(Pag(ruta), [('Inicio', ''), ('Servicios', 'servicios/'), (s['nombre'], ruta)])[1], oferta, ld_faq(fq)], clara=c in ('granate', 'oscuro'), prioridad=.8)
-
-
-# ---------- Trabajos ----------
-def trabajos(p):
-    m, _ = migas(p, [('Inicio', ''), ('Trabajos', 'trabajos/')])
-    return f'''<section class="p-hero blanco t-hero">{m}<h1>Webs reales, para abrir y tocar</h1><p class="lead">Una tienda, la web de un negocio de Seseña y una plataforma con pagos. Te enseñamos cada una por dentro y con su enlace, para que la juzgues tú.</p></section>
-<div class="pila">{''.join(cartel(p, k) for k in TRABAJOS)}</div>
-{final(p, '¿La siguiente es la tuya?', 'Cuéntanos a qué te dedicas y qué te gustaría que hiciera tu web.', foto='reformas-b')}'''
-
-
-escribe('trabajos/', 'Trabajos: webs, tiendas y plataformas reales', 'Recovain, Taxi Seseña y Relevy: una tienda online, la web de un negocio local y una plataforma con pagos, vistas por dentro y con capturas reales.', trabajos,
-        [migas(Pag('trabajos/'), [('Inicio', ''), ('Trabajos', 'trabajos/')])[1], {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': t['nombre'], 'url': f'{BASE}/trabajos/{k}/'} for i, (k, t) in enumerate(TRABAJOS.items())]}], prioridad=.9)
-
-for k, t in TRABAJOS.items():
-    ruta = f'trabajos/{k}/'
-
-    def trabajo(p, k=k, t=t, ruta=ruta):
-        m, _ = migas(p, [('Inicio', ''), ('Trabajos', 'trabajos/'), (t['nombre'], ruta)])
-        pz = ''.join(f'<figure class="pz-t"><figcaption><h2>{esc(h)}</h2><p>{esc(x)}</p></figcaption><span class="nav-t"><img src="{p.r(f"img/trabajos/{f}.webp")}" width="{w}" height="{a}" alt="{esc(alt)}" loading="lazy" decoding="async"></span></figure>' for f, w, a, h, x, alt in t['piezas'])
-        otros = ''.join(f'<li><a href="{p.a(f"trabajos/{o}/")}"><b>{esc(y["nombre"])}</b><span>{esc(y["corta"])}</span></a></li>' for o, y in TRABAJOS.items() if o != k)
-        sv = ', '.join(f'<a href="{p.a(f"servicios/{x}/")}">{esc(SERVICIOS[x]["nombre"])}</a>' for x in t['servicios'])
-        return f'''{cartel(p, k, m)}
-<section class="blanco dentro" id="por-dentro">{pz}<p class="nota-ej">Capturas de {t['web']} del 30 de diciembre de 2026. La web puede haber cambiado desde entonces.</p></section>
-<section class="en-movil" style="{tono(t)}"><div><h2>{esc(t['movil'][0])}</h2><p>{esc(t['movil'][1])}</p></div><div class="fonos">{movil_t(p, k, 1, t['moviles'][0])}{movil_t(p, k, 2, t['moviles'][1])}</div></section>
-<section class="dos blanco"><div class="pega"><h2>Qué tiene</h2><p>Si buscas algo parecido, mira: {sv}.</p></div>{dl(t['tiene'])}</section>
-<section class="sigue blush"><h2>Otros trabajos</h2><ul>{otros}</ul></section>
-{final(p, '¿Lo vemos con tu caso?', 'Cuéntanos a qué te dedicas y qué necesitas. Con dos líneas basta para empezar.', t['servicios'][0], t['foto'])}'''
-
-    escribe(ruta, t['t'], t['d'], trabajo, [migas(Pag(ruta), [('Inicio', ''), ('Trabajos', 'trabajos/'), (t['nombre'], ruta)])[1], {'@type': 'WebSite', 'name': t['nombre'], 'url': f'https://{t["web"]}/', 'description': t['corta'], 'subjectOf': {'@id': f'{BASE}/{ruta}#pagina'}}], clara=True, prioridad=.8)
 
 
 # ---------- Quiénes somos ----------
@@ -263,7 +231,6 @@ for z in ZONAS.values():
 <div class="z-busca" aria-hidden="true"><span class="senal">{esc(z['nombre'])}</span><p class="caja-z"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><span>{esc(busca)}</span></p><p class="res-z"><b>{esc(neg)}</b><span>{esc(que)}</span><span>Abierto ahora</span></p></div></section>
 <section class="mitades"><div class="blanco"><h2>{esc(x[0][0])}</h2><p style="font-size:20px">{esc(x[0][1])}</p></div><div class="rosa"><h2>{esc(x[1][0])}</h2><p style="font-size:20px">{esc(x[1][1])}</p></div></section>
 <section class="sigue vino"><h2>Lo que más encaja en {esc(z['nombre'])}</h2><ul>{''.join(f'<li><a href="{p.a("servicios/" + a + "/")}"><b>{esc(SERVICIOS[a]["nombre"])}</b><span>{esc(b)}</span></a></li>' for a, b in d['S'])}</ul></section>
-{cartel(p, 'taxi-sesena') if z['slug'] == 'sesena' else ''}
 <section class="dos blush"><h2>Preguntas desde {esc(z['nombre'])}</h2><div>{faqs(d['Q'] + [GENERALES['Precio y pagos'][0]])}<p style="margin-top:26px">También cerca: {', '.join(f'<a href="{p.a("zonas/" + r.strip() + "/")}">{ZONAS[r.strip()]["nombre"]}</a>' for r in uno(d, 'R').split(','))}.</p></div></section>
 {final(p, f'¿Tienes un negocio en {z["nombre"]}?', 'Cuéntanos qué haces y qué te gustaría que funcionara mejor. La primera conversación es gratis.', foto=foto)}'''
 

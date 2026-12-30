@@ -23,15 +23,6 @@ const letra = fs.readFileSync(path.join(e, 'fonts/mona-sans-latin-wdth-normal.wo
         .s-hero h1{font-size:70px!important;line-height:.98!important;margin:60px 0 0!important}.s-hero .mock{height:540px!important}
         .s-hero::before{content:"MOGA";position:absolute;left:56px;top:46px;font-size:42px;font-weight:900;font-stretch:125%;letter-spacing:-.05em;line-height:1}` });
       await p.evaluate((t) => { document.querySelector('.s-hero h1').textContent = t; }, titulo);
-    } else if (/^trabajos\/./.test(x.ruta)) {
-      const k = x.ruta.split('/')[1], t = JSON.parse(fs.readFileSync(path.join(__dirname, 'trabajos.json')))[k];
-      const foto = fs.readFileSync(path.join(e, `img/trabajos/${k}.webp`)).toString('base64');
-      await p.setContent(`<style>@font-face{font-family:M;src:url(data:font/woff2;base64,${letra});font-weight:200 900;font-stretch:75% 125%}
-        *{margin:0;box-sizing:border-box}body{width:1200px;height:630px;overflow:hidden;background:${t.fondo};color:${t.luz};font-family:M;position:relative}
-        b{position:absolute;left:56px;top:46px;font-size:42px;font-weight:900;font-stretch:125%;letter-spacing:-.05em;line-height:1}
-        img{position:absolute;left:500px;top:110px;width:900px;border-radius:14px;box-shadow:0 30px 70px -20px #000a}
-        h1{position:absolute;left:56px;bottom:50px;width:410px;font-size:92px;line-height:.95;font-weight:850;font-stretch:110%;letter-spacing:-.05em}</style><b>MOGA</b><img src="data:image/webp;base64,${foto}"><h1></h1>`);
-      await p.evaluate((n) => { document.querySelector('h1').textContent = n; return document.querySelector('img').decode(); }, t.nombre);
     } else {
       await p.setContent(`<style>@font-face{font-family:M;src:url(data:font/woff2;base64,${letra});font-weight:200 900;font-stretch:75% 125%}
         *{margin:0;box-sizing:border-box}body{width:1200px;height:630px;overflow:hidden;background:#ff5a1f;color:#2b0713;font-family:M;position:relative}
