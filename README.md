@@ -17,7 +17,7 @@ python3 sitio/generar.py --vista /tmp/vista && node sitio/imagenes.js /tmp/vista
 - `sitio/contenido/`: textos de servicios, zonas y guías.
 - `sitio/paginas.py` y `sitio/generar.py`: plantillas, datos estructurados, `sitemap.xml`, `robots.txt` y `llms.txt`.
 - `sitio/negocios.json` y `sitio/pantallas/_tablero.html`: los cuatro negocios inventados de la portada y el tablero que recorre la cámara (`js/portada.js`).
-- `sitio/escenas/`: las fotos son renders propios hechos con Blender (`escenas.py`) y pasados a WebP (`a_webp.py`). Las apaisadas (`-ancha`) son las de las zonas y los cierres, y las verticales (`-alta`), las del proceso de cada servicio y las guías; cuál lleva cada página está en `FOTO_ZONA` y `CIERRE`, en `generar.py`.
+- `sitio/escenas/`: las fotos son renders propios hechos con Blender y pasados a WebP (`a_webp.py`). `escenas.py` tiene los cuatro negocios de ejemplo, que salen en la portada y en los municipios. `servicios.py` tiene una escena por servicio (`s-<servicio>-alta`, `-ancha` y un recorte cuadrado para las guías); las pantallas y papeles que aparecen en ellas se dibujan antes con `node pantallas.js <carpeta>`, donde también va la letra en `mona.ttf`. `base.py` son las piezas comunes. Qué se ve en cada una y su color oscuro están en `ESCENA`, en `generar.py`.
 - `sitio/pantallas/`: las pantallas de ejemplo. `sitio/estatico/`: estilos, código, fotos y tipografía (Mona Sans, SIL OFL 1.1).
 
 ### Formulario, sin servidor

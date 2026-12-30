@@ -299,13 +299,54 @@ FOTO_ZONA = {
     'yeles': ('cafeteria-b', 'merendar en yeles', 'Café Lucera', 'Cafetería de barrio'),
 }
 CIERRES = ['cafeteria-c', 'tienda-b', 'taller-b', 'reformas-b', 'cafeteria-b', 'tienda-c', 'taller-c', 'reformas-c']
-CIERRE = {'webs': 'tienda-b', 'google': 'cafeteria-c', 'software': 'taller-b', 'automatizar': 'cafeteria-b', 'seguridad': 'taller-c'}
 
 
 def ancha(f): return f'img/{f}.webp' if f.endswith('-a') else f'img/{f}-ancha.webp'
 
 
+# Escena propia de cada servicio (img/s-<servicio>-alta|ancha.webp): color oscuro de su fondo y qué se ve
+ESCENA = {
+    'paginas-web': ('#0a231b', 'Portátil con la web de una cafetería, una taza y un lápiz'),
+    'tiendas-online': ('#07173a', 'Móvil con un jarrón a la venta, cajas para enviar y un datáfono'),
+    'wordpress': ('#3a2502', 'Portátil con el editor de una web junto a piezas de construcción'),
+    'mantenimiento-web': ('#451402', 'Portátil con la lista de tareas de una web, una llave y un destornillador'),
+    'diseno-de-marca': ('#3a2502', 'Tarjetas con un logotipo, muestras de color y un lápiz'),
+    'dominios-correo-hosting': ('#07173a', 'Buzón rojo con cartas y una arroba'),
+    'seo': ('#451402', 'Lupa sobre los resultados de un buscador'),
+    'google-maps': ('#0a2a1c', 'Maqueta de un barrio con la chincheta de un negocio'),
+    'software-a-medida': ('#2b0610', 'Pantalla con las órdenes de trabajo de un taller'),
+    'crm': ('#451402', 'Fichero de madera con la ficha de un cliente'),
+    'aplicaciones-moviles': ('#3a0a16', 'Dos móviles con una aplicación de avisos y partes de trabajo'),
+    'saas': ('#4a1c0c', 'Pantalla con el panel de un programa por suscripción y un móvil'),
+    'automatizaciones': ('#07173a', 'Engranajes que mueven una carta y un paquete'),
+    'inteligencia-artificial': ('#06231a', 'Móvil con una conversación y dos bocadillos'),
+    'transformacion-digital': ('#3a2502', 'Archivadores y papeles junto a una tableta con los pedidos'),
+    'ciberseguridad': ('#2b0610', 'Escudo con un candado delante'),
+    'servicio-tecnico': ('#0a2b27', 'Ordenador abierto y dos destornilladores'),
+    'seguridad-web': ('#451402', 'Ventana de un navegador con un candado delante'),
+    'seguridad-empresa': ('#3a2502', 'Caja fuerte azul y un juego de llaves'),
+    'formacion-phishing': ('#04222d', 'Anzuelo que engancha un sobre'),
+    'pentesting': ('#210a17', 'Portátil con una prueba de seguridad, un candado abierto y ganzúas'),
+    'seguridad-nube-aws': ('#062538', 'Nube sobre un servidor protegido con un candado'),
+    'normas-seguridad': ('#06231a', 'Portapapeles con un plan de cinco pasos y un extintor'),
+    'iso-27001': ('#1b2130', 'Archivadores de la ISO 27001, un sello y la lista de controles'),
+    'iso-42001': ('#451402', 'Procesador de inteligencia artificial y la lista de usos de una empresa'),
+}
+# Cierre de las páginas que no son de un servicio ni de un pueblo
+CIERRE_PAG = {'servicios/': 'software-a-medida', 'precios/': 'crm', 'como-trabajamos/': 'paginas-web', 'guias/': 'dominios-correo-hosting', 'preguntas/': 'inteligencia-artificial'}
+
+
+def escena(p, slug, movil, cerca='', alt=True):
+    """Vertical en pantallas anchas y apaisada en móvil, o al revés."""
+    f = lambda c: p.r(f'img/s-{slug}-{c}.webp')
+    grande, w, h = ('alta', 1200, 1400) if movil == 'ancha' else ('ancha', 1600, 1000)
+    return f'<picture><source media="(max-width:860px)" srcset="{f(movil)}"><img src="{f(grande)}" width="{w}" height="{h}" alt="{esc(ESCENA[slug][1]) if alt else ""}"{cerca or ' loading="lazy" decoding="async"'}></picture>'
+
+
 def final(p, h, texto, ancla='', foto=None):
+    if not foto and p.ruta in CIERRE_PAG: foto = CIERRE_PAG[p.ruta]
+    if foto in ESCENA:
+        return f'''<section class="final con-e" style="--c:{ESCENA[foto][0]}">{escena(p, foto, 'alta', alt=False)}<div><h2>{esc(h)}</h2><p>{esc(texto)}</p><a class="boton" href="{p.a('contacto/', ancla)}">Contar mi caso</a></div></section>'''
     f = foto or CIERRES[sum(map(ord, p.ruta)) % len(CIERRES)]
     return f'''<section class="final t-{f.split('-')[0]}"><img src="{p.r(ancha(f))}" width="1600" height="1000" alt="" loading="lazy" decoding="async"><div><h2>{esc(h)}</h2><p>{esc(texto)}</p><a class="boton" href="{p.a('contacto/', ancla)}">Contar mi caso</a></div></section>'''
 

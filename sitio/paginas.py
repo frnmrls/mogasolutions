@@ -164,9 +164,6 @@ def indice_servicios(p):
 escribe('servicios/', 'Servicios de diseño web, software y seguridad', 'Páginas web, tiendas, WordPress, SEO, aplicaciones, software a medida, automatización, inteligencia artificial, ciberseguridad y soporte.', lambda p: f'<div class="indice">{indice_servicios(p)}</div>',
         [migas(Pag('servicios/'), [('Inicio', ''), ('Servicios', 'servicios/')])[1], {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': s['nombre'], 'url': f'{BASE}/servicios/{s["slug"]}/'} for i, s in enumerate(SERVICIOS.values())]}], prioridad=.9)
 
-# Foto que acompaña al proceso, distinta de la del cierre
-PROCESO = {'webs': ['tienda-c', 'cafeteria-b', 'reformas-c', 'taller-c', 'cafeteria-c', 'reformas-b'], 'google': ['reformas-b', 'taller-b'], 'software': ['reformas-c', 'taller-c', 'tienda-c', 'cafeteria-c'], 'automatizar': ['tienda-c', 'taller-b', 'cafeteria-c', 'reformas-b'], 'seguridad': ['taller-b', 'reformas-b']}
-
 # Color del lateral en la cabecera de cada servicio
 PANEL = {'paginas-web': '#2c4f48', 'tiendas-online': '#1f3f94', 'wordpress': '#d99a22', 'mantenimiento-web': '#c04114', 'diseno-de-marca': '#d99a22', 'dominios-correo-hosting': '#164391', 'automatizaciones': '#164391', 'inteligencia-artificial': '#0f4a3b', 'transformacion-digital': '#0f4a3b', 'seguridad-web': '#c04114', 'seguridad-empresa': '#164391', 'formacion-phishing': '#d99a22', 'normas-seguridad': '#0f4a3b', 'iso-27001': '#164391', 'iso-42001': '#c04114'}
 VIVOS = {'wordpress', 'ia'}
@@ -195,7 +192,6 @@ for s in SERVICIOS.values():
         desde_t = 'El primer chequeo es gratis' if opcion['precio'] == 'Gratis' else f'{esc(nombre)}: {precio_txt(opcion)}'
         suyos = [i for i in PACKS if slug in i['slugs']] + precio
         frentes = [SERVICIOS[x] for x in AFINA] if slug == 'ciberseguridad' else []
-        foto = PROCESO[s['fam']][DE[s['fam']].index(s) % len(PROCESO[s['fam']])]
         guia = next((g for g in GUIAS.values() if g['serv'] == slug), None)
         lig = f'<p><a class="enlace" href="{p.a("guias/" + guia["slug"] + "/")}">{esc(uno(guia["d"], "T"))}</a></p>' if guia else ''
         aviso = AVISO.get(s['mock'], 'Los datos de la pantalla son un ejemplo inventado.')
@@ -204,12 +200,12 @@ for s in SERVICIOS.values():
 {f'''<section class="sigue blush"><h2>Elige por dónde empezar</h2><ul>{"".join(f'<li><a href="{p.a("servicios/" + x["slug"] + "/")}"><b>{esc(x["nombre"])}</b><span>{esc(x["corto"])}</span></a></li>' for x in frentes)}</ul></section>''' if frentes else ''}<section class="dos blanco tf-serv" id="precios"><div class="pega"><h2>Qué se hace por cada precio</h2><p>{'Con precio cerrado pagas lo que pone si tu caso encaja en lo descrito. ' if any(o['tipo'] == 'cerrado' for i in suyos for o in i['ops']) else ''}{'«Desde» es el caso más sencillo, y el tuyo va por escrito antes de empezar.' if any(o['tipo'] == 'desde' for i in suyos for o in i['ops']) else ''}</p><p><a class="enlace" href="{p.a('precios/', 'ciberseguridad' if s['fam'] == 'seguridad' and slug != 'servicio-tecnico' else '')}">{'Ver los {n:seguridad} servicios de seguridad' if s['fam'] == 'seguridad' and slug != 'servicio-tecnico' else 'Ver toda la tarifa'}</a></p></div><ul class="tf-l">{''.join(map(fila, suyos))}</ul></section>
 {cuotas(p) if slug == 'paginas-web' else tres_pruebas(p) if slug in ('ciberseguridad', 'seguridad-web', 'pentesting') else ''}<section class="dos {'blanco' if slug in ('paginas-web', 'ciberseguridad', 'seguridad-web', 'pentesting') else 'blush'}" id="incluye"><div class="pega"><h2>Qué sabemos hacer</h2><p>Lo que entra en cada precio está más arriba. Si necesitas algo que no sale allí, te lo presupuestamos antes.</p></div>{dl(d['I'])}</section>
 {'' if not tipos else f'''<section class="tipos vino"><h2>{esc(uno(d, 'V'))}</h2><ul>{''.join(f'<li><h3>{esc(a)}</h3><p>{esc(b)}</p><em>{esc(z)}</em></li>' for a, b, z in tipos)}</ul><p class="nota-ej" style="margin-top:20px">Los plazos son orientativos. El tuyo va por escrito en el presupuesto.</p></section>'''}
-<section class="hechura blush"><div class="lado-f"><img src="{p.r(f"img/{foto}-alta.webp")}" width="1200" height="1400" alt="" loading="lazy" decoding="async"></div><div><h2>Cómo lo hacemos</h2><ol class="pasos en-v">{''.join(f'<li><h3>{esc(a)}</h3><p>{esc(b)}</p></li>' for a, b in d['P'])}</ol></div></section>
+<section class="hechura blush"><div class="lado-f">{escena(p, slug, 'ancha')}</div><div><h2>Cómo lo hacemos</h2><ol class="pasos en-v">{''.join(f'<li><h3>{esc(a)}</h3><p>{esc(b)}</p></li>' for a, b in d['P'])}</ol></div></section>
 <section class="mitades"><div class="granate"><h2>Qué hace que cueste más o menos</h2><ul>{''.join(f'<li>{esc(x[0])}</li>' for x in d['E'])}</ul><p>Antes de empezar tienes el precio final por escrito.</p>{lig}</div><div class="naranja"><h2>Cuándo no te lo recomendamos</h2><ul>{''.join(f'<li>{esc(x[0])}</li>' for x in d['N'])}</ul></div></section>
 <section class="dos blanco"><h2>Preguntas sobre {esc(s['nombre'][0].lower() + s['nombre'][1:] if not s['nombre'].startswith(('CRM', 'SaaS', 'WordPress', 'Google')) else s['nombre'])}</h2><div>{faqs(fq)}</div></section>
 <section class="sigue blush"><h2>Suele ir con</h2><ul>{''.join(f'<li><a href="{p.a("servicios/" + r.strip() + "/")}"><b>{esc(SERVICIOS[r.strip()]["nombre"])}</b><span>{esc(SERVICIOS[r.strip()]["corto"])}</span></a></li>' for r in uno(d, 'R').split(','))}</ul></section>
 <section class="cerca blanco"><h2>También en persona</h2><p>Estamos en Seseña y nos acercamos a tu negocio en estos municipios. En el resto de España trabajamos por videollamada.</p>{pueblos(p)}</section>
-{final(p, '¿Lo vemos con tu caso?', 'Cuéntanos a qué te dedicas y qué necesitas. Te respondemos con preguntas concretas o con un presupuesto.', slug, CIERRE[s['fam']])}'''
+{final(p, '¿Lo vemos con tu caso?', 'Cuéntanos a qué te dedicas y qué necesitas. Te respondemos con preguntas concretas o con un presupuesto.', slug, slug)}'''
 
     oferta = {'@type': 'Service', '@id': f'{BASE}/{ruta}#servicio', 'name': s['nombre'], 'serviceType': s['nombre'], 'description': uno(d, 'L'), 'url': f'{BASE}/{ruta}', 'provider': {'@id': ID('negocio')}, 'areaServed': AREAS,
               'hasOfferCatalog': {'@type': 'OfferCatalog', 'name': 'Precios', 'itemListElement': [oferta_ld(i, k) for i in precio for k in range(len(i['ops']))]}}
@@ -337,13 +333,14 @@ for z in ZONAS.values():
 
 
 # ---------- Guías ----------
-FOTO_GUIA = {'cuanto-cuesta-una-pagina-web': 'tienda-b', 'comparar-presupuestos-web': 'reformas-b', 'dominio-hosting-correo': 'taller-c', 'cambiar-de-web-sin-perder-google': 'cafeteria-b', 'ficha-de-google-completa': 'cafeteria-c', 'primer-proceso-que-automatizar': 'tienda-c', 'seguridad-basica-pyme': 'taller-b'}
+# Cada guía lleva la escena de su servicio, salvo las que repetirían
+FOTO_GUIA = {'comparar-presupuestos-web': 'crm'}
 
 
 def guias(p):
     m, _ = migas(p, [('Inicio', ''), ('Guías', 'guias/')])
     return f'''<section class="p-hero granate">{m}<h1>Guías para decidir con criterio</h1><p class="lead">Lo que le contaríamos a un amigo antes de contratar una web, cambiar de proveedor o automatizar algo. Puedes usarlas con nosotros o con quien quieras.</p></section>
-<section class="blanco"><ul class="lista con-foto" style="margin-top:0">{''.join(f'<li><a href="{p.a("guias/" + g["slug"] + "/")}"><img src="{p.r("img/" + FOTO_GUIA[g["slug"]] + ".webp")}" width="800" height="800" alt="" loading="lazy" decoding="async"><b>{esc(uno(g["d"], "T"))}</b><span>{esc(uno(g["d"], "D"))}</span></a></li>' for g in GUIAS.values())}</ul></section>
+<section class="blanco"><ul class="lista con-foto" style="margin-top:0">{''.join(f'<li><a href="{p.a("guias/" + g["slug"] + "/")}"><img src="{p.r("img/s-" + FOTO_GUIA.get(g["slug"], g["serv"]) + ".webp")}" width="700" height="700" alt="" loading="lazy" decoding="async"><b>{esc(uno(g["d"], "T"))}</b><span>{esc(uno(g["d"], "D"))}</span></a></li>' for g in GUIAS.values())}</ul></section>
 {final(p, '¿Te ha quedado una duda?', 'Escríbela tal cual. Si la pregunta es buena, acabará en una guía.')}'''
 
 
@@ -369,10 +366,10 @@ for g in GUIAS.values():
         m, _ = migas(p, [('Inicio', ''), ('Guías', 'guias/'), (uno(d, 'T'), ruta)])
         s = SERVICIOS[g['serv']]
         lista = list(GUIAS.values()); n = lista.index(g); otras = [lista[(n + k) % len(lista)] for k in (1, 2, 3)]
-        return f'''<article><section class="g-hero blush"><div>{m}<h1>{esc(uno(d, 'T'))}</h1><p class="lead">{esc(uno(d, 'L'))}</p></div><img src="{p.r(f"img/{FOTO_GUIA[g['slug']]}-alta.webp")}" width="1200" height="1400" alt="" fetchpriority="high"></section>
+        return f'''<article><section class="g-hero blush"><div>{m}<h1>{esc(uno(d, 'T'))}</h1><p class="lead">{esc(uno(d, 'L'))}</p></div>{escena(p, FOTO_GUIA.get(g['slug'], g['serv']), 'ancha', ' fetchpriority="high"')}</section>
 <section class="blanco guia"><nav class="sumario" aria-labelledby="sum"><b id="sum">En esta guía</b><ol>{''.join(f'<li><a href="#{ancla_de(l[3:])}">{esc(l[3:])}</a></li>' for l in g['cuerpo'] if l.startswith('## '))}</ol></nav><div class="texto">{cuerpo_guia(g['cuerpo'])}<div class="firma"><p>Escrito por MOGA. <a href="{p.a('quienes-somos/')}">Quiénes somos</a>.<br>Si quieres que lo hagamos nosotros, mira <a href="{p.a('servicios/' + s['slug'] + '/')}">{esc(s['nombre'])}</a>.</p></div></div></section></article>
 <section class="sigue blush"><h2>Otras guías</h2><ul>{''.join(f'<li><a href="{p.a("guias/" + o["slug"] + "/")}"><b>{esc(uno(o["d"], "T"))}</b><span>{esc(uno(o["d"], "D"))}</span></a></li>' for o in otras)}</ul></section>
-{final(p, '¿Lo aplicamos a tu caso?', 'Cuéntanos en qué punto estás y te decimos por dónde empezaríamos.', s['slug'])}'''
+{final(p, '¿Lo aplicamos a tu caso?', 'Cuéntanos en qué punto estás y te decimos por dónde empezaríamos.', s['slug'], FOTO_GUIA.get(g['slug'], s['slug']))}'''
 
     escribe(ruta, uno(d, 'T'), uno(d, 'D'), guia, [migas(Pag(ruta), [('Inicio', ''), ('Guías', 'guias/'), (uno(d, 'T'), ruta)])[1], {'@type': 'Article', 'headline': uno(d, 'T'), 'description': uno(d, 'D'), 'author': {'@id': ID('negocio')}, 'publisher': {'@id': ID('negocio')}, 'datePublished': HOY, 'dateModified': HOY, 'inLanguage': 'es', 'image': f'{BASE}/og/guias-{g["slug"]}.jpg', 'mainEntityOfPage': f'{BASE}/{ruta}'}], tipo='article')
 
