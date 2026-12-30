@@ -64,6 +64,15 @@ def con_iva(t):
     return re.sub(r'\d[\d.]* €(/\w+)?', lambda m: f'{m[0]} ({iva(IMPORTE.search(m[0])[0])} con IVA)', t)
 
 
+# Lo que se paga a otras empresas: importes orientativos
+TERCEROS = {}
+for t in re.split(r'^# ', (AQUI / 'contenido' / 'terceros.txt').read_text(), flags=re.M)[2:]:
+    cab, *ls = t.strip().split('\n')
+    k, n, a, b, cada = [x.strip() for x in cab.split('|')]
+    d = dict(x.split(': ', 1) for x in ls)
+    TERCEROS[k] = dict(id=k, n=n, a=int(a), b=int(b), cada=cada, que=d['Q'], cuanto=d.get('E') or (f'Entre {a} y {b} € {cada}' if a != b else f'Unos {a} € {cada}'))
+
+
 def lee_tarifa(txt):
     for l in txt.split('\n## ')[1:]:
         cab, *fichas = re.split(r'\n# ', l.strip())
@@ -84,11 +93,11 @@ def lee_tarifa(txt):
                     c, resto = int(m[1].replace('.', '')), precio[m.end():]
                     if resto.startswith('/mes'): o['mes'] += c
                     elif not resto.startswith('/hora'): o['uno'] += c * (4 if resto.startswith('/equipo') else 1)
-                k = 5 if 'por equipo' in precio else 1
+                k = 5 if 'por ordenador' in precio else 1
                 o['mes'] *= k; o['alta'] = d.get('alta', [''])[0]
                 if o['alta']: o['uno'] += int(IMPORTE.search(o['alta'])[1].replace('.', '')) * k
                 ops.append(o)
-            TARIFA[n] = dict(id=ancla_de(n), n=n, ops=ops, hace=d['hace'][0], fuera=d['fuera'][0], slugs=[x.strip() for x in d['en'][0].split(',')], lleva=d.get('lleva', [''])[0], g=gid, mas='mas' in d, grupo=d.get('grupo', [''])[0])
+            TARIFA[n] = dict(id=ancla_de(n), n=n, ops=ops, hace=d['hace'][0], fuera=d['fuera'][0], otros=[TERCEROS[x.strip()] for x in d.get('otros', [''])[0].split(',') if x.strip()], slugs=[x.strip() for x in d['en'][0].split(',')], lleva=d.get('lleva', [''])[0], g=gid, mas='mas' in d, grupo=d.get('grupo', [''])[0])
             GRUPOS[gid]['filas'].append(TARIFA[n])
 
 
@@ -112,8 +121,13 @@ PACKS = GRUPOS.pop('packs')['filas']
 CUANTOS = {'todo': sum(len(g['filas']) for g in GRUPOS.values())}
 
 
+def habla(precio):
+    """«190 € y 29 €/mes» → «190 € una vez y 29 €/mes», para que nadie pague dos veces lo primero."""
+    return precio.replace(' € y ', ' € una vez y ')
+
+
 def precio_txt(o):
-    return ('desde ' if o['tipo'] == 'desde' else '') + o['precio'] + (f' ({iva(o["precio"])} con IVA)' if '€' in o['precio'] else '') + (f', más {o["alta"]} ({iva(o["alta"].replace("desde ", ""))} con IVA) de puesta en marcha' if o['alta'] else '')
+    return ('desde ' if o['tipo'] == 'desde' else '') + habla(o['precio']) + (f' ({habla(iva(o["precio"]))} con IVA)' if '€' in o['precio'] else '') + (f', más {o["alta"]} ({iva(o["alta"].replace("desde ", ""))} con IVA) una sola vez, al empezar' if o['alta'] else '')
 
 
 def con_precios(t):
@@ -169,6 +183,22 @@ GUIAS = {}
 for (slug, serv), l in bloques('guias.txt'):
     corte = next(i for i, x in enumerate(l) if x.startswith('## '))
     GUIAS[slug] = dict(slug=slug, serv=serv, d=campos(l[:corte]), cuerpo=l[corte:])
+
+GLOSARIO = [(cab[0], re.compile('|'.join(cab[1:])), l[0]) for cab, l in list(bloques('glosario.txt'))[1:]]
+EJEMPLOS = []
+for (eid, titulo), l in list(bloques('ejemplos.txt'))[1:]:
+    d = campos(l)
+    par = lambda x: [y.strip() for y in (x[0] + '|').split('|')[:2]]
+    lineas, una, mes_a, mes_12 = [], 0, 0, 0
+    for n, meses in map(par, d['S']):
+        i = ficha(n); o = i['ops'][0]; m = int(meses or 0)
+        assert bool(o['mes']) == bool(m), n
+        una += o['uno']; mes_a += o['mes'] * m; mes_12 += o['mes'] * 12
+        lineas.append((i, o, m))
+    otros = [(TERCEROS[k], int(c)) for k, c in map(par, d['O'])]
+    por = lambda t, c: c * (12 if t['cada'].startswith('al mes') else 1)
+    ra, rb = sum(t['a'] * por(t, c) for t, c in otros), sum(t['b'] * por(t, c) for t, c in otros)
+    EJEMPLOS.append(dict(id=eid, titulo=titulo, lead=uno(d, 'L'), lineas=lineas, una=una, cuotas=mes_a, despues=mes_12, otros=[(t, c, t['a'] * por(t, c), t['b'] * por(t, c)) for t, c in otros], ra=ra, rb=rb, notas=[x[0] for x in d['A']]))
 
 MOCKS = {p.stem: p.read_text() for p in (AQUI / 'pantallas').glob('*.html')}
 NEGOCIOS = json.loads((AQUI / 'negocios.json').read_text())

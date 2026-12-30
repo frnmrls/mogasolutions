@@ -7,7 +7,7 @@ X: Un pueblo repartido en varios núcleos :: En Seseña casi nadie busca «en Se
 X: Vecinos que trabajan en Madrid :: Buena parte del pueblo sale por la mañana y vuelve por la tarde. Buscan peluquería, taller, academia o reforma desde el móvil y fuera de tu horario. Si no pueden pedir cita ni preguntar a esa hora, lo harán con otro.
 S: google-maps :: Lo primero que ve un vecino cuando te busca es la ficha del mapa. En un pueblo con varios núcleos, que la ubicación y la zona estén bien puestas cambia mucho.
 S: paginas-web :: Una página por servicio y el núcleo donde trabajas, explicado con claridad.
-S: servicio-tecnico :: Si se cae la wifi o no va el TPV, estamos a unos minutos.
+S: servicio-tecnico :: Si se cae la wifi o no va la caja, estamos a unos minutos.
 Q: ¿Podemos vernos en persona? :: Sí, y lo preferimos para empezar. Nos acercamos a tu negocio en cualquiera de los núcleos.
 Q: Mi negocio solo trabaja en Seseña. ¿Necesito web? :: Con una buena ficha de Google puedes empezar. La web te ayuda cuando quieres explicar precios, enseñar trabajos o que te encuentren también desde Esquivias, Borox o Valdemoro.
 R: borox, esquivias, valdemoro, ciempozuelos, aranjuez
@@ -60,7 +60,7 @@ D: Páginas web, software a medida, automatización y soporte informático para 
 H: Diseño web y software para empresas de Illescas
 L: Hacemos webs, programas a medida y automatizaciones para empresas de Illescas. Es la cabecera económica de La Sagra, con mucha industria y logística, y eso pide algo más que una web bonita: pedidos, partes y documentos que no se atasquen.
 X: Industria y logística que venden a otras empresas :: Un comprador de Toledo o Getafe no te elige por una foto de portada. Quiere saber qué fabricas, qué plazos manejas, qué certificados tienes y a quién llamar. Montamos webs con fichas técnicas, documentación descargable y formularios que llegan ya clasificados.
-X: Comercio que compite con el centro comercial :: Quien tiene tienda en Illescas pelea con grandes superficies y con internet. Enseñar qué tienes en stock, permitir la reserva y contestar rápido por WhatsApp es más útil que un catálogo enorme.
+X: Comercio que compite con el centro comercial :: Quien tiene tienda en Illescas pelea con grandes superficies y con internet. Enseñar qué tienes disponible, permitir la reserva y contestar rápido por WhatsApp es más útil que un catálogo enorme.
 S: software-a-medida :: Albaranes, rutas, turnos o trazabilidad en un programa que se adapta a tu nave.
 S: automatizaciones :: Pedidos que llegan por correo y pasan solos al programa de gestión.
 S: ciberseguridad :: Los clientes grandes empiezan a pedir garantías de seguridad a sus proveedores. Te ayudamos a poder darlas.
@@ -72,7 +72,7 @@ R: yeles, esquivias, borox, sesena
 T: Diseño web en Valdemoro y SEO local
 D: Páginas web, tiendas online y SEO local para clínicas, academias, comercios y empresas de Valdemoro. Estudio en Seseña, a unos minutos por la A-4.
 H: Diseño web en Valdemoro para destacar donde hay mucho donde elegir
-L: Hacemos webs, tiendas online y SEO local para negocios de Valdemoro. Es una ciudad de más de ochenta mil habitantes con muchas clínicas, academias y comercios que se parecen entre sí, y la web es donde se nota la diferencia.
+L: Hacemos webs y tiendas online para negocios de Valdemoro, y trabajamos para que salgan en Google. Es una ciudad de más de ochenta mil habitantes con muchas clínicas, academias y comercios que se parecen entre sí, y la web es donde se nota la diferencia.
 X: Mucha oferta para la misma búsqueda :: Cuando alguien busca dentista o academia de inglés en Valdemoro le salen quince. Mira tres. Trabajamos para que estés entre esos tres y, sobre todo, para que al entrar encuentre lo que decide: precios orientativos, quién atiende, fotos reales y cita sin llamar.
 X: El centro y los barrios nuevos :: No busca igual quien vive cerca de la plaza que quien vive en El Restón. Nombramos barrios, aparcamiento y transporte porque la gente los usa para decidir, y Google también.
 S: seo :: Con tanta competencia, una página por servicio y constancia con las reseñas son lo que marca distancia.
@@ -87,11 +87,11 @@ T: Diseño web en Ciempozuelos para comercios y oficios
 D: Páginas web, tiendas online, fichas de Google y soporte informático para comercios, oficios y productores de Ciempozuelos.
 H: Diseño web en Ciempozuelos
 L: Hacemos páginas web, tiendas online y fichas de Google para comercios, oficios y productores de Ciempozuelos, y damos soporte informático en el local cuando hace falta. Estamos en Seseña, el municipio de al lado.
-X: De la vega a la mesa :: La vega del Jarama da patata, alcachofa y huerta. Vender directamente a familias y restaurantes es posible con una tienda sencilla: productos de temporada, días de reparto y pago por adelantado. Sin infraestructura de gran tienda y sin pagar comisión a una plataforma.
+X: De la vega a la mesa :: La vega del Jarama da patata, alcachofa y huerta. Vender directamente a familias y restaurantes es posible con una tienda sencilla: productos de temporada, días de reparto y pago por adelantado. Sin montar una gran tienda y sin pagar comisión a una plataforma.
 X: Comercio de toda la vida :: Muchos negocios de Ciempozuelos viven de clientes que los conocen por su nombre. La web no tiene que cambiar eso. Tiene que servir para que los vecinos nuevos sepan que existes, qué días abres y si tienes lo que buscan.
 S: tiendas-online :: Una tienda pequeña con reparto por zonas y pedidos cerrados el día que tú digas.
 S: google-maps :: Horarios, festivos y fotos al día.
-S: servicio-tecnico :: TPV, wifi y copias, con alguien que va.
+S: servicio-tecnico :: Caja, wifi y copias, con alguien que va.
 Q: Vendo producto de temporada. ¿Puedo cambiar la tienda yo? :: Sí. Cambiar un producto, un precio o las existencias se hace desde el móvil.
 Q: ¿Se puede cobrar al recoger? :: Sí, o por adelantado con tarjeta o Bizum. Puedes ofrecer las dos opciones.
 R: valdemoro, sesena, aranjuez
@@ -100,7 +100,7 @@ R: valdemoro, sesena, aranjuez
 T: Diseño web en Aranjuez para hostelería y turismo
 D: Webs con reservas, varios idiomas y SEO local para restaurantes, alojamientos, comercios y empresas de Aranjuez.
 H: Diseño web en Aranjuez para negocios que reciben visitas
-L: Hacemos webs con reservas, varios idiomas y SEO local para restaurantes, alojamientos, comercios y empresas de Aranjuez. Los visitantes deciden dónde comer o dormir desde el móvil, a menudo de camino, y hay que estar ahí con la información a mano.
+L: Hacemos webs con reservas y en varios idiomas para restaurantes, alojamientos, comercios y empresas de Aranjuez. Los visitantes deciden dónde comer o dormir desde el móvil, a menudo de camino, y hay que estar ahí con la información a mano.
 X: Quien viene de visita decide rápido :: El Palacio y los jardines, dentro de un paisaje cultural declarado Patrimonio Mundial, traen gente todo el año y sobre todo en primavera. Esa gente busca carta, precio, terraza y si hay mesa. Una web lenta con la carta en un PDF que no se lee pierde la reserva.
 X: Dos públicos distintos :: Los vecinos te buscan entre semana y los visitantes el sábado. Se pueden atender los dos con una web bien organizada: menú del día y encargos para unos, idiomas, cómo llegar desde el tren y reserva para otros.
 S: paginas-web :: Carta fácil de actualizar, reservas propias y versión en inglés bien traducida.
@@ -131,7 +131,7 @@ H: Diseño web, software y ciberseguridad en Getafe
 L: Hacemos webs, software a medida y auditorías de seguridad para empresas de Getafe. En una ciudad con industria aeronáutica, universidad y grandes polígonos, los clientes preguntan por la web y también por cómo proteges sus datos.
 X: Proveedores de empresas grandes :: Quien trabaja para una multinacional recibe cuestionarios de seguridad cada vez más largos. Te ayudamos a contestarlos sin inventar nada: revisamos accesos, copias, correo y nube, corregimos lo que falte y lo dejamos documentado.
 X: Ideas que salen de la universidad :: Si estás montando un producto digital, lo difícil es decidir qué se queda fuera de la primera versión. Te ayudamos a recortarla, a construirla segura y a tener algo que enseñar a clientes e inversores.
-S: ciberseguridad :: Auditoría, pentesting y revisión de AWS con informe para tu cliente.
+S: ciberseguridad :: Buscamos fallos en tu web o tu aplicación y te damos un informe para tu cliente.
 S: saas :: Primera versión con cobro real y buena base técnica.
 S: software-a-medida :: Paneles y herramientas internas para equipos de producción y oficina.
 Q: ¿Me sirve vuestro informe ante un cliente que pide garantías? :: Describe qué se ha revisado, qué se encontró y qué se ha corregido. No sustituye a una certificación oficial, y ayuda a responder a la mayoría de cuestionarios.

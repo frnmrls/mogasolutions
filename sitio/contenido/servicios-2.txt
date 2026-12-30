@@ -1,25 +1,25 @@
-# seo | Posicionamiento SEO | google | seo
+# seo | Salir en Google (SEO) | google | seo
 T: SEO local en Seseña, La Sagra y sur de Madrid
 D: Posicionamiento en Google para negocios de Seseña, La Sagra y el sur de Madrid: técnica, contenidos y SEO local, con informe mensual.
 H: Que te encuentren cuando buscan justo lo que haces
-L: Trabajamos el posicionamiento de tu web en Google: la parte técnica, las páginas que faltan y las búsquedas de tu zona. Cada mes recibes un informe sencillo con lo que se ha hecho y lo que ha cambiado.
+L: Mejoramos tu web para que Google la entienda y la enseñe a quien busca lo que haces. A eso se le llama SEO. Trabajamos la parte técnica, las páginas que faltan y las búsquedas de tu zona. Cada mes recibes un informe sencillo con lo que se ha hecho y lo que ha cambiado.
 C: Tu web, preparada para las búsquedas de tu zona, y un informe que habla de llamadas y no de siglas.
 G: Las mejoras hechas en tu web
 G: Un informe sencillo cada mes
 F: Google entiende mejor qué ofreces y dónde
 F: Ves cada mes qué se ha hecho y qué ha cambiado
 I: Estudio de búsquedas :: Qué escribe la gente cuando necesita lo tuyo, en qué pueblos y con cuánta competencia. De ahí sale el plan.
-I: SEO técnico :: Velocidad, errores de rastreo, páginas duplicadas, datos estructurados y versión móvil.
+I: Que Google pueda leerla :: Que cargue rápido, que no haya páginas repetidas o rotas y que se vea bien en el móvil.
 I: Páginas que faltan :: Una por servicio y una por zona donde de verdad trabajes, con contenido propio en cada una.
-I: SEO local :: Ficha de Google, reseñas, directorios y coherencia de nombre, dirección y teléfono en todas partes.
+I: Búsquedas de tu zona :: Tu ficha del mapa, las reseñas y que tu nombre, dirección y teléfono sean iguales en todas partes.
 I: Contenidos útiles :: Respuestas a lo que preguntan tus clientes. Menos artículos, y que alguien los quiera leer.
-I: Asistentes de IA :: Estructuramos la información para que buscadores y asistentes puedan citarla: respuestas directas, datos claros y autoría.
-I: Medición :: Llamadas, formularios, clics en «cómo llegar» y posición por búsqueda y municipio.
+I: Asistentes de inteligencia artificial :: Escribimos la información de forma clara para que también ellos puedan encontrarte y citarte.
+I: Medición :: Llamadas, formularios, clics en «cómo llegar» y en qué puesto sales en cada búsqueda y pueblo.
 I: Informe mensual :: Lo hecho, lo que ha cambiado y lo siguiente. Media página.
 V: Por dónde empezar
 v: Revisión completa de tu web :: Quieres saber qué falla antes de gastar. Te llevas una lista ordenada por importancia que puede aplicar cualquiera. :: 1 semana
-v: SEO local :: Tus clientes están a menos de media hora y buscas llamadas, visitas o citas. :: Mes a mes
-v: SEO local con artículos :: Además de cuidar la ficha y la web, quieres responder a lo que preguntan tus clientes. Dos artículos al mes. :: Mes a mes
+v: Trabajo mensual en Google :: Tus clientes están a menos de media hora y buscas llamadas, visitas o citas. :: Mes a mes
+v: Con dos artículos al mes :: Además de cuidar la ficha y la web, quieres responder por escrito a lo que preguntan tus clientes. :: Mes a mes
 P: Foto de salida :: Apuntamos dónde estás hoy en cada búsqueda, para poder comparar sin trampas.
 P: Arreglos técnicos :: Lo primero es que Google pueda leer la web sin tropezar.
 P: Páginas y ficha :: Creamos o mejoramos las que más negocio pueden traer.
@@ -28,15 +28,15 @@ E: Cuánta competencia hay en tu sector y tu zona
 E: Cuántos servicios y municipios quieres cubrir
 E: El estado de la web al empezar
 E: Quién escribe los contenidos
-N: Necesitas clientes esta semana. El SEO tarda meses; para eso son mejores los anuncios o llamar a tu cartera.
-N: Tu web no convierte. Llevar más visitas a una página que no convence es tirar el dinero: primero se arregla la web.
-Q: ¿Cuánto tarda el SEO en dar resultado? :: En búsquedas locales con poca competencia se empiezan a ver cambios en uno a tres meses. En sectores disputados, de seis meses en adelante. Depende también de la antigüedad y el estado de tu web.
+N: Necesitas clientes esta semana. Este trabajo tarda meses; para eso son mejores los anuncios o llamar a tu cartera.
+N: Tu web no consigue que te llamen. Llevar más visitas a una página que no convence es tirar el dinero: primero se arregla la web.
+Q: ¿Cuánto se tarda en notar? :: En búsquedas locales con poca competencia se empiezan a ver cambios en uno a tres meses. En sectores disputados, de seis meses en adelante. Depende también de la antigüedad y el estado de tu web.
 Q: ¿Garantizáis el primer puesto? :: No, y nadie puede hacerlo: el orden lo decide Google. Garantizamos el trabajo acordado y que verás los datos, suban o bajen.
-Q: ¿Qué diferencia hay entre SEO y SEO local? :: El SEO local se centra en las búsquedas con intención de cercanía, como «fontanero en Valdemoro» o «dentista cerca de mí». Ahí pesan mucho la ficha de Google, las reseñas y la distancia.
+Q: ¿Qué significan SEO y SEO local? :: SEO es preparar una web para que Google la enseñe. El SEO local se centra en quien busca algo cerca, como «fontanero en Valdemoro» o «dentista cerca de mí». Ahí pesan mucho la ficha de Google, las reseñas y la distancia.
 Q: ¿Sirve hacer una página por cada pueblo? :: Sirve si trabajas allí y tienes algo propio que contar de cada sitio. Copiar la misma página cambiando el nombre no aporta nada y Google puede tratarlo como contenido de baja calidad.
 Q: ¿Hay permanencia? :: No. Te pedimos paciencia, que es distinto. Todo lo que se hace en tu web se queda en tu web.
-Q: ¿Hacéis también anuncios en Google? :: No entran en el SEO local. Si crees que te hacen falta, lo hablamos y te damos un presupuesto aparte.
-Q: ¿Cuánto cuesta el SEO local? :: {p:SEO local}, sin permanencia. Cada mes entran dos publicaciones en tu ficha, las respuestas a las reseñas, una mejora en tu web y un informe.
+Q: ¿Hacéis también anuncios en Google? :: No entran en la cuota. Si crees que te hacen falta, lo hablamos y te damos un presupuesto aparte.
+Q: ¿Cuánto cuesta? :: {p:Trabajo mensual en Google (SEO local)}, sin permanencia. Cada mes entran dos publicaciones en tu ficha, las respuestas a las reseñas, una mejora en tu web y un informe.
 R: google-maps, paginas-web, automatizaciones
 
 # google-maps | Google Maps y reseñas | google | maps
@@ -54,11 +54,11 @@ I: Categorías y servicios :: Es lo que más influye en para qué búsquedas apa
 I: Zona de trabajo :: Si vas a casa del cliente, configuramos la zona sin publicar tu domicilio.
 I: Fotos :: Elegimos entre las que nos envías y las subimos con el tamaño y el orden correctos.
 I: Sistema de reseñas :: Enlace corto, código QR para el mostrador y un mensaje que puedes mandar al terminar cada trabajo.
-I: Respuestas :: Te dejamos modelos para contestar, también a las malas. Si prefieres que contestemos nosotros, entra en el SEO local.
+I: Respuestas :: Te dejamos modelos para contestar, también a las malas. Si prefieres que contestemos nosotros, entra en el trabajo mensual en Google.
 I: Medición :: Te enseñamos dónde ver las llamadas, las rutas y las visitas que llegan desde la ficha.
 V: Cómo lo prefieres
 v: Puesta a punto :: Una vez y la llevas tú. Incluye una guía de una página. :: 3 a 5 días
-v: Gestión mensual :: Publicaciones, fotos, respuestas y seguimiento. Va dentro del SEO local. :: Mes a mes
+v: Gestión mensual :: Publicaciones, fotos, respuestas y seguimiento. Va dentro del trabajo mensual en Google. :: Mes a mes
 P: Revisión :: Comparamos tu ficha con las que salen por encima.
 P: Ajuste :: Completamos y corregimos todo lo que se puede tocar.
 P: Reseñas :: Te damos el enlace, el cartel con QR y el mensaje.
@@ -66,8 +66,8 @@ P: Entrega :: Te explicamos cómo mantenerla en diez minutos.
 E: Si la ficha existe y está a tu nombre
 E: Cuántos locales tienes
 E: Si quieres gestión mensual o solo la puesta a punto
-N: Vendes solo por internet a toda España y nadie te busca «cerca». Tu sitio es el SEO o la tienda.
-Q: ¿Se puede borrar una reseña negativa? :: Solo Google puede retirarla, y solo si incumple sus normas: insultos, publicidad, conflicto de interés o si no es de un cliente. Te ayudamos a denunciarla cuando corresponde y a contestarla bien cuando no.
+N: Vendes solo por internet a toda España y nadie te busca «cerca». Te conviene más mejorar la web o abrir una tienda online.
+Q: ¿Se puede borrar una reseña negativa? :: Solo Google puede retirarla, y solo si incumple sus normas: insultos, publicidad, interés de un competidor o si no la ha escrito un cliente. Te ayudamos a denunciarla cuando corresponde y a contestarla bien cuando no.
 Q: ¿Compráis reseñas? :: No. Va contra las normas de Google, puede costarte la ficha y además engaña a tus clientes.
 Q: Trabajo desde casa. ¿Puedo tener ficha? :: Sí, como negocio de servicio en una zona. Se verifica tu dirección, pero no se muestra.
 Q: ¿Es gratis la ficha de Google? :: Sí, Google no cobra por ella. Si alguien te llama diciendo que hay que pagar para mantenerla, desconfía.
@@ -77,9 +77,9 @@ R: seo, paginas-web, diseno-de-marca
 
 # software-a-medida | Software a medida | software | medida
 T: Desarrollo de software a medida para empresas
-D: Programas y aplicaciones web a medida para pymes: órdenes de trabajo, reservas, almacén o presupuestos. Por fases, con el código a tu nombre.
+D: Programas y aplicaciones web a medida para pymes: órdenes de trabajo, reservas, almacén o presupuestos. Por fases y de tu propiedad.
 H: El programa que tu negocio lleva años haciendo en Excel
-L: Desarrollamos aplicaciones web a medida para empresas que ya no caben en una hoja de cálculo: órdenes de trabajo, presupuestos, almacén o reservas. Empezamos por la parte que más tiempo os quita y crecemos desde ahí.
+L: Hacemos programas a medida, que se abren en el navegador, para empresas que ya no caben en una hoja de cálculo: órdenes de trabajo, presupuestos, almacén o reservas. Empezamos por la parte que más tiempo os quita y crecemos desde ahí.
 C: El programa se adapta a cómo trabajáis. Solo lleva lo que usáis cada día.
 G: El programa en marcha
 G: Tus datos dentro
@@ -89,15 +89,15 @@ F: Sabes en qué punto está cada encargo
 I: Análisis en tu sitio :: Nos sentamos con quien hace el trabajo. Lo que cuenta la dirección y lo que pasa en el taller no siempre coincide.
 I: Primera versión útil :: Una parte pequeña que ya ahorra tiempo, en uso real, antes de seguir invirtiendo.
 I: Usuarios y permisos :: Cada persona ve y toca lo suyo. Queda registrado quién cambió qué.
-I: Traslado de datos :: Limpiamos y pasamos vuestras hojas de cálculo o vuestro Access, con duplicados resueltos.
+I: Traslado de datos :: Pasamos lo que tenéis en hojas de cálculo o en otro programa, y quitamos lo repetido.
 I: Conexiones :: Facturación, contabilidad, correo, WhatsApp, calendario, tienda. Si el otro programa lo permite, se conecta.
 I: Desde cualquier sitio :: Funciona en el navegador del ordenador, la tableta y el móvil, sin instalar nada.
-I: Seguridad desde el diseño :: Permisos mínimos, datos cifrados, copias y revisión del código antes de publicarlo.
-I: Documentación :: Manual corto para tu equipo y documentación técnica para que otro programador pueda continuar.
+I: Seguridad desde el principio :: Cada persona entra solo a lo suyo, hay copias y se buscan fallos antes de ponerlo en marcha.
+I: Documentación :: Un manual corto para tu equipo y otro técnico, para que cualquier programador pueda continuar.
 V: Lo que más nos piden
 v: Órdenes y partes :: Talleres, instaladores, reformas, mantenimiento. Del aviso a la factura sin copiar datos. :: 5 a 10 semanas
 v: Presupuestos :: Tarifas con muchas combinaciones que hoy solo sabe calcular una persona. :: 4 a 8 semanas
-v: Almacén y pedidos :: Entradas, salidas, trazabilidad y avisos de mínimos. :: 6 a 12 semanas
+v: Almacén y pedidos :: Qué entra, qué sale, de dónde viene cada cosa y un aviso cuando queda poco. :: 6 a 12 semanas
 P: Vemos cómo trabajáis :: Un día con el equipo suele valer más que diez reuniones.
 P: Boceto que se puede tocar :: Probáis las pantallas antes de que exista el programa.
 P: Fases cortas :: Cada dos semanas hay algo nuevo que usar y opinar.
@@ -106,22 +106,22 @@ P: Evolución :: Correcciones, mejoras y mantenimiento, con las horas a la vista
 E: Cuántas pantallas y cuántos tipos de usuario hay
 E: Con cuántos programas tiene que hablar
 E: El estado de los datos que ya tenéis
-E: Lo que debe pasar cuando algo falla: sin cobertura, duplicados, cambios a la vez
+E: Los casos raros: quedarse sin cobertura o que dos personas cambien lo mismo a la vez
 N: Existe un programa que hace el ochenta por ciento de lo que necesitas por una cuota razonable. Úsalo, y si acaso te conectamos el resto.
 N: Todavía no tenéis claro el proceso. Un programa no ordena un desorden, solo lo hace más rápido.
 Q: ¿Cuánto cuesta un software a medida? :: Una herramienta web para una tarea concreta, con hasta 3 pantallas, {p:Programa a medida}. Un programa para llevar tus clientes, {p:Programa a medida/2}. Sube con más pantallas, permisos o datos que importar. Un sistema para toda la empresa es otra cosa, por eso lo partimos en fases con precio cerrado cada una, y puedes parar al final de cualquiera con algo que funciona.
-Q: ¿De quién es el código? :: Tuyo, una vez pagado. Te lo entregamos en un repositorio con su documentación.
-Q: ¿Y si dejáis de estar disponibles? :: Usamos tecnologías comunes y dejamos todo documentado para que otro profesional pueda seguir. Es una pregunta que deberías hacer a cualquier proveedor.
+Q: ¿De quién es el programa? :: Tuyo, una vez pagado. Te entregamos todos sus archivos y las instrucciones para continuarlo.
+Q: ¿Y si dejáis de estar disponibles? :: Usamos herramientas conocidas y lo dejamos todo explicado por escrito para que otro profesional pueda seguir. Es una pregunta que deberías hacer a cualquier proveedor.
 Q: ¿Tenemos que dejar de usar Excel? :: No de golpe. Muchas veces lo primero es que Excel siga ahí y el programa recoja lo importante. Cuando el equipo se fía, se deja solo.
 Q: ¿Cumplirá con la factura verificable (VeriFactu)? :: Si el programa emite facturas, tiene que cumplir el reglamento de sistemas de facturación. Lo más sensato para una pyme es conectar tu software con un programa de facturación ya adaptado, y es lo que solemos proponer.
-Q: ¿Funciona sin internet? :: Se puede preparar para trabajar sin cobertura y sincronizar después. Se decide al principio, porque cambia bastante el desarrollo.
+Q: ¿Funciona sin internet? :: Se puede preparar para trabajar sin cobertura y enviar los datos después. Se decide al principio, porque cambia bastante el trabajo y el precio.
 R: crm, aplicaciones-moviles, automatizaciones
 
-# crm | CRM: clientes y presupuestos | software | crm
+# crm | Clientes y presupuestos (CRM) | software | crm
 T: CRM para pymes: clientes y presupuestos en orden
 D: Un programa para llevar tus clientes y presupuestos, con el siguiente paso siempre apuntado. A medida desde {s:Programa a medida/2}, o adaptado de uno del mercado.
 H: Que ningún presupuesto se quede sin llamar
-L: Montamos el programa donde llevas tus clientes: quién es cada uno, qué presupuesto tiene y cuándo toca llamarle. Si uno del mercado te sirve, lo adaptamos por horas. Si no, lo hacemos a medida.
+L: Montamos el programa donde llevas tus clientes, que suele llamarse CRM: quién es cada uno, qué presupuesto tiene y cuándo toca llamarle. Si uno del mercado te sirve, lo adaptamos por horas. Si no, lo hacemos a medida.
 C: Clientes y presupuestos en un solo sitio, con el siguiente paso siempre apuntado.
 G: El programa en marcha
 G: Tus clientes dentro
@@ -132,7 +132,7 @@ I: Ficha de cliente completa :: Llamadas, correos, presupuestos y notas en orden
 I: Seguimiento de presupuestos :: Cada uno con su estado y la fecha del próximo contacto. Se acabó el «se me pasó llamarle».
 I: Avisos :: Presupuestos sin respuesta, contratos que renuevan y clientes que llevan meses sin comprar.
 I: Permisos :: Cada persona ve lo suyo, y queda apuntado quién cambió qué.
-I: Tus datos actuales :: Pasamos la hoja de clientes que ya tienes, con los duplicados resueltos.
+I: Tus datos actuales :: Pasamos la hoja de clientes que ya tienes, sin nombres repetidos.
 I: Conexiones :: Con tu correo, tu calendario o tu programa de facturas, si lo permiten.
 V: Qué te conviene
 v: Uno del mercado :: Tu forma de vender es bastante común. Lo configuramos por horas y formamos al equipo. :: 1 a 3 semanas
@@ -146,8 +146,8 @@ E: Las conexiones con otros programas
 E: Los datos que haya que traer
 N: Sois dos personas y una lista de veinte clientes. Una hoja compartida bien hecha os basta hoy.
 N: Quieres llevar también almacén, compras y contabilidad. Para eso hay programas de gestión completos en el mercado, y te saldrán mejor que uno a medida.
-Q: ¿Cuánto cuesta un CRM a medida? :: {p:Programa a medida/2}. Sube con más pantallas, permisos o datos que importar, y tienes el precio final por escrito antes de empezar.
-Q: ¿Trabajáis con HubSpot o Holded? :: Sí, podemos configurarlos y conectarlos por horas. Si uno te sirve casi tal cual, te lo diremos antes de proponer nada a medida.
+Q: ¿Cuánto cuesta un programa de clientes a medida? :: {p:Programa a medida/2}. Sube con más pantallas, permisos o datos que importar, y tienes el precio final por escrito antes de empezar.
+Q: ¿Trabajáis con HubSpot o Holded? :: Son dos programas conocidos para llevar clientes. Sí, podemos configurarlos y conectarlos por horas. Si uno te sirve casi tal cual, te lo diremos antes de proponer nada a medida.
 Q: ¿El equipo lo usará de verdad? :: Es el mayor riesgo. Por eso empezamos con pocas pantallas, pedimos solo los datos necesarios y corregimos con lo que nos dice quien lo usa.
 Q: ¿Puedo ver los datos desde el móvil? :: Sí, con los permisos que decidas para cada persona.
 Q: ¿Qué pasa con mis datos si lo dejo? :: Te los exportamos en un formato que se pueda abrir en otro programa.
@@ -161,77 +161,77 @@ L: Diseñamos y programamos aplicaciones para iPhone y Android, las publicamos e
 C: Aplicaciones para iPhone y Android, desde el diseño hasta la publicación en las tiendas.
 G: La aplicación publicada
 G: Las cuentas a tu nombre
-G: El código
+G: Todos los archivos de la aplicación
 F: Funciona en Android e iPhone
 F: La función acordada está probada antes de publicar
-I: Diseño de cada pantalla :: Un prototipo que puedes tocar en tu propio móvil antes de programar.
-I: Una base para los dos sistemas :: Compartimos el código entre iPhone y Android siempre que se pueda, para no pagar dos aplicaciones.
+I: Diseño de cada pantalla :: Un modelo de prueba que puedes tocar en tu propio móvil antes de programar.
+I: Una base para los dos sistemas :: Se programa una vez para iPhone y Android siempre que se pueda, para no pagar dos aplicaciones.
 I: Funciones del teléfono :: Cámara, ubicación, avisos, huella, firma en pantalla y lector de códigos.
 I: Trabajo sin cobertura :: La app guarda y envía cuando vuelve la señal. Imprescindible en obra, sótanos y campo.
-I: Panel de gestión :: La parte de oficina: usuarios, contenidos, envíos y datos.
+I: Pantalla para la oficina :: Desde el ordenador: usuarios, contenidos, envíos y datos.
 I: Publicación en las tiendas :: Fichas, capturas, permisos y revisión de Apple y Google, con las cuentas a tu nombre.
-I: Seguridad :: Sesiones, cifrado y permisos mínimos. Una app que pide más de lo que necesita pierde la confianza y puede ser rechazada.
+I: Seguridad :: Los datos viajan protegidos y la app pide solo los permisos que usa. Una app que pide más de lo que necesita pierde la confianza y puede ser rechazada.
 I: Mantenimiento :: Cada año salen versiones nuevas de los sistemas y hay que ponerse al día.
 V: Qué tipo de app encaja
 v: Web instalable :: Se abre desde un icono, funciona en todos los móviles y no pasa por las tiendas. Suele bastar para uso interno. :: 3 a 6 semanas
 v: App para tu equipo :: Partes de trabajo, rutas, fichajes, inventario o fotos de obra. :: 6 a 12 semanas
-v: App para clientes :: Reservas, pedidos, fidelización o contenido propio. :: Desde 3 meses
+v: App para clientes :: Reservas, pedidos, puntos por compras o contenido propio. :: Desde 3 meses
 P: ¿App o web? :: Lo primero que decidimos, con los costes de cada opción.
-P: Prototipo :: Lo pruebas en tu móvil y se lo enseñas a dos o tres personas que vayan a usarla.
+P: Modelo de prueba :: Lo tocas en tu móvil y se lo enseñas a dos o tres personas que vayan a usarla.
 P: Desarrollo por versiones :: Recibes versiones de prueba para instalar mientras avanza.
 P: Publicación :: Preparamos las fichas y respondemos a la revisión de las tiendas.
 P: Seguimiento :: Fallos, opiniones y siguientes mejoras.
 E: Si es para uno o para los dos sistemas
 E: Si funciona sin conexión
-E: El panel de gestión y las conexiones con otros programas
+E: La pantalla para la oficina y las conexiones con otros programas
 E: Pagos dentro de la app, mapas, mensajería
 N: Quieres una app porque la tiene la competencia. Si tus clientes la abrirían dos veces al año, es mejor una buena web.
 Q: ¿Cuánto cuesta hacer una app? :: Una aplicación sencilla para Android e iPhone, {p:Aplicación móvil}. Es más que una web porque hay que diseñar, programar, probar en muchos móviles y mantenerla. Una versión pequeña con lo esencial permite empezar con una inversión controlada y ampliar cuando la gente la use.
 Q: ¿Qué cobran Apple y Google? :: Apple cobra una cuota anual de 99 dólares por la cuenta de desarrollador y Google un pago único de 25. Si vendes contenido digital dentro de la app, además se quedan una comisión.
-Q: ¿La app será mía? :: Sí. Las cuentas de las tiendas se crean a tu nombre y el código es tuyo cuando está pagado.
+Q: ¿La app será mía? :: Sí. Las cuentas de las tiendas se crean a tu nombre y la aplicación es tuya cuando está pagada.
 Q: ¿Cuánto tarda en publicarse? :: La revisión de las tiendas suele resolverse en pocos días, aunque pueden pedir cambios. Lo contamos en el calendario.
 Q: ¿Puedo empezar por una web y luego hacer la app? :: Sí, y muchas veces es lo más prudente. Si se diseña bien, la app aprovecha los mismos datos.
 Q: ¿Hay que mantenerla? :: Sí. Los sistemas cambian cada año y una app abandonada acaba fallando o desaparece de la tienda.
 R: software-a-medida, saas, inteligencia-artificial
 
-# saas | SaaS y productos digitales | software | saas
+# saas | Aplicaciones por suscripción (SaaS) | software | saas
 T: Desarrollo de SaaS y productos digitales
-D: Convertimos tu idea en una aplicación por suscripción: registro, planes, cobros, panel y métricas. Primero una versión pequeña que ya se pueda vender.
+D: Convertimos tu idea en una aplicación por suscripción: altas de clientes, planes, cobros y estadísticas. Primero una versión pequeña que ya se pueda vender.
 H: Tu idea de producto, convertida en algo que se puede vender
-L: Diseñamos y programamos aplicaciones por suscripción, desde el primer boceto hasta los cobros recurrentes. Empezamos por una versión pequeña que resuelva un solo problema y se pueda enseñar a clientes reales cuanto antes.
+L: Diseñamos y programamos aplicaciones por suscripción, desde el primer boceto hasta el cobro de cada mes. Empezamos por una versión pequeña que resuelva un solo problema y se pueda enseñar a clientes reales cuanto antes.
 C: Diseñamos y programamos tu aplicación por suscripción, empezando por una versión que ya se pueda vender.
 G: Una primera versión con registro y cobro
-G: Un panel para llevar a tus clientes
-G: El código
+G: Una pantalla para llevar a tus clientes
+G: Todos los archivos de la aplicación
 F: Puedes enseñarla y cobrarla
 F: Decides lo siguiente con clientes reales delante
 I: Definición del producto :: Qué hace la primera versión y, sobre todo, qué se queda fuera.
-I: Diseño de la experiencia :: Registro, primer uso, panel y ajustes. Que alguien nuevo llegue solo a lo que le interesa.
-I: Suscripciones y cobros :: Planes, pruebas gratuitas, cupones, impagos y facturas, con Stripe o similar.
+I: Fácil desde el primer día :: Cómo se da de alta, qué ve primero y dónde está cada cosa. Que alguien nuevo llegue solo a lo que le interesa.
+I: Suscripciones y cobros :: Planes, pruebas gratuitas, cupones, impagos y facturas, con un servicio de cobro como Stripe.
 I: Cuentas y equipos :: Empresas, usuarios, permisos e invitaciones, con los datos de cada cliente separados.
-I: Panel de administración :: Altas, bajas, soporte y actividad, sin tener que pedir datos a un programador.
+I: Tu pantalla de control :: Altas, bajas, soporte y actividad, sin tener que pedir datos a un programador.
 I: Página de venta :: La web que explica el producto, con precios y registro.
-I: Infraestructura en la nube :: Preparada para crecer y con el gasto vigilado, porque una mala configuración se nota en la factura.
-I: Seguridad y cumplimiento :: Lo que te van a preguntar las empresas antes de contratarte: accesos, copias, cifrado y registro.
+I: Preparada para crecer :: Si entran muchos clientes, aguanta. Y se vigila el gasto, que se paga según el uso.
+I: Seguridad y cumplimiento :: Lo que te van a preguntar las empresas antes de contratarte: quién entra, qué copias hay y cómo se protegen los datos.
 V: En qué punto estás
-v: Tengo una idea :: Hacemos un prototipo navegable para enseñarlo y saber si alguien pagaría. :: 2 a 3 semanas
+v: Tengo una idea :: Hacemos un modelo que se puede tocar, para enseñarlo y saber si alguien pagaría. :: 2 a 3 semanas
 v: Quiero lanzarlo :: Primera versión con registro, cobro y la función principal. :: 2 a 4 meses
-v: Ya lo tengo y no crece :: Revisión del código, la seguridad y el uso, y plan de mejoras. :: Revisión en 2 semanas
+v: Ya lo tengo y no crece :: Revisamos cómo está hecha, si es segura y qué usa la gente, y te damos un plan. :: Revisión en 2 semanas
 P: Una función :: Buscamos la única que haría pagar a un cliente.
-P: Prototipo :: Se enseña a personas que podrían comprarlo.
+P: Modelo de prueba :: Se enseña a personas que podrían comprarlo.
 P: Primera versión :: Corta, estable y con cobro real.
 P: Aprender :: Miramos qué usan, qué ignoran y dónde se van.
-P: Crecer :: Funciones, rendimiento y soporte según los datos.
+P: Crecer :: Se añade lo que la gente pide y usa.
 E: El tamaño de la primera versión
 E: Las conexiones con otros servicios
 E: Los requisitos legales del sector
 E: Si necesita aplicación móvil
 N: Aún no has hablado con ningún posible cliente. Hazlo antes de programar nada; te ayudamos a preparar las preguntas.
-Q: ¿Cuánto cuesta una primera versión? :: {p:Producto online}. Incluye una función principal, registro de usuarios, un plan de pago y un panel básico. Cada función nueva suma, y el alojamiento, las comisiones y el mantenimiento van aparte.
+Q: ¿Cuánto cuesta una primera versión? :: {p:Producto online}. Incluye una función principal, registro de usuarios, un plan de pago y una pantalla básica para que lo gestiones. Cada función nueva suma, y el alojamiento, las comisiones y el mantenimiento van aparte.
 Q: ¿Qué es un SaaS? :: Un programa que se usa por internet y se paga por suscripción, sin instalar nada. Un programa de facturación online o una herramienta de reservas por cuota mensual son SaaS.
 Q: ¿Firmáis confidencialidad? :: Sí, antes de que nos cuentes los detalles si lo prefieres.
 Q: ¿Pedís una parte de la empresa? :: No. Cobramos por el trabajo y el producto es tuyo.
-Q: ¿Cuánto cuesta mantenerlo funcionando? :: Al principio, poco: servidores, correo y pasarela de pago. Sube con los usuarios. Te damos una estimación por tramos antes de empezar.
+Q: ¿Cuánto cuesta mantenerlo funcionando? :: Al principio, poco: el alojamiento, el correo y la comisión por cobrar. Sube con los usuarios. Te damos una estimación antes de empezar.
 Q: ¿Y si la idea no funciona? :: Es una posibilidad real. Por eso la primera versión es pequeña: se aprende pronto y con menos dinero en juego.
-Q: ¿Podéis coger un proyecto que empezó otro equipo? :: Sí, después de revisar el código. Te decimos si conviene seguir, reordenar o volver a empezar.
+Q: ¿Podéis coger un proyecto que empezó otro equipo? :: Sí, después de revisar lo que hay hecho. Te decimos si conviene seguir, reordenar o volver a empezar.
 R: software-a-medida, aplicaciones-moviles, iso-27001

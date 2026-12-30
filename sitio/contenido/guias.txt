@@ -20,7 +20,7 @@ Una web de una página, {p:Web de una página}. Una de hasta 5 páginas, {p:Web 
 - ¿Qué pasa con la web si cambio de proveedor?
 - ¿Cuántas rondas de cambios entran?
 - ¿Quién escribe los textos?
-- ¿Qué incluye el SEO, dicho con ejemplos?
+- ¿Qué haréis para que salga en Google (SEO), dicho con ejemplos?
 - ¿Quién contesta si se cae un domingo?
 ## Cuándo no gastar todavía
 Si estás probando una idea, una ficha de Google completa y un perfil cuidado pueden servirte los primeros meses. La web tiene sentido cuando ya sabes qué vendes y a quién.
@@ -34,11 +34,11 @@ L: Un buen presupuesto se reconoce porque podrías enseñárselo a otra persona 
 - Quién aporta textos, fotos y traducciones.
 - Fechas, y desde cuándo cuentan.
 - Rondas de cambios incluidas y precio de las siguientes.
-- Propiedad del dominio, del diseño y del código.
+- De quién serán el dominio, el diseño y la propia web.
 - Garantía: qué errores se corrigen gratis y durante cuánto tiempo.
 - Gastos que siguen después, con su importe.
 ## Frases que piden una aclaración
-«SEO incluido» puede ser un trabajo de semanas o un complemento instalado. «Web autogestionable» no dice qué podrás tocar. «Integración con tu programa» debería explicar qué dato pasa, en qué dirección y qué ocurre si falla. «Diseño exclusivo» debería poder demostrarse con un boceto.
+«SEO incluido» quiere decir que prepararán la web para Google, y puede ser un trabajo de semanas o un complemento instalado. «Web autogestionable» no dice qué podrás tocar. «Integración con tu programa» debería explicar qué dato pasa, en qué dirección y qué ocurre si falla. «Diseño exclusivo» debería poder demostrarse con un boceto.
 ## Ponlos en la misma escala
 Haz una tabla con tres columnas: lo que pides, lo que incluye el primero y lo que incluye el segundo. Suma el coste de los tres primeros años, no solo el de entrada. Muchas veces el barato deja de serlo en la segunda fila.
 ## Y mira cómo te contestan
@@ -49,12 +49,12 @@ T: Dominio, alojamiento y correo explicados sin tecnicismos
 D: Qué es cada cosa, a nombre de quién debe estar, cuánto cuesta y cómo evitar perder tu web o tu correo.
 L: El dominio es tu dirección, el alojamiento es el local y el correo es el buzón. Son tres servicios distintos, se pueden contratar en sitios distintos y los tres deben estar a tu nombre.
 ## El dominio
-Es el nombre, por ejemplo tunegocio.es. Se alquila por años. Quien figura como titular manda sobre él, da igual quién lo pague. Entra en tu proveedor y comprueba que el titular eres tú o tu empresa. Activa la renovación automática y el doble factor: perder un dominio es perder la web y el correo a la vez.
+Es el nombre, por ejemplo tunegocio.es. Se alquila por años. Quien figura como titular manda sobre él, da igual quién lo pague. Entra en tu proveedor y comprueba que el titular eres tú o tu empresa. Activa la renovación automática y la doble verificación: perder un dominio es perder la web y el correo a la vez.
 ## El alojamiento
 Es el ordenador donde vive tu web. Una web pequeña necesita muy poco. Una tienda con movimiento necesita más. Pide siempre copias fuera del propio alojamiento, porque si falla el proveedor también fallan las copias que guarda él.
 ## El correo
 Puede ir con el alojamiento, pero suele dar mejor resultado en un servicio dedicado, como Google Workspace o Microsoft 365. Para que tus mensajes no acaben en spam hay que configurar tres registros:
-- SPF: qué servidores pueden enviar en tu nombre.
+- SPF: quién puede enviar correos en tu nombre.
 - DKIM: una firma que demuestra que el mensaje no se ha tocado.
 - DMARC: qué hacer con los mensajes que no pasan las dos pruebas anteriores.
 ## La hoja que deberías tener
@@ -62,10 +62,10 @@ Un documento con el nombre de cada servicio, dónde está contratado, con qué c
 
 # cambiar-de-web-sin-perder-google | seo
 T: Cómo cambiar de web sin perder posiciones en Google
-D: Pasos para rediseñar o trasladar una web conservando lo ganado en Google: inventario, redirecciones, contenidos y vigilancia.
-L: Una web nueva puede hacerte bajar en Google si cambia las direcciones sin avisar o borra páginas que funcionaban. Se evita con un inventario, redirecciones y unas semanas de atención.
+D: Pasos para rediseñar o trasladar una web conservando lo ganado en Google: la lista de páginas, los cambios de dirección y las semanas siguientes.
+L: Una web nueva puede hacerte bajar en Google si cambia las direcciones sin avisar o borra páginas que funcionaban. Se evita con una lista de tus páginas, llevando cada dirección antigua a la nueva (eso es una redirección) y con unas semanas de atención.
 ## Antes de tocar nada
-Saca la lista de páginas que tiene hoy la web y mira en Google Search Console cuáles reciben visitas. Suelen ser pocas, y a veces son las que nadie esperaba: una entrada antigua, una ficha de producto descatalogado.
+Saca la lista de páginas que tiene hoy la web y mira cuáles reciben visitas en Google Search Console, la herramienta gratuita de Google para dueños de webs. Suelen ser pocas, y a veces son las que nadie esperaba: una entrada antigua, una ficha de producto descatalogado.
 ## Decide página por página
 - Se queda: misma dirección y contenido igual o mejor.
 - Cambia de sitio: redirección permanente (301) a la nueva.
@@ -73,7 +73,7 @@ Saca la lista de páginas que tiene hoy la web y mira en Google Search Console c
 - Desaparece: solo si no trae visitas ni enlaces.
 No redirijas todo a la portada. Para Google es casi lo mismo que borrar.
 ## El día del cambio
-Comprueba que la web nueva no conserva la orden de no aparecer en buscadores que se usa mientras se construye. Es un despiste clásico y puede costar semanas. Envía el mapa del sitio nuevo y prueba a mano las direcciones con más visitas.
+Comprueba que la web nueva no conserva la orden de no aparecer en buscadores que se usa mientras se construye. Es un despiste clásico y puede costar semanas. Envía a Google la lista de páginas nuevas (el mapa del sitio) y prueba a mano las direcciones con más visitas.
 ## Las semanas siguientes
 Es normal ver movimiento. Vigila los errores de páginas no encontradas y corrige los que se repitan. Si a las cuatro o seis semanas una página importante sigue lejos de donde estaba, compara su contenido con el antiguo: casi siempre falta algo.
 
@@ -120,19 +120,19 @@ T: Diez medidas de seguridad para una empresa pequeña
 D: Medidas concretas que puede aplicar cualquier negocio esta semana para evitar los ataques más habituales, ordenadas por lo que protegen.
 L: La mayoría de ataques a empresas pequeñas entra por una contraseña repetida, un correo falso o un programa sin actualizar. Estas diez medidas cubren los tres y casi todas son gratis.
 ## Esta tarde
-- Activa el doble factor en el correo, el banco, el dominio y la web. Mejor con aplicación que con SMS.
+- Activa la doble verificación en el correo, el banco, el dominio y la web: además de la contraseña, pide un código. Mejor con una aplicación que por SMS.
 - Cambia las contraseñas repetidas y usa un gestor.
 - Quita accesos de quien ya no trabaja contigo.
 ## Esta semana
-- Actualiza ordenadores, móviles, router, web y plugins.
+- Actualiza ordenadores, móviles, el aparato de la wifi y la web.
 - Comprueba que hay copia fuera de la oficina y restaura un archivo para probarla.
 - Separa la wifi de clientes de la tuya.
 - Revisa las reglas de reenvío del correo: es donde se esconde quien ya ha entrado.
 ## Este mes
-- Configura SPF, DKIM y DMARC para que no envíen correos en tu nombre.
+- Pide a quien te lleve el correo que configure SPF, DKIM y DMARC, tres ajustes que dificultan enviar correos en tu nombre.
 - Trabaja con usuarios sin permisos de administrador.
 - Escribe en una hoja a quién se llama y qué se hace si hay un ataque.
 ## La regla que evita el fraude de la factura
 Si un proveedor comunica un cambio de cuenta bancaria, se confirma por teléfono, llamando al número que ya tenías y no al que venga en el correo. Siempre, aunque parezca urgente. Sobre todo si parece urgente.
 ## Si ya ha pasado
-Aísla el equipo de la red, cambia claves desde otro, no borres nada y pide ayuda. INCIBE atiende gratis en el 017 a empresas y ciudadanos.
+Aísla el equipo de la red, cambia claves desde otro, no borres nada y pide ayuda. El teléfono público 017, de INCIBE, atiende gratis a empresas y ciudadanos.

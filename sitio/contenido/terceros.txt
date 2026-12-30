@@ -1,0 +1,47 @@
+Lo que el cliente paga a otras empresas. Importes orientativos, sin IVA, consultados en diciembre de 2026
+en las páginas de los fabricantes y de empresas de alojamiento españolas. Revisarlos cada seis meses.
+# clave | nombre | mínimo | máximo | cada cuánto     (los dos primeros números en euros; 0 | 0 si no se puede dar cifra)
+Q: qué es, en una frase
+E: el importe escrito, si no sale de los números
+
+# dominio | El dominio | 10 | 20 | al año
+Q: La dirección de tu web, como tunegocio.es.
+# alojamiento | El alojamiento de una web pequeña | 70 | 150 | al año
+Q: El sitio de internet donde está guardada tu web. Es como el alquiler del local.
+# alojamiento-tienda | El alojamiento de una tienda | 140 | 290 | al año
+Q: Lo mismo, con más capacidad, porque una tienda trabaja más.
+# alojamiento-programa | El alojamiento de un programa o una app | 0 | 0 |
+Q: El sitio donde funciona y guarda los datos.
+E: Depende de cuánta gente lo use. Te damos la cifra antes de empezar
+# correo | El correo de empresa | 5 | 8 | al mes por persona
+Q: Cuentas como hola@tunegocio.es, con el correo de Google o el de Microsoft.
+# tarjeta | La comisión por cobrar | 0 | 0 |
+Q: Lo que se queda el banco o el servicio de cobro cuando un cliente paga con tarjeta o Bizum.
+E: Alrededor del 1,5 % más 0,25 € por venta. En una venta de 40 €, unos 85 céntimos
+# gestor | El gestor de contraseñas | 4 | 4 | al mes por persona
+Q: El programa que guarda las contraseñas de todos en un sitio seguro.
+# copias | El espacio para las copias | 90 | 90 | al año por ordenador
+Q: El sitio, fuera de tu local, donde se guardan tus archivos.
+# equipos | El programa que protege los ordenadores | 3 | 3 | al mes por persona
+Q: La licencia que cobra el fabricante.
+# filtro | El filtro contra páginas de estafa | 0 | 0 |
+Q: La licencia que cobra el fabricante.
+E: Hay opciones gratuitas para negocios pequeños
+# escudo | El escudo de la web | 0 | 0 |
+Q: La licencia que cobra el fabricante.
+E: Hay opciones gratuitas. Si tu web necesita una de pago, unos 20 € al mes
+# datos | El aviso de fuga de datos | 0 | 0 |
+Q: Hace falta una versión de Microsoft 365 o de Google Workspace que lo permita.
+E: Depende de la que ya pagues. Te damos la cifra antes de empezar
+# mensajes | Los mensajes de WhatsApp | 0 | 0 |
+Q: WhatsApp cobra a las empresas por algunos mensajes.
+E: Depende de cuántos envíes. Te damos una estimación y ponemos un tope
+# programas | Los programas que uses | 0 | 0 |
+Q: Algunos cobran por conectarse con otros.
+E: A veces nada. Te damos la cifra antes de empezar
+# tiendas-app | Las cuentas de Apple y Google | 0 | 0 |
+Q: Hacen falta para publicar la aplicación, y van a tu nombre.
+E: Apple, 99 dólares al año. Google, 25 dólares una sola vez
+# certificado | La entidad que da el certificado | 0 | 0 |
+Q: Tiene que ser independiente de quien te prepara.
+E: Pone su precio según tu tamaño. Te conseguimos su presupuesto antes de que decidas

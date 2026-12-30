@@ -25,7 +25,7 @@ P: automatizaciones, inteligencia-artificial
 O: transformacion-digital
 
 # programa | Un programa o una app | Necesito un programa o una app | software-a-medida
-L: Una herramienta hecha para tu forma de trabajar.
+L: Un programa hecho para tu forma de trabajar.
 S: Nuestro Excel solo lo entiende una persona
 S: Se nos olvida llamar a quien pidió presupuesto
 S: Los partes de trabajo llegan tarde y mal
@@ -43,7 +43,7 @@ P: seguridad-empresa, defensa-proactiva, seguridad-web, formacion-phishing
 O: ciberseguridad
 
 # certificado | Una auditoría o un certificado | Me piden una auditoría o un certificado | iso-27001
-L: Demuestra que cuidas la información, con un cuestionario, una prueba o una ISO.
+L: Demuestra a tus clientes que cuidas la información.
 S: Un cliente grande nos pide la ISO 27001
 S: Hay que rellenar un cuestionario de seguridad
 S: Tenemos que probar una aplicación antes de publicarla

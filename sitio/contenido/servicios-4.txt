@@ -9,10 +9,10 @@ G: Claves nuevas
 G: Una copia fuera de la web
 F: Sabes qué está bien y qué no
 F: Las versiones y los accesos quedan ordenados
-I: Accesos :: Usuarios que sobran, contraseñas débiles y paneles sin doble verificación.
-I: Versiones :: WordPress, plugins, tema y servidor, con lo que lleva años sin actualizarse.
+I: Accesos :: Usuarios que sobran, contraseñas débiles y entradas sin doble verificación.
+I: Versiones :: Qué partes de la web llevan años sin actualizarse.
 I: Copias :: Si existen, dónde están y si se pueden restaurar de verdad.
-I: Formularios :: Que no sirvan para enviar spam ni para colar código.
+I: Formularios :: Que nadie pueda usarlos para enviar correo basura o para entrar.
 I: Informe con semáforo :: Rojo para hoy, ámbar para este mes y verde para lo que está bien.
 I: Avisos :: Con el mantenimiento con seguridad sabes si la web se cae, cambia sin motivo o tiene un fallo conocido.
 P: Miramos desde fuera :: El chequeo es gratis y te dice los tres puntos más importantes.
@@ -24,11 +24,11 @@ E: Si vende por internet o guarda datos de clientes
 E: Si hay que limpiarla o solo revisarla
 N: Tu web es una ficha en una plataforma como Wix o Shopify. Casi toda la seguridad la pone la plataforma; revisa los accesos y ya está.
 N: Buscas un sello para colgarlo en la portada. Entregamos un informe de lo que hemos revisado.
-Q: ¿Cómo sé si me han hackeado la web? :: Lo normal es que redirija a páginas raras, que Google muestre un aviso, que aparezcan textos en otro idioma o usuarios que no conoces. A veces no se nota nada desde fuera, y por eso conviene mirarla por dentro.
+Q: ¿Cómo sé si me han hackeado la web? :: Lo normal es que te lleve a páginas raras, que Google muestre un aviso, que aparezcan textos en otro idioma o usuarios que no conoces. A veces no se nota nada desde fuera, y por eso conviene mirarla por dentro.
 Q: ¿Cuánto cuesta limpiar una web hackeada? :: Un WordPress, {p:Limpieza de web hackeada}. Incluye la limpieza, el cambio de claves y pedir a Google que quite el aviso. Si vuelve en 30 días, repetimos gratis. Las tiendas se presupuestan, y el contenido perdido solo se recupera si hay copia.
 Q: ¿Qué hago mientras me contestáis? :: Cambia la contraseña del alojamiento desde otro equipo, no borres archivos y no restaures una copia sin saber de qué día es. Si guardas datos de clientes, avisa a tu asesor.
 Q: ¿Vigiláis las 24 horas? :: Las comprobaciones automáticas funcionan todo el día. Una persona las atiende en horario de trabajo, y ese horario queda por escrito.
-Q: ¿Qué diferencia hay entre la revisión y la auditoría? :: En la revisión entramos con tu acceso y miramos si la web está bien configurada, si carga rápido y si Google la entiende. En la auditoría buscamos fallos en la parte pública, los comprobamos a mano y te los explicamos en una reunión. Las zonas con usuarios necesitan un pentesting.
+Q: ¿Qué diferencia hay entre la revisión y la auditoría? :: En la revisión entramos con tu acceso y miramos si la web está bien configurada, si carga rápido y si Google la entiende. En la auditoría buscamos fallos en la parte pública, los comprobamos a mano y te los explicamos en una reunión. Si la web tiene usuarios con contraseña, hace falta una prueba de ataque (pentesting).
 R: mantenimiento-web, wordpress, seguridad-empresa
 
 # seguridad-empresa | Seguridad para tu negocio | seguridad | fraude
@@ -42,24 +42,24 @@ G: Las copias en marcha
 G: Una prueba de recuperación
 F: Entrar exige algo más que la contraseña
 F: Has visto recuperar un archivo de verdad
-I: Correo que no se suplanta :: Configuramos SPF, DKIM y DMARC para que otros servidores rechacen mensajes falsos con tu dominio.
-I: Cuentas con doble verificación :: Banco, correo, redes y alojamiento. Y un gestor para dejar de apuntar claves en una libreta.
+I: Correo que no se suplanta :: Lo configuramos para que se rechacen los mensajes falsos que usan tu dirección.
+I: Cuentas con doble verificación :: Para entrar hace falta la contraseña y un código en tu móvil. Y un gestor de contraseñas para dejar de apuntar claves en una libreta.
 I: Copias que vuelven :: Las configuramos y recuperamos un archivo delante de ti.
-I: Wifi y router :: Clave nueva y red aparte para clientes. Se hace por horas, en tu local.
-I: Equipos :: Cifrado y bloqueo, por si un portátil se queda en un taxi. También por horas.
-I: Microsoft 365 o Google Workspace :: Quién entra, qué permisos tiene y qué archivos están compartidos con cualquiera.
+I: La wifi :: Clave nueva y red aparte para clientes. Se hace por horas, en tu local.
+I: Portátiles y móviles :: Que nadie pueda leer lo que hay dentro si se pierden. También por horas.
+I: Tu Microsoft 365 o tu Google de empresa :: Quién entra, qué permisos tiene y qué archivos están compartidos con cualquiera.
 P: Una charla corta :: Qué usas, quién entra y qué pasaría si mañana no arrancara nada.
 P: Lo urgente :: Correo, doble verificación y copias. Es lo que más problemas evita.
 P: El equipo :: Explicamos a cada persona cómo usarlo y qué hacer si algo va mal.
 P: Una hoja para ti :: Qué se ha hecho, dónde está cada cosa y qué revisar cada trimestre.
 E: Cuántas personas y equipos sois
-E: Si usáis Microsoft 365, Google Workspace u otro correo
+E: Si usáis el correo de Microsoft, el de Google u otro
 E: El almacenamiento de las copias, que se paga aparte
 N: Ya tienes un informático que lleva todo esto. Pídele que te enseñe la última copia restaurada; si puede, sigue con él.
 N: Quieres tenerlo todo de golpe. Empieza por el pack y deja pasar un mes antes de ampliar.
 Q: ¿Por dónde empiezo si no tengo nada? :: Por el pack Empieza seguro, {p:Empieza seguro}. Junta correo protegido, cuentas con doble verificación y copias probadas.
-Q: ¿Cómo suplantan una factura? :: Alguien envía un correo que parece tuyo, o entra en un buzón, y pide a tu cliente que pague en otra cuenta. Proteger el dominio y las cuentas lo pone mucho más difícil. Y conviene confirmar por teléfono cualquier cambio de cuenta bancaria.
-Q: ¿Proteger el correo evita todos los fraudes? :: No. Evita que usen tu dirección exacta. Un estafador aún puede comprar un dominio parecido, así que también enseñamos a tu equipo a reconocerlo.
+Q: ¿Cómo suplantan una factura? :: Alguien envía un correo que parece tuyo, o entra en un buzón, y pide a tu cliente que pague en otra cuenta. Proteger el correo y las cuentas lo pone mucho más difícil. Y conviene confirmar por teléfono cualquier cambio de cuenta bancaria.
+Q: ¿Proteger el correo evita todos los fraudes? :: No. Evita que usen tu dirección exacta. Un estafador aún puede usar una dirección parecida, así que también enseñamos a tu equipo a reconocerlo.
 Q: ¿Veis mis contraseñas? :: No. Las escribes tú en tu gestor, y donde necesitamos entrar usamos un acceso propio que se retira al acabar.
 R: servicio-tecnico, formacion-phishing, dominios-correo-hosting
 
@@ -67,47 +67,47 @@ R: servicio-tecnico, formacion-phishing, dominios-correo-hosting
 T: Defensa proactiva para pymes en Seseña y alrededores
 D: Protege tu web, tus equipos y tus datos antes de un ataque. WAF, EDR, SIEM, DLP y revisión de alertas para pymes, con precios claros y sin permanencia.
 H: Prepárate antes de que te ataquen
-L: Protegemos tu web, tus equipos y tus datos, y revisamos los avisos antes de que un susto se convierta en un problema. Sin tecnicismos y con el precio claro.
+L: Protegemos tu web, tus equipos y tus datos, y revisamos los avisos antes de que un susto se convierta en un problema. Con el precio claro y sin permanencia.
 C: Cerrar puertas y enterarse pronto: web, equipos, navegación, datos y avisos.
 V: Qué necesita cada negocio
-v: Solo tienes una web :: Un filtro delante frena ataques comunes y robots. :: Empieza por el escudo
+v: Solo tienes una web :: Un filtro delante frena los ataques más comunes. :: Empieza por el escudo
 v: Tienes de 3 a 10 ordenadores :: Equipos, navegación y web protegidos, con los avisos revisados. :: Prevención esencial
-v: Manejas datos delicados :: O tus clientes te piden garantías. Suma el registro central y la protección contra fugas. :: Prevención completa
+v: Manejas datos delicados :: O tus clientes te piden garantías. Suma un aviso si algún dato va a salir por error y un historial de lo que pasa en tus equipos. :: Prevención completa
 v: Aún no tienes copias ni doble verificación :: Es lo primero. Lo demás viene después. :: Pack Empieza seguro
 G: La protección instalada
 G: Los avisos revisados
 G: Un resumen cada mes
 F: Los avisos se miran en días laborables
 F: Sabes qué ha pasado cada mes y qué conviene cambiar
-I: Tu web :: Un escudo (WAF) que filtra las visitas y frena ataques comunes y robots.
-I: Tus equipos :: Detección de comportamientos raros (EDR), con la opción de aislar el equipo.
-I: La navegación :: Un filtro (proxy) que bloquea páginas de estafa y descargas peligrosas, también fuera de la oficina.
-I: Tus datos :: Reglas (DLP) que avisan o frenan cuando algo sensible va a salir por correo o en un archivo compartido.
-I: El registro :: La actividad de tus equipos y servicios reunida en un sitio (SIEM), con 90 días de historial.
+I: Tu web :: Un escudo que mira cada visita y frena las que vienen a atacar. Los técnicos lo llaman WAF.
+I: Tus equipos :: Un programa que se da cuenta si un ordenador hace algo raro y puede desconectarlo del resto. Se llama EDR.
+I: La navegación :: Si alguien pulsa un enlace de estafa, la página no se abre. También fuera de la oficina. Lo hace un filtro o proxy.
+I: Tus datos :: Un aviso cuando alguien va a enviar fuera algo delicado, como una lista de clientes o un número de cuenta. Se llama DLP.
+I: El historial :: Lo que pasa en tus equipos se guarda 90 días en un solo sitio, para saber qué ocurrió. Se llama SIEM.
 I: Los avisos :: Los miramos, descartamos las falsas alarmas y te contamos solo lo que importa.
 P: Miramos :: Chequeo gratuito desde fuera y una llamada para conocer tu negocio.
 P: Preparamos :: Instalamos solo lo que necesitas y lo ajustamos.
 P: Revisamos :: Comprobamos los avisos en días laborables y descartamos las falsas alarmas.
 P: Mejoramos :: Cada mes recibes un resumen de una página con lo visto y lo que conviene cambiar.
 E: Cuántos equipos, usuarios y webs hay que proteger
-E: Las licencias que ya tengas. Las que falten van aparte y a tu nombre
+E: Los programas que ya pagues. Los que falten van aparte y a tu nombre
 E: Cuántos meses de historial quieres guardar
 E: Las horas de investigación que necesites al mes
 N: Aún no tienes copias ni doble verificación. Empieza por el pack Empieza seguro, {p:Empieza seguro}.
 N: Necesitas personas mirando pantallas las 24 horas. Eso lo da una empresa con turnos, y te lo diremos.
 Q: ¿Me garantizáis que no me atacarán? :: No, y nadie puede hacerlo. Sí reducimos las formas de entrar y ayudamos a detectar antes un problema.
-Q: ¿Vigiláis las 24 horas? :: Las herramientas funcionan todo el día y bloquean solas lo que reconocen. Las personas revisamos los avisos en días laborables.
-Q: ¿Qué pasa si encontráis un ataque? :: Te avisamos, aislamos el equipo si tu plan lo permite y te explicamos los siguientes pasos. Recuperar sistemas se presupuesta aparte.
-Q: ¿Cuánto cuestan las licencias? :: Depende de lo que ya tengas. Te damos el importe por escrito antes de empezar, y quedan a tu nombre. El registro central es la excepción: su alojamiento ya va incluido.
-Q: ¿Es lo mismo que el mantenimiento con seguridad? :: No. El mantenimiento, {p:Mantenimiento con seguridad}, cuida la web: copias, actualizaciones y avisos. No incluye el escudo. La defensa proactiva añade ese filtro y protege también equipos, navegación y datos.
-Q: ¿Tengo que avisar a mis empleados? :: Sí. Antes de activar controles en equipos, navegación o datos hay que informar a la plantilla. Te damos un texto base para que lo revise tu asesoría.
+Q: ¿Vigiláis las 24 horas? :: Los programas funcionan todo el día y bloquean solos lo que reconocen. Las personas revisamos los avisos en días laborables.
+Q: ¿Qué pasa si encontráis un ataque? :: Te avisamos, aislamos el equipo si tu plan lo permite y te explicamos los siguientes pasos. Recuperar lo dañado se presupuesta aparte.
+Q: ¿Qué son las licencias y cuánto cuestan? :: Es lo que cobra el fabricante por usar su programa. Proteger ordenadores ronda los 3 € por persona y mes. Para el filtro de internet y el escudo de la web hay opciones gratuitas que bastan a muchos negocios pequeños. Te damos el importe exacto por escrito antes de empezar, y las pagas tú directamente. El historial ya incluye todo.
+Q: ¿Es lo mismo que el mantenimiento con seguridad? :: No. El mantenimiento, {p:Mantenimiento con seguridad}, cuida la web: copias, actualizaciones y avisos. No incluye el escudo. La defensa proactiva añade ese filtro y protege también los ordenadores y los datos.
+Q: ¿Tengo que avisar a mis empleados? :: Sí. Antes de poner controles en los ordenadores o en internet hay que informar a la plantilla. Te damos un texto base para que lo revise tu asesoría.
 R: seguridad-empresa, seguridad-web, formacion-phishing
 
-# formacion-phishing | Formación y simulacros de phishing | seguridad | phishing
+# formacion-phishing | Enseñar a tu equipo a no picar | seguridad | phishing
 T: Formación en ciberseguridad y simulacros de phishing
 D: Sesiones prácticas de ciberseguridad y simulacros de phishing para plantillas pequeñas, con resultados sin nombres.
 H: El correo falso, mejor en un ensayo
-L: Enseñamos a tu equipo a reconocer una estafa con ejemplos parecidos a los que reciben cada semana. Después, si quieres, enviamos un correo de prueba y ves cuánta gente cae, sin señalar a nadie.
+L: El phishing es un correo falso que imita a tu banco, a un proveedor o a tu jefe. Enseñamos a tu equipo a reconocerlo con ejemplos parecidos a los que reciben cada semana. Después, si quieres, enviamos un correo de prueba y ves cuánta gente cae, sin señalar a nadie.
 C: Sesiones prácticas y correos de prueba para que tu equipo reconozca una estafa.
 G: La sesión y el material
 G: Los resultados, sin nombres
@@ -134,66 +134,66 @@ Q: ¿Sirve de algo una sola vez? :: Ayuda, pero se olvida. Con tres simulacros a
 Q: ¿Se puede formar en el uso de la inteligencia artificial? :: Sí. Al contratar la sesión eliges tema: estafas y contraseñas, o uso seguro de la inteligencia artificial.
 R: seguridad-empresa, normas-seguridad, inteligencia-artificial
 
-# pentesting | Pentesting y revisión de código | seguridad | prueba
+# pentesting | Probar una aplicación (pentesting) | seguridad | prueba
 T: Pentesting web, de API, SaaS y apps móviles
 D: Pentesting de webs, API, SaaS y aplicaciones móviles, y revisión de código y de aplicaciones creadas con IA. Con autorización, informe y nueva prueba.
 H: Probamos tu aplicación antes de que lo haga otro
-L: Intentamos saltarnos los permisos de tu web, tu API o tu aplicación, con tu autorización firmada y unos límites claros. Recibes cada fallo explicado, cómo reproducirlo y cómo arreglarlo, y volvemos a comprobarlo cuando esté corregido.
-C: Ataques controlados y revisión de código antes de publicar o de que lo pida un cliente.
+L: Hacemos de atacante, con tu permiso firmado y unos límites claros. Intentamos entrar donde no deberíamos en tu web o tu aplicación. Recibes cada fallo explicado y cómo arreglarlo, y volvemos a comprobarlo cuando esté corregido.
+C: Intentamos entrar en tu web o tu aplicación, con tu permiso, antes de que lo haga otro.
 G: El informe y una reunión
 G: Una nueva comprobación después de corregir
 F: Conoces los fallos encontrados y su gravedad
 F: Sabes en qué orden arreglarlos
 I: Permisos :: Si un usuario puede ver o cambiar lo que es de otro. Es uno de los fallos más frecuentes y de los más caros.
-I: Acceso y sesiones :: Registro, recuperación de contraseña, bloqueos y sesiones que no caducan.
-I: Datos :: Qué devuelve la aplicación de más y qué se guarda sin necesidad.
-I: Entradas :: Formularios, ficheros y parámetros que acaban en la base de datos.
-I: Código :: Claves escritas a mano, componentes con fallos conocidos y controles que faltan.
+I: Acceso y sesiones :: Si se puede entrar con la cuenta de otro, adivinar una contraseña o quedarse dentro para siempre.
+I: Datos :: Qué información enseña de más y qué guarda sin necesidad.
+I: Formularios :: Si alguien puede escribir en ellos algo que engañe a la aplicación.
+I: Por dentro :: Claves a la vista, piezas con fallos conocidos y controles que faltan.
 I: Informe :: Resumen para quien decide, y pasos exactos para quien programa.
-I: Comprobación posterior :: Repetimos la prueba sobre lo corregido en los pentesting.
-P: Alcance :: Qué entra, qué queda fuera, fechas y una persona de contacto.
-P: Autorización :: La firma el titular del sistema. Sin ella no empezamos.
-P: Pruebas a mano :: Las herramientas ayudan a no olvidar nada. Cada hallazgo lo confirma una persona.
+I: Comprobación posterior :: Repetimos la prueba sobre lo que hayas corregido.
+P: Límites :: Qué se prueba, qué no, fechas y una persona de contacto.
+P: Permiso :: Lo firma el dueño de la aplicación. Sin ella no empezamos.
+P: Pruebas a mano :: Los programas ayudan a no olvidar nada. Cada fallo lo confirma una persona.
 P: Informe y reunión :: Ordenado por el daño que haría cada fallo.
 P: Repetición :: Cuando lo arregles, volvemos a probar.
-E: Cuántas pantallas, roles o puntos de la API entran en la prueba
-E: Si nos das usuarios de prueba y acceso al código
+E: Cuántas pantallas, tipos de usuario y conexiones con otros programas hay que probar
+E: Si nos das usuarios de prueba y nos dejas verla por dentro
 E: Si hay que hacerlo fuera de horario
-N: Solo quieres saber si tienes versiones antiguas. Te basta con la revisión completa de tu web o el mantenimiento con seguridad, que cuestan mucho menos.
-N: El sistema no es tuyo o no puedes conseguir la autorización del titular.
-Q: ¿Qué diferencia hay entre un pentesting y un análisis automático? :: El análisis automático busca fallos conocidos y es barato. El pentesting lo hace una persona que combina pasos y prueba la lógica de tu aplicación, por ejemplo si cambiando un número ves la factura de otro cliente.
-Q: ¿Cuánto cuesta un pentesting web? :: Una web o API pequeña, {p:Pentesting}. Con usuarios y roles, o si es una aplicación móvil, {p:Pentesting/2}. Incluye informe, reunión y una comprobación después de corregir. Arreglar los fallos va aparte.
-Q: He creado una aplicación con IA. ¿Es segura? :: Puede funcionar bien y tener la base de datos abierta. Revisamos accesos, claves, reglas de la base de datos y datos personales antes de que la publiques. Es la revisión de código, {p:Revisión de código} para un proyecto de hasta 5.000 líneas.
-Q: ¿Puede dejar de funcionar mi web durante la prueba? :: Trabajamos en una copia siempre que se puede y evitamos las pruebas que saturan el servicio. El riesgo no es cero, así que acordamos horario y contacto.
-Q: ¿Quién ve el informe? :: Solo quien tú digas. Va cifrado y firmamos confidencialidad.
+N: Solo quieres saber si tu web está al día. Te basta con la revisión completa de tu web o el mantenimiento con seguridad, que cuestan mucho menos.
+N: La aplicación no es tuya o no puedes conseguir el permiso de su dueño.
+Q: ¿En qué se diferencia de un análisis automático? :: El análisis automático lo hace un programa que busca fallos conocidos, y es barato. Aquí lo hace una persona que piensa como un atacante. Mira, por ejemplo, si cambiando un número ves la factura de otro cliente.
+Q: ¿Cuánto cuesta? :: Una web pequeña, {p:Prueba de ataque}. Si hay usuarios con contraseña, o es una aplicación móvil, {p:Prueba de ataque/2}. Incluye informe, reunión y una comprobación después de corregir. Arreglar los fallos va aparte.
+Q: He creado una aplicación con inteligencia artificial. ¿Es segura? :: Puede funcionar bien y tener los datos de tus clientes a la vista de cualquiera. La miramos por dentro antes de que la publiques. Es la revisión de código, {p:Revisión de código}, y vale para una aplicación pequeña de hasta 5.000 líneas.
+Q: ¿Puede dejar de funcionar mi web durante la prueba? :: Trabajamos en una copia siempre que se puede y evitamos las pruebas que podrían bloquearla. El riesgo no es cero, así que acordamos horario y contacto.
+Q: ¿Quién ve el informe? :: Solo quien tú digas. Va protegido con clave y firmamos confidencialidad.
 R: seguridad-nube-aws, saas, software-a-medida
 
-# seguridad-nube-aws | Seguridad en la nube y AWS | seguridad | terraform
+# seguridad-nube-aws | Seguridad en la nube de Amazon (AWS) | seguridad | terraform
 T: Revisión de seguridad en AWS y Terraform
 D: Revisión de cuentas de AWS: accesos, redes, datos expuestos y registros. Los cambios, por horas y con presupuesto previo.
 H: Tu nube, sin puertas que nadie recuerda
-L: Revisamos quién puede hacer qué en tu cuenta de AWS, qué está abierto a internet y qué no se está registrando. Es nuestra especialidad: lo hace un ingeniero con certificación AWS Security Specialty y experiencia en banca.
-C: Accesos, redes, datos expuestos y registros de tu cuenta de AWS, revisados y corregidos.
+L: Muchos programas y aplicaciones funcionan en ordenadores que se alquilan a Amazon. Ese servicio se llama AWS. Si es tu caso, revisamos quién puede entrar en tu cuenta, qué puede ver cualquiera y qué se está escapando. Es nuestra especialidad: lo hace un ingeniero con certificación AWS Security Specialty y experiencia en banca.
+C: Para empresas con programas en la nube de Amazon: quién entra y qué puede ver cualquiera.
 G: El informe de tu cuenta
 G: Una reunión para explicarlo
 F: Sabes quién puede hacer qué en tu cuenta
 F: Sabes qué está abierto a internet
-I: Identidades :: Usuarios sin doble factor, claves antiguas y permisos de administrador que sobran.
-I: Datos :: Almacenamiento público, copias sin cifrar y bases de datos accesibles desde fuera.
-I: Red :: Puertos abiertos, grupos de seguridad heredados y servicios que deberían ser privados.
-I: Registros :: Si mañana pasa algo, que se pueda saber qué ocurrió.
-I: Terraform :: Los cambios se escriben en ficheros, se revisan y se pueden deshacer.
-P: Acceso de lectura :: Creas un permiso limitado y temporal. No necesitamos claves de administrador.
-P: Revisión :: Con herramientas y a mano, sobre las regiones y servicios que usas.
+I: Quién entra :: Usuarios sin doble verificación, claves antiguas y personas que pueden hacer más de lo que necesitan.
+I: Datos :: Archivos que puede ver cualquiera, copias sin proteger y listados abiertos a internet.
+I: Conexiones :: Puertas que alguien abrió para una prueba y nadie cerró.
+I: Historial :: Si mañana pasa algo, que se pueda saber qué ocurrió.
+I: Cambios que se pueden deshacer :: Cada cambio queda escrito y revisado antes de aplicarse. Usamos una herramienta llamada Terraform.
+P: Permiso para mirar :: Nos das un acceso temporal que solo permite ver, no tocar.
+P: Revisión :: Con programas y a mano, en todo lo que usas.
 P: Prioridades :: Lista corta de lo que hay que cerrar primero.
-P: Corrección :: La hacemos nosotros con Terraform, por horas y con presupuesto previo, o acompañamos a tu equipo.
+P: Corrección :: La hacemos nosotros, por horas y con presupuesto previo, o acompañamos a tu equipo.
 E: Cuántas cuentas y servicios usas
-E: Si la infraestructura ya está en código
+E: Si los cambios ya quedan apuntados en algún sitio
 E: Si quieres solo el informe o también la corrección
 N: Tienes una web en un alojamiento normal. No necesitas esto; mira la seguridad web.
 N: Buscas a alguien de guardia por las noches. No ofrecemos vigilancia humana de 24 horas.
-Q: ¿Necesitáis entrar como administradores? :: Para revisar, no. Basta un permiso de lectura que creas tú y borras al terminar. Para corregir acordamos los permisos justos.
-Q: ¿Cuánto cuesta revisar una cuenta de AWS? :: {p:Revisión de AWS} para una cuenta con hasta 10 servicios, con informe y reunión. Si hay más, te damos el precio después de ver el inventario.
+Q: ¿Necesitáis entrar como administradores? :: Para revisar, no. Basta un permiso para mirar, que creas tú y borras al terminar. Para corregir acordamos los permisos justos.
+Q: ¿Cuánto cuesta revisar una cuenta de AWS? :: {p:Revisión de tu nube} para una cuenta con hasta 10 servicios, con informe y reunión. Si hay más, te damos el precio después de ver el inventario.
 Q: ¿Trabajáis con Azure o Google Cloud? :: Nuestra especialidad es AWS. En otras nubes te decimos con franqueza si podemos ayudarte antes de presupuestar nada.
 Q: ¿Se puede cortar el servicio al corregir? :: Los cambios se prueban antes, se aplican por partes y se pueden deshacer. Lo delicado se hace a la hora que elijas.
 R: pentesting, saas, iso-27001
@@ -211,7 +211,7 @@ F: Contestas a tus clientes con respuestas comprobadas
 I: Plan ante un ataque :: Pasos en orden, teléfonos y quién puede decidir parar el negocio.
 I: Normas básicas :: Contraseñas, equipos, copias y qué hacer cuando alguien entra o se va de la empresa.
 I: Cuestionarios :: Traducimos las preguntas, preparamos respuestas ciertas y apuntamos lo que falta.
-I: Seguimiento :: Cuatro horas al mes para dudas, decisiones y mejoras, con un resumen.
+I: Seguimiento :: Cuatro horas al mes para dudas y mejoras, con un resumen.
 I: Lenguaje claro :: Si una norma no la entiende quien tiene que cumplirla, se reescribe.
 P: Entrevista :: Qué hacéis, qué datos guardáis y de qué dependéis.
 P: Borrador :: Documento corto, con tus herramientas y tus nombres.
@@ -221,7 +221,7 @@ E: Las medidas que falten, que se ponen aparte
 N: Necesitas un certificado de seguridad. Para eso está la preparación de la ISO 27001.
 N: Quieres responder que sí a todo en un cuestionario. Solo ponemos lo que se cumple.
 Q: Un cliente me ha enviado un cuestionario de seguridad. ¿Me ayudáis? :: Sí. Hasta 50 preguntas, {p:Cuestionarios}. Sales con las respuestas preparadas y una lista de lo que te falta. Poner esas medidas va aparte.
-Q: ¿Me atendéis mientras me atacan? :: No es un servicio de guardia. El plan te dice qué hacer en las primeras horas y a quién llamar. INCIBE atiende gratis en el 017.
+Q: ¿Me atendéis mientras me atacan? :: No es un servicio de guardia. El plan te dice qué hacer en las primeras horas y a quién llamar. El teléfono público 017, de INCIBE, atiende gratis.
 Q: ¿Sirve como documento legal? :: No. Son normas de uso y un plan práctico. La parte legal la revisa tu asesor.
 Q: ¿Qué hace un responsable de seguridad por horas? :: Lleva la lista de pendientes, resuelve dudas y revisa cambios importantes durante cuatro horas al mes. Cuesta {p:Responsable de seguridad}. Las horas no se acumulan y no cubre urgencias.
 R: formacion-phishing, seguridad-empresa, iso-27001
@@ -230,39 +230,39 @@ R: formacion-phishing, seguridad-empresa, iso-27001
 T: Certificación ISO 27001 para pymes: precio y pasos
 D: Implantación, mantenimiento y auditoría interna de ISO 27001 con un Lead Implementer certificado. Qué entra en cada precio, plazos y quién emite el certificado.
 H: Consigue la ISO 27001 y mantenla sin ahogarte en papeles
-L: La ISO 27001 demuestra a tus clientes que cuidas la información. Un Lead Implementer certificado de nuestro equipo monta el sistema con tu equipo, te acompaña en la auditoría y, si quieres, lo mantiene al día. El certificado lo emite una entidad acreditada.
-C: Implantación, mantenimiento y auditoría interna, con un Lead Implementer certificado.
-V: Implantar, mantener o auditar
-v: Implantación :: Empiezas de cero o con papeles sueltos y necesitas llegar a la certificación. :: 3 a 6 meses
-v: Mantenimiento :: Ya tienes el certificado y hay que llegar bien a la revisión de cada año. :: Cada mes
-v: Auditoría interna :: La norma la exige antes de certificarte y después de forma periódica. :: 1 a 3 semanas
+L: La ISO 27001 demuestra a tus clientes que cuidas la información. Un especialista certificado de nuestro equipo (el título se llama Lead Implementer) prepara contigo las normas y las pruebas, te acompaña el día del examen y, si quieres, lo mantiene al día. El certificado lo da una entidad oficial, distinta de nosotros.
+C: El certificado que muchas empresas grandes piden a sus proveedores para fiarse de ellos.
+V: Prepararte, mantenerlo o revisarlo
+v: Prepararte :: Empiezas de cero o con papeles sueltos y necesitas llegar a la certificación. :: 3 a 6 meses
+v: Mantenerlo :: Ya tienes el certificado y hay que llegar bien a la revisión de cada año. :: Cada mes
+v: Ensayo del examen (auditoría interna) :: La norma obliga a hacerlo antes de certificarte y después cada cierto tiempo. :: 1 a 3 semanas
 G: Los documentos
 G: El plan de riesgos
 G: Las pruebas ordenadas
 F: Llegas a la auditoría con todo preparado
 F: Cada persona sabe qué le toca
-I: Alcance :: Qué parte del negocio se certifica. Acotarlo bien ahorra dinero y trabajo.
+I: Qué se certifica :: Puede ser todo el negocio o una parte. Acotarlo bien ahorra dinero y trabajo.
 I: Riesgos :: Qué puede salir mal, cuánto daño haría y qué se hace con cada caso.
-I: Los 93 controles :: Cuáles se aplican, cuáles no y por qué. Es la declaración de aplicabilidad que pide la norma.
+I: Las 93 medidas :: Cuáles te tocan, cuáles no y por qué. La norma pide un documento con esa lista.
 I: Documentos que se usan :: Cortos, con tus herramientas y los nombres de tu equipo.
 I: Medidas técnicas :: Accesos, copias, equipos, nube y proveedores. Te decimos qué falta y lo que cuesta ponerlo.
 I: Equipo :: Una sesión para que cada persona sepa qué le toca y qué le pueden preguntar.
 I: Auditoría de certificación :: Preparamos las pruebas, estamos contigo ese día y ayudamos a responder a lo que salga.
-P: Punto de partida :: Vemos qué tienes hecho, definimos el alcance y te damos el precio final por escrito.
-P: Riesgos y plan :: Decidimos contigo qué controles aplican, quién se encarga y cuándo.
+P: Punto de partida :: Vemos qué tienes hecho, decidimos qué parte se certifica y te damos el precio final por escrito.
+P: Riesgos y plan :: Decidimos contigo qué medidas hacen falta, quién se encarga y cuándo.
 P: Puesta en marcha :: Se ponen las medidas y se guardan pruebas de que funcionan.
 P: Auditoría interna :: La hace alguien que no ha montado el sistema. Lo que encuentre se corrige antes de seguir.
 P: Certificación :: La entidad acreditada audita en dos fases. Te acompañamos en las dos.
-E: Cuántas personas, sedes y servicios entran en el alcance
+E: Cuántas personas, sedes y servicios se certifican
 E: Lo que ya tengas hecho: copias, accesos, contratos y normas
 E: Las medidas técnicas que falten
 E: La entidad que certifica, que cobra aparte
 N: Nadie te la pide y buscas mejorar tu seguridad. Empieza por las cuentas, el correo y las copias, que cuestan mucho menos.
 N: Quieres los documentos hechos para pasar la auditoría sin cambiar nada. El auditor pide pruebas de que se cumplen.
 Q: ¿Vosotros emitís el certificado ISO 27001? :: No. Lo emite una entidad de certificación acreditada y tiene que ser distinta de quien te ayuda a prepararlo. Nosotros montamos el sistema, te ayudamos a comparar entidades y te acompañamos en la auditoría.
-Q: ¿Cuánto cuesta certificarse en ISO 27001? :: La implantación, {p:Implantación de ISO 27001} para una empresa de hasta 10 personas y {p:Implantación de ISO 27001/2} si sois entre 11 y 25, con una sede. Aparte van la auditoría interna y la entidad que certifica. Te conseguimos esos presupuestos antes de que decidas, para que veas el total.
+Q: ¿Cuánto cuesta certificarse en ISO 27001? :: Prepararte cuesta {p:Preparar la ISO 27001} para una empresa de hasta 10 personas y {p:Preparar la ISO 27001/2} si sois entre 11 y 25, con una sede. Aparte van el ensayo previo (la auditoría interna) y la entidad que da el certificado. Te conseguimos esos presupuestos antes de que decidas, para que veas el total.
 Q: ¿Cuánto se tarda? :: Una empresa pequeña suele necesitar entre tres y seis meses. Depende sobre todo del tiempo que pueda dedicar tu equipo y de las medidas que falten.
-Q: ¿Quién lleva el proyecto? :: Un Lead Implementer certificado de nuestro equipo, con título en ISO 27001 y en ISO 42001. Es la persona preparada para dirigir la implantación de principio a fin: alcance, riesgos, controles y preparación de la auditoría.
+Q: ¿Quién lleva el proyecto? :: Un especialista certificado de nuestro equipo, con título de Lead Implementer en ISO 27001 y en ISO 42001. Es la persona formada para dirigir la preparación de principio a fin.
 Q: ¿Cuánto dura el certificado? :: Tres años, con una auditoría de seguimiento cada año. Al tercero se renueva. El mantenimiento sirve para llegar a esas fechas con todo al día.
 Q: ¿Podéis auditar un sistema que habéis montado vosotros? :: No. La norma pide que la auditoría sea imparcial. Si lo hemos montado o lo mantenemos, la hace un auditor independiente y te damos su precio antes. Si lo montó otro, la hacemos nosotros.
 R: iso-42001, normas-seguridad, seguridad-nube-aws
@@ -271,26 +271,26 @@ R: iso-42001, normas-seguridad, seguridad-nube-aws
 T: Certificación ISO 42001 de inteligencia artificial
 D: Implantación, mantenimiento y auditoría interna de ISO 42001, la norma para gestionar la inteligencia artificial, con un Lead Implementer certificado y precio claro.
 H: Demuestra que usas la inteligencia artificial con control
-L: La ISO 42001 es la norma internacional para gestionar la inteligencia artificial en una empresa, tanto si la desarrollas como si la usas. Un Lead Implementer certificado de nuestro equipo monta el sistema, lo mantiene y te acompaña hasta la certificación, que emite una entidad acreditada.
-C: La norma para gestionar la inteligencia artificial, de la implantación a la auditoría.
-V: Implantar, mantener o auditar
-v: Implantación :: Usas o vendes inteligencia artificial y quieres llegar a la certificación. :: 3 a 6 meses
-v: Mantenimiento :: El sistema ya funciona y cada herramienta nueva tiene que entrar en él. :: Cada mes
-v: Auditoría interna :: Una revisión imparcial antes de que venga la entidad que certifica. :: 1 a 3 semanas
+L: La ISO 42001 es un certificado que demuestra que tu empresa usa la inteligencia artificial con reglas y supervisión. Un especialista certificado de nuestro equipo (el título se llama Lead Implementer) prepara contigo las normas y las pruebas, y te acompaña hasta el examen. El certificado lo da una entidad oficial, distinta de nosotros.
+C: El certificado que demuestra que usas la inteligencia artificial con reglas y supervisión.
+V: Prepararte, mantenerlo o revisarlo
+v: Prepararte :: Usas o vendes inteligencia artificial y quieres llegar a la certificación. :: 3 a 6 meses
+v: Mantenerlo :: El sistema ya funciona y cada herramienta nueva tiene que entrar en él. :: Cada mes
+v: Ensayo del examen (auditoría interna) :: Una revisión imparcial antes de que venga la entidad que certifica. :: 1 a 3 semanas
 G: El inventario de usos de IA
 G: Los documentos y el plan de riesgos
 G: Las pruebas ordenadas
 F: Llegas a la auditoría con todo preparado
 F: Cada persona sabe qué le toca
 I: Inventario :: Qué inteligencia artificial se usa, quién la usa, para qué y con qué datos. Suele haber más de la que se cree.
-I: Riesgos :: Errores, sesgos, datos que se escapan y dependencia de un proveedor.
+I: Riesgos :: Que se equivoque, que trate peor a unas personas que a otras, que se escapen datos o que dependas de una sola empresa.
 I: Impacto en las personas :: Qué pasa si el sistema se equivoca con un cliente, un candidato o un empleado.
-I: Los 38 controles :: Cuáles se aplican a tu caso y cómo se demuestra que se cumplen.
+I: Las 38 medidas :: Cuáles te tocan y cómo se demuestra que se cumplen.
 I: Supervisión humana :: Qué decisiones no toma nunca una máquina y quién las revisa.
 I: Proveedores :: Qué hacen con tus datos y qué te garantizan por contrato.
-P: Punto de partida :: Hacemos el inventario, definimos el alcance y te damos el precio final por escrito.
+P: Punto de partida :: Hacemos el inventario, decidimos qué parte se certifica y te damos el precio final por escrito.
 P: Riesgos e impacto :: Se valora cada uso y se decide si sigue, cambia o se retira.
-P: Puesta en marcha :: Normas de uso, responsables, controles y pruebas de que funcionan.
+P: Puesta en marcha :: Normas de uso, responsables, medidas y pruebas de que funcionan.
 P: Auditoría interna :: La hace alguien que no ha montado el sistema.
 P: Certificación :: La entidad acreditada audita y te acompañamos durante el proceso.
 E: Cuántos usos de inteligencia artificial tienes
@@ -300,9 +300,9 @@ E: La entidad que certifica, que cobra aparte
 N: Solo usas un asistente para redactar correos. Te basta con unas normas de uso y una sesión de formación.
 N: Esperas que el certificado sustituya a la ley. Ayuda a ordenar el trabajo, y el Reglamento europeo de IA se cumple aparte.
 Q: ¿Qué relación tiene con el Reglamento europeo de IA? :: Son cosas distintas. El reglamento es obligatorio y la norma es voluntaria. La ISO 42001 te deja hecho el inventario, los riesgos y los responsables, que también ayudan con el reglamento. La interpretación legal la hace tu asesor.
-Q: ¿Necesito la ISO 27001 antes? :: No es obligatorio. Si ya la tienes, se aprovechan la forma de gestionar riesgos, los documentos y las auditorías, y la implantación baja: {p:Implantación de ISO 42001/2}.
-Q: ¿Cuánto cuesta la ISO 42001? :: Desde cero, {p:Implantación de ISO 42001} con hasta 25 personas y 5 usos de inteligencia artificial. Aparte van la auditoría interna y la entidad que certifica. Te conseguimos esos presupuestos antes de que decidas.
-Q: ¿Quién lleva el proyecto? :: Un Lead Implementer certificado de nuestro equipo, con título en ISO 42001 y en ISO 27001. Si buscas las dos normas, tratas con la misma persona.
+Q: ¿Necesito la ISO 27001 antes? :: No es obligatorio. Si ya la tienes, se aprovechan la forma de gestionar riesgos, los documentos y las auditorías, y la preparación baja: {p:Preparar la ISO 42001/2}.
+Q: ¿Cuánto cuesta la ISO 42001? :: Desde cero, {p:Preparar la ISO 42001} con hasta 25 personas y 5 usos de inteligencia artificial. Aparte van el ensayo previo (la auditoría interna) y la entidad que da el certificado. Te conseguimos esos presupuestos antes de que decidas.
+Q: ¿Quién lleva el proyecto? :: Un especialista certificado de nuestro equipo, con título de Lead Implementer en ISO 42001 y en ISO 27001. Si buscas las dos normas, tratas con la misma persona.
 Q: ¿Quién emite el certificado? :: Una entidad de certificación acreditada, distinta de quien te prepara. Es una norma reciente, así que comprobamos contigo qué entidades tienen la acreditación para certificarla.
 Q: ¿Puedo certificar las dos normas a la vez? :: Sí, comparten estructura. Se hace una sola gestión de riesgos y se coordinan las auditorías. La ISO 42001 se cobra entonces al precio de quien ya tiene la ISO 27001.
 R: iso-27001, inteligencia-artificial, formacion-phishing

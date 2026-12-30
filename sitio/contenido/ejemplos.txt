@@ -1,0 +1,40 @@
+Presupuestos completos de ejemplo. Los importes salen de tarifa.txt y de terceros.txt, y los suma el generador.
+# clave | título
+L: qué necesita, en una frase
+S: servicio de la tarifa | meses (si es una cuota)
+O: clave de terceros | cuántos (personas u ordenadores)
+A: aclaraciones, una por línea
+
+# bar | Un bar que empieza de cero
+L: Quiere salir en el mapa de Google y una web con la carta.
+S: Web de una página
+S: Ficha de Google
+S: Carta QR
+O: dominio | 1
+O: alojamiento | 1
+A: Los textos y las fotos los pone el bar. Si prefiere que los textos se los escribamos, son {p:Textos de la web} más.
+A: No hay cuotas nuestras. El mantenimiento es opcional.
+# taller | Un taller con cuatro personas
+L: Quiere una web con sus servicios, y ponérselo difícil a quien mande facturas falsas en su nombre. Tiene tres ordenadores.
+S: Negocio local
+S: Empieza seguro
+O: dominio | 1
+O: alojamiento | 1
+O: gestor | 4
+O: copias | 3
+A: El primer pack trae tres meses de mantenimiento. Después decide: si quiere seguir, {p:Mantenimiento básico}. Si no, no paga más.
+A: El correo de empresa ya lo tenía, así que no se suma.
+# tienda | Una tienda de ropa que quiere vender por internet
+L: Tiene 30 productos con sus fotos y quiere cobrar con tarjeta.
+S: Tienda online
+S: Mantenimiento con seguridad | 12
+O: dominio | 1
+O: alojamiento-tienda | 1
+A: Aparte, el banco se queda una comisión en cada venta: alrededor del 1,5 % más 0,25 €. En una venta de 40 €, unos 85 céntimos.
+A: El mantenimiento no tiene permanencia. Si lo deja, deja de pagarlo.
+# gestoria | Una gestoría con diez ordenadores
+L: Guarda datos de sus clientes y quiere adelantarse a un ataque. Ya tiene copias y entra en todo con contraseña y código.
+S: Prevención esencial | 12
+O: equipos | 10
+A: Contamos con las opciones gratuitas del filtro de internet y del escudo de la web. Si no le sirven, el escudo de pago son unos 20 € más al mes.
+A: No tiene permanencia. Se avisa con 30 días.

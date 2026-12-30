@@ -15,7 +15,7 @@ GENERALES = {
         ('¿Puede subir el precio a mitad de proyecto?', 'Solo si cambia lo que pides. En ese caso te decimos cuánto cuesta el cambio y decides antes de que lo hagamos.'),
         ('¿Los precios llevan IVA?', 'Ponemos primero el precio sin IVA y, entre paréntesis, con IVA. En el presupuesto también salen las dos cifras.'),
         ('¿Puedo pagar la web en cuotas?', 'Sí, en 12 meses. La de una página, {p:Web de una página/2}, que suman {t:Web de una página/2}. La de hasta 5 páginas, {p:Web de hasta 5 páginas/2}, que suman {t:Web de hasta 5 páginas/2}. Es más que el pago único porque incluye el alojamiento y un año de mantenimiento básico. Al acabar, la web es tuya.'),
-        ('¿Qué gastos quedan después?', 'Dominio y alojamiento, y según el caso correo, licencias o consumo de algún servicio. Te damos la lista con importes antes de empezar. El mantenimiento es opcional.'),
+        ('¿Qué gastos quedan después?', 'En una web, el dominio (la dirección, entre 10 y 20 € al año) y el alojamiento (el sitio donde está guardada, entre 70 y 150 € al año para una web pequeña). Según el caso, también el correo o algún programa. Los pagas tú directamente a esas empresas. En la página de precios están los importes orientativos, y te damos los tuyos antes de empezar. El mantenimiento es opcional.'),
     ],
     'Plazos y cambios': [
         ('¿Cuándo empezáis?', 'Depende de lo que tengamos en marcha. Te damos una fecha real de inicio con el presupuesto.'),
@@ -24,19 +24,19 @@ GENERALES = {
         ('¿Puedo ver cómo va el trabajo?', 'Sí. Tienes un enlace privado con la última versión y puedes abrirlo cuando quieras.'),
     ],
     'Propiedad, datos y después': [
-        ('¿De quién es lo que hacéis?', 'Tuyo, cuando está pagado: diseño, código, textos y accesos. Los dominios y las cuentas se crean a tu nombre desde el principio.'),
-        ('¿Me ata a vosotros?', 'No. Usamos tecnología común y dejamos documentación para que otro profesional pueda continuar.'),
+        ('¿De quién es lo que hacéis?', 'Tuyo, cuando está pagado: el diseño, los textos, las claves y la propia web o programa. Los dominios y las cuentas se crean a tu nombre desde el principio.'),
+        ('¿Me ata a vosotros?', 'No. Usamos herramientas conocidas y lo dejamos explicado por escrito, para que otro profesional pueda continuar.'),
         ('¿Qué pasa si algo falla después de entregar?', 'En webs y programas corregimos nuestros fallos sin coste durante un mes. Los cambios nuevos se hacen por horas o con presupuesto, siempre con tu visto bueno antes.'),
-        ('¿Cómo tratáis los datos de mi empresa?', 'Accesos con doble factor, permisos mínimos y borrado al terminar. Si vamos a tratar datos personales por tu cuenta, firmamos el contrato que exige la normativa. Y si lo prefieres, un acuerdo de confidencialidad antes de hablar.'),
+        ('¿Cómo tratáis los datos de mi empresa?', 'Entramos con contraseña y código, solo donde hace falta, y borramos lo que nos dejes al terminar. Si vamos a tratar datos personales por tu cuenta, firmamos el contrato que exige la normativa. Y si lo prefieres, un acuerdo de confidencialidad antes de hablar.'),
         ('¿Usáis inteligencia artificial?', 'Sí, como una herramienta más, y la revisión y la responsabilidad son nuestras. No metemos datos de tu empresa en ningún servicio sin acordarlo contigo.'),
     ],
 }
 
 COMPROMISOS = [
     ('Precio cerrado y por escrito', 'Con lo que entra, lo que no entra y los gastos que quedan después.'),
-    ('Todo a tu nombre', 'Dominio, cuentas, diseño y código. Si un día te vas, te lo llevas.'),
+    ('Todo a tu nombre', 'La dirección, las cuentas, el diseño y la web. Si un día te vas, te lo llevas.'),
     ('Ves el trabajo mientras se hace', 'Un enlace privado con la última versión, desde la primera semana.'),
-    ('Seguridad desde el principio', 'Doble factor, copias, permisos mínimos y revisión antes de publicar. En todos los proyectos, también en los pequeños.'),
+    ('Seguridad desde el principio', 'Copias, contraseña con código y una revisión antes de publicar. En todos los proyectos, también en los pequeños.'),
     ('Te decimos que no', 'Si algo no te compensa, lo oirás antes de pagar. Cada servicio tiene su apartado de cuándo no contratarlo.'),
     ('Una sola persona de contacto', 'Quien te atiende conoce el proyecto por dentro.'),
 ]
@@ -52,22 +52,34 @@ TIPO = {'desde': 'Desde', 'cerrado': 'Precio cerrado', 'mes': 'Cuota mensual'}
 def importe(o, tipo=True):
     """El precio sin IVA y, debajo, con IVA."""
     g = '€' in o['precio']
-    t = IMPORTE.sub(lambda m: f'<b>{m[1]} €</b>', esc(o['precio'])) if g else f'<b>{esc(o["precio"])}</b>'
+    t = IMPORTE.sub(lambda m: f'<b>{m[1]} €</b>', esc(o['precio'])).replace(' y <b>', ' <small>una vez</small> y <b>') if g else f'<b>{esc(o["precio"])}</b>'
     cab = f'<small>{TIPO[o["tipo"]]}</small> ' if tipo and g else ''
-    return f'<span class="tf-e">{cab}<span>{t}</span>{f" <small>({iva(o["precio"])} con IVA)</small>" if g else ""}{f" <small class=tf-alta>Puesta en marcha, {o["alta"]} ({iva(o["alta"].replace("desde ", ""))} con IVA)</small>" if o["alta"] else ""}</span>'
+    return f'<span class="tf-e">{cab}<span>{t}</span>{f" <small>({iva(o["precio"])} con IVA)</small>" if g else ""}{f" <small class=tf-alta>Y una sola vez, al empezar,<br>{o["alta"]} ({iva(o["alta"].replace("desde ", ""))} con IVA)</small>" if o["alta"] else ""}</span>'
 
 
-def datos_t(i): return [[i['n'], o['uno'], o['mes'], int(o['tipo'] == 'desde' or o['alta'].startswith('desde')), o['precio'] + (f' y puesta en marcha {o["alta"]}' if o['alta'] else ''), o['et']] for o in i['ops']]
+def datos_t(i): return [[i['n'], o['uno'], o['mes'], int(o['tipo'] == 'desde' or o['alta'].startswith('desde')), o['precio'] + (f' y {o["alta"]} una sola vez, al empezar' if o['alta'] else ''), o['et']] for o in i['ops']]
 
 
 def fuera_t(i): return 'Qué no entra o lo sube' if re.search(r'[Ss]ube|presupuesta|más,', i['fuera']) else 'Qué no entra'
+
+
+def en_linea(t): return t['cuanto'][0].lower() + t['cuanto'][1:] if t['cuanto'].startswith(('Entre', 'Unos', 'Alrededor', 'Hay', 'Depende', 'A veces', 'Pone')) else t['cuanto']
+
+
+def aparte(i):
+    """Lo que se paga a otras empresas, con su importe orientativo."""
+    return '' if not i['otros'] else '<div class="tf-ap"><dt>Qué pagas aparte, a otras empresas</dt><dd><ul>' + ''.join(f'<li><b>{esc(t["n"])}:</b> {esc(en_linea(t))}.</li>' for t in i['otros']) + '</ul></dd></div>'
+
+
+def en_pack(i):
+    return '' if not i['otros'] else f'<details class="tf-otros"><summary>Qué pagas aparte, a otras empresas</summary><ul>{"".join(f"<li><b>{esc(t['n'])}:</b> {esc(en_linea(t))}.</li>" for t in i["otros"])}</ul></details>'
 
 
 def fila(i, h='h3'):
     ops = ''
     if len(i['ops']) > 1:
         ops = f'<fieldset class="tf-ops"><legend class="oculto">Opciones de {esc(i["n"])}</legend>' + ''.join(f'''<label><input type="radio" name="op-{i['id']}" value="{k}"{'' if k else ' checked'}><span>{esc(o['et'])}{f"<small>{con_iva(euros(o['mes'] * 12))} en total</small>" if 'cuotas' in o['et'] else ''}</span>{importe(o, o['tipo'] == 'desde')}</label>''' for k, o in enumerate(i['ops'])) + '</fieldset>'
-    return f'''<li data-v="{esc(json.dumps(datos_t(i), ensure_ascii=False))}"><label class="tf-f"><input type="checkbox" data-t="{i['id']}"><b class="tf-x">{esc(i['n'])}</b>{importe(i['ops'][0])}</label>{ops}<dl class="tf-d"><div><dt>Qué hacemos por ese precio</dt><dd>{esc(i['hace'])}.</dd></div><div><dt>{fuera_t(i)}</dt><dd>{esc(con_iva(i['fuera']))}.</dd></div></dl></li>'''
+    return f'''<li data-v="{esc(json.dumps(datos_t(i), ensure_ascii=False))}"><label class="tf-f"><input type="checkbox" data-t="{i['id']}"><b class="tf-x">{esc(i['n'])}</b>{importe(i['ops'][0])}</label>{ops}<dl class="tf-d"><div><dt>Qué hacemos por ese precio</dt><dd>{esc(i['hace'])}.</dd></div><div><dt>{fuera_t(i)}</dt><dd>{esc(con_iva(i['fuera']))}.</dd></div>{aparte(i)}</dl></li>'''
 
 
 def BARRA(p): return f'''<div class="tf-barra" data-ir="{p.a('contacto/')}" role="region" aria-label="Lo que has marcado" hidden><p role="status"></p><button type="button" class="tf-quita">Vaciar</button><a class="boton" href="{p.a('contacto/')}">Pedir esto</a></div>
@@ -79,25 +91,67 @@ def plegado(filas, titulo):
 
 
 def packs(p, h='h3'):
-    return '<ul class="tf-packs">' + ''.join(f'''<li class="{c}"><{h}>{esc(i['n'])}</{h}><p>{esc(i['hace'])}.</p><p class="tf-no"><b>No entra:</b> {esc(i['fuera'][0].lower() + i['fuera'][1:])}.</p><div>{importe(i['ops'][0])}<small>{'Por separado, ' + euros(i['suelto']) if i['suelto'] > i['ops'][0]['uno'] else ''}</small></div><a class="boton" href="{p.a('contacto/', 'pide=' + i['id'])}" aria-label="Pedir el pack {esc(i['n'])}">Pedir este pack</a></li>''' for i, c in zip(PACKS, ('naranja', 'blush', 'granate'))) + '</ul>'
+    return '<ul class="tf-packs">' + ''.join(f'''<li class="{c}"><{h}>{esc(i['n'])}</{h}><p>{esc(i['hace'])}.</p><p class="tf-no"><b>No entra:</b> {esc(i['fuera'][0].lower() + i['fuera'][1:])}.</p>{en_pack(i)}<div>{importe(i['ops'][0])}<small>{'Por separado, ' + euros(i['suelto']) if i['suelto'] > i['ops'][0]['uno'] else ''}</small></div><a class="boton" href="{p.a('contacto/', 'pide=' + i['id'])}" aria-label="Pedir el pack {esc(i['n'])}">Pedir este pack</a></li>''' for i, c in zip(PACKS, ('naranja', 'blush', 'granate'))) + '</ul>'
 
 
 PRUEBAS = [
     ('Revisión', 'Revisión completa de tu web', 'Miramos si tu web está bien configurada, si carga rápido y si Google la entiende.', 'Para casi cualquier negocio.', 'blush'),
     ('Auditoría', 'Auditoría de seguridad web', 'Buscamos fallos en una web pública y comprobamos que son reales.', 'Para quien quiere saber por dónde podrían entrar.', 'naranja'),
-    ('Pentesting', 'Pentesting', 'Intentamos aprovechar los fallos como un atacante.', 'Para aplicaciones con usuarios o datos sensibles.', 'granate'),
+    ('Prueba de ataque', 'Prueba de ataque', 'Intentamos entrar como lo haría un atacante. Los técnicos lo llaman pentesting.', 'Para aplicaciones con usuarios o datos delicados.', 'granate'),
 ]
 
 
 def tres_pruebas(p):
     li = ''.join(f'''<li class="{c}"><h3>{a}</h3><p>{b}</p><p class="tf-no">{q}</p><div>{importe(ficha(n)['ops'][0])}</div><a class="boton" href="{p.a('contacto/', 'pide=' + ficha(n)['id'])}">Pedir {a.lower()}</a></li>''' for a, n, b, q, c in PRUEBAS)
-    return f'<section class="tf-inicio blanco"><div class="tf-cab"><h2>¿Revisión, auditoría o pentesting?</h2><p>Suenan parecido y no son lo mismo. Si dudas, empieza por el chequeo gratuito y te decimos cuál te toca.</p></div><ul class="tf-packs">{li}</ul></section>'
+    return f'<section class="tf-inicio blanco"><div class="tf-cab"><h2>¿Revisión, auditoría o prueba de ataque?</h2><p>Suenan parecido y no son lo mismo. Si dudas, empieza por el chequeo gratuito y te decimos cuál te toca.</p></div><ul class="tf-packs">{li}</ul></section>'
 
 
 def dos_planes(p):
-    li = ''.join(f'''<li class="{c}"><h3>{esc(i['n'])}</h3><p>{esc(i['hace'])}.</p><p class="tf-no"><b>No entra:</b> {esc(i['fuera'][0].lower() + i['fuera'][1:])}.</p><div>{importe(i['ops'][0])}</div><a class="boton" href="{p.a('contacto/', 'pide=' + i['id'])}">Pedir este plan</a></li>''' for i, c in ((ficha('Prevención esencial'), 'blush'), (ficha('Prevención completa'), 'naranja')))
-    return f'<section class="tf-inicio blanco" id="planes"><div class="tf-cab"><h2>Dos planes para adelantarte</h2><p>Para un negocio de hasta 10 equipos. Las licencias van aparte y a tu nombre, y te damos su importe por escrito antes de empezar. Sin permanencia: se avisa con 30 días.</p></div><ul class="tf-packs dos-p">{li}</ul></section>'
+    li = ''.join(f'''<li class="{c}"><h3>{esc(i['n'])}</h3><p>{esc(i['hace'])}.</p><p class="tf-no"><b>No entra:</b> {esc(i['fuera'][0].lower() + i['fuera'][1:])}.</p>{en_pack(i)}<div>{importe(i['ops'][0])}</div><a class="boton" href="{p.a('contacto/', 'pide=' + i['id'])}">Pedir este plan</a></li>''' for i, c in ((ficha('Prevención esencial'), 'blush'), (ficha('Prevención completa'), 'naranja')))
+    return f'<section class="tf-inicio blanco" id="planes"><div class="tf-cab"><h2>Dos planes para adelantarte</h2><p>Para un negocio de hasta 10 equipos. Las licencias son lo que cobra el fabricante de cada programa: las pagas tú directamente y te damos el importe por escrito antes de empezar. Sin permanencia: se avisa con 30 días.</p></div><ul class="tf-packs dos-p">{li}</ul></section>'
 
+
+
+def rango(a, b, k=1):
+    a, b = round(a * k), round(b * k)
+    return euros(a) if a == b else f'de {euros(a)[:-2]} a {euros(b)}'
+
+
+def ejemplos(p, solo=None):
+    """Presupuestos completos: lo nuestro, lo de otras empresas y el total del primer año."""
+    def tr(n, a, b, k='', unos=''):
+        return f'<tr{f" class={k}" if k else ""}><th scope="row">{n}</th><td>{unos}{rango(a, b)}</td><td>{unos}{rango(a, b, 1.21) if a != b or unos else euros(a * 1.21)}</td></tr>'
+
+    def hoja(e):
+        lin = ''
+        for i, o, m in e['lineas']:
+            pack = 'Pack ' if i in PACKS else ''
+            if o['uno']: lin += tr(f'{pack}{esc(i["n"].split(" (")[0].split(",")[0])}{"<small>una sola vez, al empezar</small>" if m else ""}', o['uno'], o['uno'])
+            if m: lin += tr(f'{esc(i["n"])}<small>{m} meses, a {euros(o["mes"])}</small>', o['mes'] * m, o['mes'] * m)
+        ot = ''.join(tr(f'{esc(t["n"])}{f"<small>para {c} {"ordenadores" if "ordenador" in t["cada"] else "personas"}</small>" if c > 1 else ""}', a, b, unos='unos ' if a == b else '') for t, c, a, b in e['otros'])
+        nos = e['una'] + e['cuotas']
+        con_alta = any(o['alta'] for i, o, m in e['lineas'])
+        una = f'{con_iva(euros(e["una"]))} una sola vez, al empezar.' if con_alta else f'La mitad al empezar, {con_iva(euros(e["una"] / 2)) if e["una"] % 2 == 0 else euros(e["una"] / 2) + f" ({euros(e['una'] * .605)} con IVA)"}, y la otra mitad al entregar.' if e['una'] else ''
+        men = next((f'Y {con_iva(euros(o["mes"]) + "/mes")}.' for i, o, m in e['lineas'] if m), '')
+        d2 = e['despues']
+        return f'''<article class="presu" id="ej-{e['id']}"><h3>{esc(e['titulo'])}</h3><p>{esc(e['lead'])}</p>
+<table><thead><tr><td></td><th scope="col">Sin IVA</th><th scope="col">Con IVA</th></tr></thead>
+<tbody><tr class="cab-h"><th colspan="3" scope="rowgroup">Nos paga a nosotros</th></tr>{lin}</tbody>
+<tbody><tr class="cab-h"><th colspan="3" scope="rowgroup">Paga a otras empresas el primer año, aproximado</th></tr>{ot}</tbody>
+<tfoot>{tr('Total del primer año', nos + e['ra'], nos + e['rb'], 'tot', 'unos ' if e['ra'] == e['rb'] else '')}{tr('Cada año después', d2 + e['ra'], d2 + e['rb'], unos='unos ' if e['ra'] == e['rb'] else '')}</tfoot></table>
+<p><b>Cómo nos paga.</b> {una} {men}</p><ul>{''.join(f'<li>{esc(x)}</li>' for x in e['notas'])}</ul></article>'''
+    return f'''<section class="vino hojas" id="ejemplos"><h2>Cuatro presupuestos completos</h2><p class="lead">Los negocios son inventados y los precios son los nuestros. Así verías el tuyo: qué nos pagas a nosotros, qué pagas a otras empresas y cuánto suma el primer año.</p><div>{''.join(map(hoja, EJEMPLOS))}</div></section>'''
+
+
+def terceros(p):
+    li = ''.join(f'<div><dt>{esc(t["n"])}</dt><dd><b>{esc(t["cuanto"])}.</b> {esc(t["que"])}</dd></div>' for t in TERCEROS.values())
+    return f'''<section class="dos blanco" id="aparte"><div class="pega"><h2>Lo que no cobramos nosotros</h2><p>Una web o un programa necesita cosas que venden otras empresas. Las pagas tú directamente, a tu nombre, y no nos llevamos comisión.</p><p>Son importes orientativos sin IVA, consultados en diciembre de 2026. Los tuyos te los damos antes de empezar.</p></div><dl class="detalle">{li}</dl></section>'''
+
+
+def palabras(p, texto):
+    """Las palabras técnicas que salen en una página, explicadas."""
+    v = [(n, x) for n, rx, x in GLOSARIO if rx.search(texto)]
+    return f'<section class="dos blanco voces"><div class="pega"><h2>Palabras que salen en esta página</h2><p>Si alguna otra no se entiende, dínoslo. Es fallo nuestro.</p></div>{dl(v)}</section>' if v else ''
 
 
 def cuotas(p):
@@ -120,7 +174,7 @@ PARADAS = [
     ('Cada venta avanza sola', 'Entra un pedido y lo demás ocurre sin copiar datos de un sitio a otro.', ['automatizaciones', 'transformacion-digital']),
     ('Contesta aunque estés liado', 'Un asistente resuelve lo de siempre en la web o por WhatsApp. Si se complica, te lo pasa.', ['inteligencia-artificial']),
     ('Y tú lo ves en una pantalla', 'Un programa hecho a la forma de trabajar de tu equipo, en lugar de seis hojas de cálculo.', ['software-a-medida', 'crm']),
-    ('Conectado y protegido', 'Lo revisa un ingeniero de seguridad con años en banca. Puedes empezar por una sola pieza.', ['ciberseguridad', 'servicio-tecnico', 'mantenimiento-web']),
+    ('Conectado y protegido', 'Lo revisa un ingeniero de seguridad con años en banca. Puedes empezar por una sola cosa.', ['ciberseguridad', 'servicio-tecnico', 'mantenimiento-web']),
 ]
 
 
@@ -140,7 +194,7 @@ def inicio(p):
 <div class="paradas">{par}</div><nav class="ruta" aria-label="Recorrido">{ruta}</nav></div></section>
 <script type="application/json" id="negocios">{datos}</script>
 {necesidades(p)}
-<section class="tf-inicio blanco"><div class="tf-cab"><h2>Precios que puedes mirar antes de llamar</h2><p>Tres packs para empezar. Cada uno dice qué se hace por ese precio y qué queda fuera. El resto de servicios está en la tarifa, ordenado por lo que necesitas.</p><a class="enlace" href="{p.a('precios/')}">Ver todos los precios</a></div>{packs(p)}</section>
+<section class="tf-inicio blanco"><div class="tf-cab"><h2>Precios que puedes mirar antes de llamar</h2><p>Tres packs para empezar. Cada uno dice qué se hace por ese precio y qué queda fuera. El resto de servicios está en la tarifa, ordenado por lo que necesitas.</p><p class="tf-enl"><a class="enlace" href="{p.a('precios/')}">Ver todos los precios</a> <a class="enlace" href="{p.a('precios/', 'ejemplos')}">Ver presupuestos de ejemplo</a></p></div>{packs(p)}</section>
 <section class="cuidado blush"><h2>Hecho con el cuidado que exige un banco</h2><div><p>La seguridad en la nube es nuestro oficio, y lo hemos aprendido en el sector bancario, donde un permiso de más o una copia sin probar se pagan caros. Hacemos webs y programas para negocios con esa misma manera de trabajar.</p><p>Nos cuentas qué necesitas, te decimos qué haríamos y cuánto cuesta. Si algo no te hace falta, también te lo decimos.</p><div class="acc"><a class="boton" href="{p.a('quienes-somos/')}">Quiénes somos</a></div></div></section>
 <section class="metodo vino"><h2>Cómo trabajamos</h2><ol><li><h3>Escuchar</h3><p>Nos cuentas qué pasa, sin tecnicismos. Mejor en tu negocio que en una sala de reuniones.</p></li><li><h3>Proponer</h3><p>Qué se hace, cuándo se entrega y cuánto cuesta. Por escrito y con las dudas resueltas.</p></li><li><h3>Construir</h3><p>Ves cada avance en un enlace privado y opinas cuando cambiar todavía es fácil.</p></li><li><h3>Cuidar</h3><p>Publicamos, te enseñamos a usarlo y seguimos pendientes si quieres que lo estemos.</p></li></ol></section>
 <section class="blush"><h2>De Seseña a donde haga falta</h2><p style="margin-top:22px;font-size:21px;max-width:40em">Nos vemos en tu negocio en estos municipios y alrededores. Con el resto de España trabajamos a distancia.</p>{vias(p)}</section>
@@ -223,11 +277,12 @@ for s in SERVICIOS.values():
 <div>{mock(s['mock'], True, s['mock'] in VIVOS)}<p class="nota-ej" style="margin-top:14px">{aviso}</p></div></section>
 <section class="llevas" style="--c:{ESCENA[slug][0]}"><div><h2>Qué te llevas</h2><ul>{''.join(f'<li>{esc(x[0])}</li>' for x in d['G'])}</ul></div><div><h2>Qué puedes esperar</h2><ul>{''.join(f'<li>{esc(x[0])}</li>' for x in d['F'])}</ul></div></section>
 <section class="hechura blush"><div class="lado-f">{escena(p, slug, 'ancha')}</div><div><h2>Cómo lo hacemos</h2><ol class="pasos en-v">{''.join(f'<li><h3>{esc(a)}</h3><p>{esc(b)}</p></li>' for a, b in d['P'])}</ol></div></section>
-{f'''<section class="sigue blush"><h2>Elige por dónde empezar</h2><ul>{"".join(f'<li><a href="{p.a("servicios/" + x["slug"] + "/")}"><b>{esc(x["nombre"])}</b><span>{esc(x["corto"])}</span></a></li>' for x in frentes)}</ul></section>''' if frentes else ''}{dos_planes(p) if pro else ''}<section class="dos {'blush' if pro else 'blanco'} tf-serv" id="precios"><div class="pega"><h2>{'Antes, lo básico' if pro else 'Qué se hace por cada precio'}</h2><p>{'Correo, cuentas y copias van antes que lo demás. Si ya los tienes, puedes contratar un plan o cualquiera de sus piezas. ' if pro else 'Con precio cerrado pagas lo que pone si tu caso encaja en lo descrito. ' if any(o['tipo'] == 'cerrado' for i in suyos for o in i['ops']) else ''}{'«Desde» es el caso más sencillo, y el tuyo va por escrito antes de empezar.' if any(o['tipo'] == 'desde' for i in suyos for o in i['ops']) else ''}</p><p><a class="enlace" href="{p.a('precios/', nec['id'])}">Ver toda la tarifa</a></p></div><div><ul class="tf-l">{''.join(map(fila, mios))}</ul>{plegado(resto, 'Las siete piezas, por separado' if pro else 'También te puede servir')}</div></section>
+{f'''<section class="sigue blush"><h2>Elige por dónde empezar</h2><ul>{"".join(f'<li><a href="{p.a("servicios/" + x["slug"] + "/")}"><b>{esc(x["nombre"])}</b><span>{esc(x["corto"])}</span></a></li>' for x in frentes)}</ul></section>''' if frentes else ''}{dos_planes(p) if pro else ''}<section class="dos {'blush' if pro else 'blanco'} tf-serv" id="precios"><div class="pega"><h2>{'Antes, lo básico' if pro else 'Qué se hace por cada precio'}</h2><p>{'Correo, cuentas y copias van antes que lo demás. Si ya los tienes, puedes contratar un plan o cualquiera de sus piezas. ' if pro else 'Con precio cerrado pagas lo que pone si tu caso encaja en lo descrito. ' if any(o['tipo'] == 'cerrado' for i in suyos for o in i['ops']) else ''}{'«Desde» es el caso más sencillo, y el tuyo va por escrito antes de empezar.' if any(o['tipo'] == 'desde' for i in suyos for o in i['ops']) else ''}</p><p><a class="enlace" href="{p.a('precios/', nec['id'])}">Ver toda la tarifa</a><br><a class="enlace" href="{p.a('precios/', 'ejemplos')}">Ver presupuestos de ejemplo</a></p></div><div><ul class="tf-l">{''.join(map(fila, mios))}</ul>{plegado(resto, 'Cada protección, por separado' if pro else 'También te puede servir')}</div></section>
 {cuotas(p) if slug == 'paginas-web' else tres_pruebas(p) if slug in ('ciberseguridad', 'seguridad-web', 'pentesting') else ''}<section class="dos {'blanco' if slug in ('defensa-proactiva', 'paginas-web', 'ciberseguridad', 'seguridad-web', 'pentesting') else 'blush'}" id="incluye"><div class="pega"><h2>Qué sabemos hacer</h2><p>Lo que entra en cada precio está más arriba. Si necesitas algo que no sale allí, te lo presupuestamos antes.</p></div>{dl(d['I'])}</section>
 {'' if not tipos else f'''<section class="tipos vino"><h2>{esc(uno(d, 'V'))}</h2><ul>{''.join(f'<li><h3>{esc(a)}</h3><p>{esc(b)}</p><em>{esc(z)}</em></li>' for a, b, z in tipos)}</ul>{'' if pro else '<p class="nota-ej" style="margin-top:20px">Los plazos son orientativos. El tuyo va por escrito en el presupuesto.</p>'}</section>'''}
 <section class="mitades"><div class="granate"><h2>Qué hace que cueste más o menos</h2><ul>{''.join(f'<li>{esc(x[0])}</li>' for x in d['E'])}</ul><p>Antes de empezar tienes el precio final por escrito.</p>{lig}</div><div class="naranja"><h2>Cuándo no te lo recomendamos</h2><ul>{''.join(f'<li>{esc(x[0])}</li>' for x in d['N'])}</ul></div></section>
 <section class="dos blanco"><h2>Preguntas sobre {esc(s['nombre'][0].lower() + s['nombre'][1:] if not s['nombre'].startswith(('CRM', 'SaaS', 'WordPress', 'Google')) else s['nombre'])}</h2><div>{faqs(fq)}</div></section>
+{palabras(p, ' '.join(y for k in 'HLGFIVvPENQ' for x in d.get(k, []) for y in x) + ' '.join(i['n'] + i['hace'] + i['fuera'] + ' '.join(t['n'] for t in i['otros']) for i in mios))}
 <section class="sigue blush"><h2>Suele ir con</h2><ul>{''.join(f'<li><a href="{p.a("servicios/" + r.strip() + "/")}"><b>{esc(SERVICIOS[r.strip()]["nombre"])}</b><span>{esc(SERVICIOS[r.strip()]["corto"])}</span></a></li>' for r in uno(d, 'R').split(','))}</ul></section>
 <section class="cerca blanco"><h2>También en persona</h2><p>Estamos en Seseña y nos acercamos a tu negocio en estos municipios. En el resto de España trabajamos por videollamada.</p>{pueblos(p)}</section>
 {final(p, '¿Lo vemos con tu caso?', 'Cuéntanos a qué te dedicas y qué necesitas. Te respondemos con preguntas concretas o con un presupuesto.', slug, slug)}'''
@@ -241,14 +296,14 @@ for s in SERVICIOS.values():
 def quien(p):
     m, _ = migas(p, [('Inicio', ''), ('Quiénes somos', 'quienes-somos/')])
     return f'''<section class="persona naranja" style="padding-top:120px"><img src="{p.r('img/francisco-860.webp')}" width="860" height="1302" alt="Francisco Morales, fundador de MOGA Solutions" fetchpriority="high"><div>{m}<h1 style="font-size:clamp(46px,6.6vw,128px)">Soy Francisco Morales</h1><p>Soy ingeniero de seguridad y desarrollador web en Seseña. MOGA Solutions es mi manera de llevar a negocios de aquí el cuidado con el que se trabaja en sitios donde un fallo sale muy caro.</p>
-<dl class="datos-p"><div><dt>Desde 2021</dt><dd>Seguridad en la nube y desarrollo seguro en el sector bancario</dd></div><div><dt>Antes</dt><dd>Sistemas y soporte técnico en una empresa de protección de marcas en internet</dd></div><div><dt>Certificaciones</dt><dd>AWS Certified Security – Specialty<br>HashiCorp Certified: Terraform Associate</dd></div><div><dt>Base</dt><dd>Seseña, Toledo</dd></div></dl>
+<dl class="datos-p"><div><dt>Desde 2021</dt><dd>Seguridad en la nube y desarrollo seguro en el sector bancario</dd></div><div><dt>Antes</dt><dd>Sistemas y soporte técnico en una empresa de protección de marcas en internet</dd></div><div><dt>Certificaciones</dt><dd>AWS Certified Security – Specialty, sobre seguridad en la nube de Amazon<br>HashiCorp Certified: Terraform Associate, sobre cambios revisables en la nube</dd></div><div><dt>Base</dt><dd>Seseña, Toledo</dd></div></dl>
 {f'<a class="enlace" href="{C.LINKEDIN}" rel="me">Mi perfil en LinkedIn</a>' if C.LINKEDIN else ''}</div></section>
 <section class="dos blanco"><h2>Qué cambia que la web te la haga alguien de seguridad</h2>{dl([
         ('Permisos justos', 'En mi trabajo reviso quién puede acceder a qué. En tu web hago lo mismo: cada persona con su usuario y solo con lo que necesita.'),
-        ('El código se revisa antes', 'Los fallos se buscan antes de publicar, no cuando llega el aviso. También en las piezas de terceros, que es por donde se cuelan muchos.'),
+        ('Se revisa antes', 'Los fallos se buscan antes de publicar, no cuando llega el aviso. También en las piezas que hacen otros, que es por donde se cuelan muchos.'),
         ('Las copias se prueban', 'Una copia vale cuando alguien la ha restaurado. Yo la restauro.'),
-        ('Todo queda montado por escrito', 'La infraestructura se define en ficheros, así que se puede repetir, revisar y entregar a otra persona.'),
-        ('El correo no se suplanta', 'Configuro tu dominio para que nadie pueda mandar facturas falsas con tu nombre tan fácilmente.'),
+        ('Todo queda montado por escrito', 'Queda apuntado cómo está hecho todo, así que otra persona puede revisarlo, repetirlo o continuarlo.'),
+        ('El correo no se suplanta', 'Preparo tu correo para que nadie pueda mandar facturas falsas con tu nombre tan fácilmente.'),
         ('Sin alarmismo', 'No todo es grave. Te digo qué arreglar ya, qué puede esperar y qué no merece tu dinero.')])}</section>
 <section class="frase vino"><p>{' '.join(f'<span>{w}</span>' for w in 'Prefiero pocos proyectos y conocerlos por dentro. Si me escribes, te contesto yo. Si algo falla, sabes a quién llamar.'.split())}</p></section>
 <section class="dos blush"><h2>Cómo soy trabajando</h2>{dl([
@@ -295,8 +350,8 @@ CONDICIONES = [
     ('Mantenimiento sin permanencia', 'Puedes dejarlo cuando quieras. Solo las webs en cuotas tienen compromiso de 12 meses.'),
     ('Webs hechas por otros', 'Antes de empezar el mantenimiento hace falta la revisión completa, {p:Revisión completa de tu web}.'),
     ('Pruebas de seguridad', 'Solo en sistemas tuyos y con autorización firmada. Ninguna prueba garantiza que no exista ningún fallo.'),
-    ('Controles en equipos y datos', 'Antes de activar controles en equipos, navegación o datos hay que informar a la plantilla. Te damos un texto base para que lo revise tu asesoría.'),
-    ('Licencias de seguridad', 'Van aparte y a tu nombre. Te damos el importe por escrito antes de empezar.'),
+    ('Aviso a tu plantilla', 'Antes de poner controles en los ordenadores o en internet hay que informar a la plantilla. Te damos un texto base para que lo revise tu asesoría.'),
+    ('Licencias', 'Es lo que cobra el fabricante por usar su programa. Van aparte y a tu nombre, y te damos el importe por escrito antes de empezar.'),
     ('Confidencialidad', 'Lo que nos cuentes se usa para el trabajo contratado y nada más.'),
 ]
 def grupo(p, g):
@@ -309,15 +364,18 @@ def grupo(p, g):
 def precios(p):
     m, _ = migas(p, [('Inicio', ''), ('Precios', 'precios/')])
     chips = ''.join(f'<label><input type="radio" name="tf-grupo" value="{k}"><span>{n}</span></label>' for k, n in [(x['id'], x['corto']) for x in NECESIDADES] + [('', 'Todo')])
-    return f'''<section class="p-hero blanco tf-hero">{m}<h1>Todos los precios, a la vista</h1><p class="lead">Elige qué necesitas y mira qué se hace por cada precio y qué queda fuera. Verás primero el importe sin IVA y, entre paréntesis, con IVA.</p><p class="acc"><a class="boton" href="#tarifa-completa">Buscar un precio</a></p></section>
-<section class="blush tf-todo" id="tarifa-completa"><h2>¿Qué necesitas?</h2><dl class="tf-clave"><div><dt>Precio cerrado</dt><dd>Es lo que pagas si tu caso encaja en lo descrito.</dd></div><div><dt>Desde</dt><dd>Es el precio del caso más sencillo. Al lado se explica qué lo hace subir, y el importe final se da por escrito antes de empezar.</dd></div></dl>
+    return f'''<section class="p-hero blanco tf-hero">{m}<h1>Todos los precios, a la vista</h1><p class="lead">Elige qué necesitas y mira qué se hace por cada precio y qué queda fuera. Verás primero el importe sin IVA y, entre paréntesis, con IVA.</p><p class="acc"><a class="boton" href="#tarifa-completa">Buscar un precio</a><a class="enlace" href="#ejemplos">Ver presupuestos de ejemplo</a></p></section>
+<section class="blush tf-todo" id="tarifa-completa"><h2>¿Qué necesitas?</h2><dl class="tf-clave"><div><dt>Precio cerrado</dt><dd>Es lo que pagas si tu caso encaja en lo descrito.</dd></div><div><dt>Desde</dt><dd>Es el precio del caso más sencillo, y el tuyo puede ser más alto. Al lado se explica qué lo hace subir. Tienes la cifra final por escrito antes de decir que sí.</dd></div><div><dt>Cuota mensual</dt><dd>Se paga cada mes mientras lo quieras. Algunas llevan además un pago al empezar, y está escrito debajo del precio.</dd></div><div><dt>Con IVA y sin IVA</dt><dd>Lo que sale de tu cuenta es el importe con IVA, el que va entre paréntesis. Si eres empresa o autónomo, pregunta a tu gestoría si puedes recuperarlo.</dd></div></dl>
 <div class="tf-busca" hidden><label class="tf-q"><span>Buscar</span><input type="search" id="tf-q" placeholder="correo, tienda, copias…" autocomplete="off"></label><fieldset class="opciones"><legend class="oculto">Grupo</legend>{chips}</fieldset></div>
 <p class="tf-nada" role="status"></p>{''.join(grupo(p, g) for g in GRUPOS.values())}</section>
+{ejemplos(p)}
+{terceros(p)}
 <section class="tf-inicio blanco"><div class="tf-cab"><h2>Packs que salen mejor que por separado</h2><p>Lo que casi todos los negocios pequeños necesitan primero, junto y con un solo precio.</p></div>{packs(p)}</section>
 {cuotas(p)}
 <section class="dos blanco"><h2>Condiciones para todos</h2>{dl(CONDICIONES)}</section>
 <section class="mitades"><div class="vino"><h2>Cómo pagar menos por lo mismo</h2><ul><li>Trae los textos y las fotos preparados.</li><li>Empieza por la parte que más dinero o tiempo te devuelva.</li><li>Decide quién aprueba, y que sea una persona.</li><li>Usa un programa del mercado cuando cubra casi todo. Te diremos cuál.</li></ul></div><div class="naranja"><h2>Lo que no ofrecemos</h2><ul><li>Vigilancia humana las 24 horas ni urgencias garantizadas.</li><li>Emitir certificados oficiales. Te preparamos para la ISO y los firma una entidad acreditada.</li><li>Dominios a nuestro nombre.</li><li>Comisiones ocultas por los programas que te recomendamos.</li></ul></div></section>
 <section class="dos blanco"><h2>Dudas sobre dinero</h2><div>{faqs(GENERALES['Precio y pagos'])}</div></section>
+{palabras(p, ' '.join(i['n'] + ' ' + i['hace'] + ' ' + i['fuera'] + ' ' + ' '.join(t['n'] + ' ' + t['que'] for t in i['otros']) for i in TARIFA.values()))}
 {final(p, '¿No sabes qué marcar?', 'Cuéntanos qué te pasa y te decimos qué servicio es, cuánto cuesta y si te compensa.')}'''
 
 

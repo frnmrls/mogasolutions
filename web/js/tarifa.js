@@ -15,12 +15,12 @@
   const titulo = (f) => f[0] + (f[5] ? `, ${f[5][0].toLowerCase()}${f[5].slice(1)}` : '');
   function suma(fichas) {
     const u = fichas.reduce((s, f) => s + f[1], 0), m = fichas.reduce((s, f) => s + f[2], 0);
-    const escribe = (k) => [u && euros(u * k), m && `${euros(m * k)} al mes`].filter(Boolean).join(' y ');
+    const escribe = (k) => [u && euros(u * k) + (m ? ' una vez' : ''), m && `${euros(m * k)} al mes`].filter(Boolean).join(' y ');
     const horas = fichas.some((f) => f[4].includes('/hora')), hay = u || m;
     return {
       total: hay ? (fichas.some((f) => f[3]) ? 'desde ' : '') + escribe(1) : horas ? 'por horas' : 'gratis',
       iva: hay ? `${escribe(1.21)} con IVA` : '',
-      notas: [hay && horas && 'más las horas sueltas', fichas.some((f) => f[4].includes('/equipo')) && 'contando 4 equipos', fichas.some((f) => f[4].includes('por equipo')) && 'contando 5 equipos'].filter(Boolean).join(', '),
+      notas: [hay && horas && 'más las horas sueltas', fichas.some((f) => f[4].includes('/equipo')) && 'contando 4 ordenadores', fichas.some((f) => f[4].includes('por ordenador')) && 'contando 5 ordenadores'].filter(Boolean).join(', '),
     };
   }
 
@@ -30,7 +30,7 @@
     const fichas = new Map(casillas.map((c) => [c.dataset.t, JSON.parse(c.closest('li').dataset.v)]));
     /* Lo marcado en otra página se conserva aunque aquí no salga: id → [opción, ficha] */
     let elegidos = new Map();
-    try { elegidos = new Map(JSON.parse(guarda.lee('tarifa-3') || '[]')); } catch { /* datos de otra versión */ }
+    try { elegidos = new Map(JSON.parse(guarda.lee('tarifa-4') || '[]')); } catch { /* datos de otra versión */ }
     const pinta = () => {
       const n = elegidos.size;
       casillas.forEach((c) => {
@@ -45,7 +45,7 @@
         p.replaceChildren(b, ` ${[n === 1 ? '1 servicio' : `${n} servicios`, s.iva, s.notas].filter(Boolean).join(', ')}`);
         $('a', barra).href = `${barra.dataset.ir}#pide=${[...elegidos].map(([id, [k]]) => id + (+k ? `:${+k + 1}` : '')).join(',')}`;
       }
-      guarda.pon('tarifa-3', JSON.stringify([...elegidos]));
+      guarda.pon('tarifa-4', JSON.stringify([...elegidos]));
     };
     casillas.forEach((c) => {
       const id = c.dataset.t, ops = $$(`[name="op-${id}"]`);
@@ -109,7 +109,7 @@
         h.textContent = 'Lo que has elegido'; h.tabIndex = -1;
         ids.forEach((id) => {
           const f = de(id), li = document.createElement('li'), n = document.createElement('b'), pr = document.createElement('span'), x = document.createElement('button'), i = document.createElement('input');
-          n.textContent = titulo(f); pr.textContent = (f[3] ? 'desde ' : '') + f[4];
+          n.textContent = titulo(f); pr.textContent = (f[3] ? 'desde ' : '') + f[4].replace(' € y ', ' € una vez y ');
           x.type = 'button'; x.textContent = 'Quitar'; x.setAttribute('aria-label', `Quitar ${titulo(f)}`);
           x.addEventListener('click', () => { ids.splice(ids.indexOf(id), 1); dibuja(); ($('button', caja) || $('#mensaje')).focus(); });
           /* Oculta y marcada: así entra en el mensaje como cualquier otra opción */

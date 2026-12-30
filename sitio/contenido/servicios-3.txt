@@ -1,6 +1,6 @@
 # automatizaciones | Automatizaciones | automatizar | flujo
 T: Automatización de procesos para pymes
-D: Conectamos tus programas para que pedidos, facturas, avisos y hojas de cálculo se actualicen solos. Con Make, n8n o código propio, y con control de errores.
+D: Conectamos tus programas para que pedidos, facturas, avisos y hojas de cálculo se actualicen solos. Con aviso si algo falla.
 H: Lo que copias a mano cada día puede hacerse solo
 L: Conectamos los programas que ya usas para que los pedidos, las facturas, los avisos y las hojas de cálculo se actualicen sin que nadie copie datos. Empezamos por una tarea concreta, medimos el tiempo que ahorra y seguimos con la siguiente.
 C: Conectamos los programas que ya usas para que pedidos, facturas y avisos se muevan solos.
@@ -10,14 +10,14 @@ G: Una guía breve
 F: Los datos se copian una sola vez
 F: Te enteras si algo falla
 I: Mapa de tareas repetidas :: Apuntamos qué se hace, cuántas veces al día y cuánto tarda. Con eso se ve qué merece la pena.
-I: Conexión entre programas :: Correo, formularios, hojas de cálculo, CRM, facturación, tienda, calendario y WhatsApp.
-I: Lectura de documentos :: Datos de facturas, albaranes o pedidos en PDF que pasan a tu programa, con revisión humana cuando hay dudas.
+I: Conexión entre programas :: Correo, formularios, hojas de cálculo, programa de clientes, facturación, tienda, calendario y WhatsApp.
+I: Lectura de documentos :: Los datos de facturas, albaranes o pedidos en PDF pasan a tu programa, y una persona revisa los dudosos.
 I: Avisos útiles :: Al cliente, al equipo o al proveedor, en el momento y por el canal que miran.
-I: Control de errores :: Si algo falla, se reintenta y te llega un aviso. Un automatismo que falla en silencio es peor que hacerlo a mano.
+I: Control de errores :: Si algo falla, se reintenta y te llega un aviso. Una tarea automática que falla en silencio es peor que hacerlo a mano.
 I: Sin duplicados :: Preparamos los casos raros: el pedido que llega dos veces, el cliente que cambia de correo.
-I: Documentación :: Qué hace cada flujo, dónde se toca y cómo se para.
+I: Documentación :: Qué hace cada tarea automática, cómo se cambia y cómo se para.
 V: Por dónde suelen empezar
-v: Contactos y seguimiento :: Del formulario al CRM, respuesta inmediata y recordatorio si nadie llama. :: 3 a 7 días
+v: Contactos y seguimiento :: Del formulario a tu lista de clientes, respuesta inmediata y recordatorio si nadie llama. :: 3 a 7 días
 v: Pedidos y facturas :: Del correo o la tienda al programa de gestión, con su factura y su aviso. :: 2 a 4 semanas
 v: Citas y recordatorios :: Reserva, confirmación y recordatorio para reducir ausencias. :: 1 a 2 semanas
 v: Informes :: El resumen del lunes, hecho y enviado el lunes. :: 3 a 7 días
@@ -31,16 +31,16 @@ E: El volumen: diez pedidos al día no son mil
 E: Las cuotas de las herramientas, si hacen falta
 N: La tarea ocurre una vez al mes y dura diez minutos. No recuperarías la inversión.
 N: El proceso cambia cada semana. Primero hay que asentarlo.
-Q: ¿Cuánto cuesta automatizar una tarea? :: {p:Automatizar una tarea}, para conectar dos programas y que la tarea se haga sola, con aviso si falla. Sube con más programas o pasos. Las licencias van aparte.
+Q: ¿Cuánto cuesta automatizar una tarea? :: {p:Automatizar una tarea}, para conectar dos programas y que la tarea se haga sola, con aviso si falla. Sube con más programas o pasos. Si hace falta pagar algún programa, te decimos cuánto antes de empezar.
 Q: ¿Qué se puede automatizar en una pyme? :: Casi todo lo que consista en pasar datos de un sitio a otro, avisar, recordar, clasificar o rellenar un documento. Lo que requiere criterio se queda con una persona, con la información ya preparada.
 Q: ¿Tengo que cambiar de programas? :: Normalmente no. Trabajamos con los que ya tienes siempre que permitan alguna forma de conexión.
-Q: ¿Qué herramientas usáis? :: Make, n8n, Zapier o código propio. Elegimos según el coste mensual, dónde se guardan los datos y quién lo va a mantener.
+Q: ¿Qué herramientas usáis? :: Hay servicios que conectan programas entre sí, como Make, n8n o Zapier. Cuando no sirven, lo programamos. Elegimos según el coste mensual, dónde se guardan los datos y quién lo va a mantener.
 Q: ¿Y si falla? :: Recibes un aviso con qué ha pasado y qué dato quedó pendiente. Nada se pierde sin que alguien lo sepa.
-Q: ¿Es seguro conectar mis programas? :: Usamos accesos con permisos limitados a lo necesario y los guardamos cifrados. Puedes retirarlos en cualquier momento.
+Q: ¿Es seguro conectar mis programas? :: Damos a la conexión solo los permisos que necesita y guardamos las claves protegidas. Puedes retirarlos en cualquier momento.
 Q: ¿Cómo sé si compensa? :: Multiplica los minutos por las veces al mes y por lo que cuesta la hora de quien lo hace. Si el resultado de un año supera claramente el presupuesto, compensa. Lo calculamos contigo antes de empezar.
 R: inteligencia-artificial, crm, software-a-medida
 
-# inteligencia-artificial | Asistentes y chatbots con IA | automatizar | ia
+# inteligencia-artificial | Asistentes que contestan solos (IA) | automatizar | ia
 T: Asistentes de IA y chatbots para empresas
 D: Asistentes que contestan a tus clientes por web y WhatsApp o buscan en tus documentos, con fuentes, límites claros y paso a una persona cuando toca.
 H: Un asistente que conoce tu negocio y sabe cuándo callarse
@@ -50,19 +50,19 @@ G: El asistente con tu información
 G: La forma de pasar a una persona
 F: Responde lo habitual a cualquier hora
 F: Lo que no sabe llega a tu equipo
-I: Entrenado con lo tuyo :: Servicios, precios, horarios, condiciones, manuales. Si un dato cambia, se actualiza en un solo sitio.
-I: Web y WhatsApp :: En el canal que ya usan tus clientes, con la interfaz oficial de WhatsApp para empresas.
+I: Aprende de lo tuyo :: Servicios, precios, horarios, condiciones, manuales. Si un dato cambia, se actualiza en un solo sitio.
+I: Web y WhatsApp :: En el canal que ya usan tus clientes, con la conexión oficial de WhatsApp para empresas.
 I: Cita la fuente :: En usos internos enseña de qué documento sale cada respuesta, para poder comprobarla.
 I: Límites escritos :: Qué puede decir, qué no y qué hace cuando no sabe. No inventa precios ni promete plazos.
 I: Paso a una persona :: Con un resumen de la conversación, para no hacer repetir nada al cliente.
-I: Acciones reales :: Reservar una cita, abrir una incidencia, consultar un pedido o preparar un borrador.
-I: Privacidad :: Decidimos qué datos salen, a qué proveedor y durante cuánto tiempo. Por escrito.
+I: Acciones reales :: Reservar una cita, apuntar una avería, consultar un pedido o preparar un borrador.
+I: Privacidad :: Decidimos qué datos salen, a qué empresa van y cuánto tiempo los guarda. Por escrito.
 I: Seguimiento :: Revisamos conversaciones reales y corregimos lo que contesta mal.
 V: Qué puede hacer en tu empresa
 v: Atención a clientes :: Preguntas repetidas, reservas y estado de pedidos, a cualquier hora. :: 2 a 5 semanas
 v: Buscador interno :: Preguntas a tus manuales, contratos o tarifas y te responde con la página. :: 2 a 5 semanas
-v: Ayuda a la oficina :: Clasifica correos, resume reuniones, extrae datos de facturas y redacta borradores. :: 1 a 4 semanas
-v: IA dentro de tu programa :: Añadimos funciones de IA a la web o al software que ya tienes. :: Según el caso
+v: Ayuda a la oficina :: Clasifica correos, resume reuniones, saca datos de facturas y redacta borradores. :: 1 a 4 semanas
+v: Dentro de tu programa :: Añadimos inteligencia artificial a la web o al software que ya tienes. :: Según el caso
 P: Las preguntas de verdad :: Las sacamos de tus correos y mensajes.
 P: Límites :: Decidimos qué contesta y cuándo pasa a una persona.
 P: Prueba con tu equipo :: Lo intentáis engañar durante unos días. Es la mejor prueba.
@@ -70,19 +70,19 @@ P: Apertura :: Primero en parte del horario, luego completo.
 P: Mejora :: Cada mes se revisan los fallos.
 E: Cuánta información tiene que manejar y en qué estado está
 E: Si solo contesta o también hace cosas en tus programas
-E: Los canales y los idiomas
-E: El consumo mensual del modelo y de WhatsApp
+E: Si contesta en la web, en WhatsApp o en varios idiomas
+E: Cuántas conversaciones tenga al mes, porque WhatsApp y la inteligencia artificial cobran por uso
 N: Recibes cinco mensajes al día. Contéstalos tú: es más barato y mejor para tus clientes.
 N: Esperas que sustituya a tu equipo. Quita lo repetitivo; el trato sigue siendo cosa vuestra.
-Q: ¿Se inventa las respuestas? :: Cualquier modelo puede equivocarse. Lo reducimos limitándolo a tu información, haciendo que diga «no lo sé» y revisando conversaciones. En temas delicados, la respuesta la da una persona.
+Q: ¿Se inventa las respuestas? :: Puede equivocarse, como cualquiera. Lo reducimos limitándolo a tu información, haciendo que diga «no lo sé» y revisando conversaciones. En temas delicados, la respuesta la da una persona.
 Q: ¿El cliente sabrá que habla con una máquina? :: Sí. El asistente se presenta como tal. Ocultarlo es mala idea y además la normativa europea va en esa dirección.
-Q: ¿Qué diferencia hay con un chatbot de botones? :: El de botones sigue un guion fijo y vale para cosas muy simples. El asistente entiende la pregunta aunque venga mal escrita y busca la respuesta en tu información.
-Q: ¿Mis datos se usan para entrenar modelos? :: Trabajamos con servicios profesionales cuyas condiciones permiten excluirlo, y te indicamos cuál usamos y dónde trata los datos.
+Q: ¿Qué diferencia hay con un chat de botones? :: El de botones sigue un guion fijo y vale para cosas muy simples. El asistente entiende la pregunta aunque venga mal escrita y busca la respuesta en tu información.
+Q: ¿Usarán mis datos para mejorar la inteligencia artificial de otros? :: Trabajamos con servicios profesionales cuyas condiciones permiten excluirlo, y te indicamos cuál usamos y dónde trata los datos.
 Q: ¿Cuánto cuesta? :: El asistente en la web, {p:Asistente en la web}. En WhatsApp, {p:Asistente en WhatsApp}, con el consumo de mensajes aparte. Te damos una estimación con tu volumen y ponemos un tope de gasto.
 Q: ¿Funciona con mi WhatsApp actual? :: Puede usarse un número existente o uno nuevo. Depende de cómo lo tengas hoy, y lo miramos antes para que no pierdas conversaciones.
 R: automatizaciones, paginas-web, iso-42001
 
-# transformacion-digital | Transformación digital | automatizar | hoja
+# transformacion-digital | Digitalizar tu empresa | automatizar | hoja
 T: Transformación digital para pymes de La Sagra y Madrid Sur
 D: Revisamos cómo trabaja tu empresa y proponemos qué digitalizar primero, con costes y tiempos. Sin cambiarlo todo a la vez ni vender programas que no usarás.
 H: Digitalizar tu empresa sin ponerla patas arriba
@@ -105,50 +105,50 @@ E: Cuántas personas y departamentos hay
 E: El estado de los datos y programas actuales
 E: Si solo quieres el plan o también la puesta en marcha
 N: Buscas un informe para el cajón. El diagnóstico sirve si alguien con capacidad de decidir va a hacer algo con él.
-Q: ¿Qué es la transformación digital en una empresa pequeña? :: Dejar de escribir lo mismo tres veces, encontrar un documento en diez segundos y poder mirar cómo va el negocio sin preguntar a nadie. Lo demás es vocabulario.
+Q: ¿Qué es eso de la transformación digital? :: Dejar de escribir lo mismo tres veces, encontrar un documento en diez segundos y poder mirar cómo va el negocio sin preguntar a nadie. Lo demás es vocabulario.
 Q: ¿Hay ayudas para digitalizar? :: Las convocatorias cambian cada año y dependen de tu tamaño y tu comunidad. Miramos cuáles están abiertas en el momento y te decimos si encajas, aunque no planteamos un proyecto que solo tenga sentido con subvención.
 Q: Mi equipo es reacio a los cambios. :: Suele tener motivos. Empezamos por algo que les quite trabajo a ellos, no a la dirección, y lo decidimos con ellos delante.
 Q: ¿Tendré que contratar a alguien? :: Normalmente no. Buscamos herramientas que pueda llevar el equipo que ya tienes, con nuestro apoyo si lo quieres.
 Q: ¿Venís a la empresa? :: Sí. Vamos a los pueblos que están a unos veinte minutos de Seseña, desde Illescas hasta Aranjuez y Getafe.
 R: automatizaciones, crm, servicio-tecnico
 
-# ciberseguridad | Ciberseguridad | seguridad | informe
+# ciberseguridad | Buscar fallos de seguridad | seguridad | informe
 T: Ciberseguridad para empresas: servicios y precios
 D: Seguridad para webs, correo, equipos, plantillas, aplicaciones y nube, con lo que incluye cada servicio, su precio y un chequeo gratis para empezar.
 H: Encontramos los fallos antes que quien los aprovecha
-L: Protegemos tu web, tu correo, tu equipo, tus aplicaciones y tu nube. Puedes empezar por un chequeo gratuito y seguir solo con lo que haga falta. Lo hace un ingeniero de seguridad con experiencia en banca y certificación AWS Security Specialty, y si quieres también lo corregimos.
+L: Protegemos tu web, tu correo, tu equipo, tus aplicaciones y tu nube. Puedes empezar por un chequeo gratuito y seguir solo con lo que haga falta. Lo hace un ingeniero de seguridad con experiencia en banca, y si quieres también lo corregimos.
 C: Buscamos los fallos antes que un atacante y te decimos cuál arreglar primero.
 G: Los fallos encontrados, ordenados por gravedad
 G: Qué hacer con cada uno
 F: Sabes qué arreglar primero
 F: Sabes qué puede esperar
 I: Auditoría de tu web :: Buscamos fallos en una web pública y los comprobamos a mano.
-I: Pentesting :: Intentamos entrar como lo haría un atacante, con tu autorización por escrito y límites acordados.
-I: Revisión de la nube :: Quién puede hacer qué en AWS, almacenamiento expuesto, claves olvidadas y registros. Es nuestra especialidad.
-I: Revisión de código :: Fallos, claves a la vista y componentes inseguros, también en proyectos creados con IA.
-I: Correo y suplantación :: SPF, DKIM y DMARC, doble factor y reglas raras en los buzones, que es por donde llegan los fraudes de facturas.
-I: Red y equipos :: Wifi, accesos remotos, copias y equipos sin actualizar.
+I: Prueba de ataque (pentesting) :: Intentamos entrar como lo haría un atacante, con tu permiso por escrito y límites acordados.
+I: Revisión de la nube :: Si tus programas están en la nube de Amazon (AWS): quién entra, qué ve cualquiera y qué claves se olvidaron. Es nuestra especialidad.
+I: Revisión por dentro :: Leemos cómo está hecho tu programa para encontrar fallos y claves a la vista, también si se creó con inteligencia artificial.
+I: Correo y suplantación :: Que nadie pueda escribir en tu nombre ni leer tus buzones, que es por donde llegan las facturas falsas.
+I: Wifi y ordenadores :: Quién se conecta, desde dónde, qué copias hay y qué está sin actualizar.
 I: Defensa proactiva :: Escudo para la web, protección de equipos y revisión de avisos, para adelantarse al ataque.
-I: Normas ISO :: Preparación, mantenimiento y auditoría interna de ISO 27001 e ISO 42001.
+I: Normas ISO :: Son certificados que demuestran que cuidas la información (27001) o la inteligencia artificial (42001). Te preparamos para conseguirlos.
 I: Informe en dos partes :: Una página para quien decide y el detalle técnico para quien lo arregla.
 I: Nueva prueba :: Corregido el fallo, volvemos a comprobarlo.
-P: Alcance y permiso :: Qué se prueba, cuándo, con qué límites y a quién avisar. Firmado antes de empezar.
-P: Pruebas :: Manuales y con herramientas, avisando al momento si aparece algo crítico.
+P: Límites y permiso :: Qué se prueba, cuándo, con qué límites y a quién avisar. Firmado antes de empezar.
+P: Pruebas :: A mano y con programas. Si aparece algo grave, te avisamos al momento.
 P: Informe :: Ordenado por el daño que cada fallo haría a tu negocio.
 P: Corrección :: La hacemos nosotros o acompañamos a tu proveedor.
 P: Comprobación :: Repetimos la prueba y lo dejamos por escrito.
-E: Cuántas webs, aplicaciones, equipos o cuentas entran en el alcance
+E: Cuántas webs, aplicaciones, equipos o cuentas hay que mirar
 E: Si se prueba desde fuera, desde dentro o con usuarios de cada tipo
 E: Si hay que cumplir una norma concreta
 E: Si incluye la corrección
 N: Esperas que el certificado lo firmemos nosotros. Te preparamos para la ISO 27001 o la 42001, y lo emite una entidad acreditada.
 N: Quieres «revisar» un sistema que no es tuyo. Sin autorización escrita del titular no tocamos nada.
-Q: ¿Qué diferencia hay entre auditoría y pentesting? :: La auditoría busca fallos en una web pública y comprueba que son reales. El pentesting intenta aprovecharlos como lo haría un atacante, y hace falta cuando hay usuarios, permisos o datos sensibles. Más arriba tienes los tres niveles con su precio.
-Q: ¿Un pentesting puede tumbar mi web? :: Se acuerdan antes las pruebas, los horarios y los límites, y lo delicado se hace en una copia. El riesgo no es cero, por eso se planifica y hay una persona de contacto disponible.
+Q: ¿Qué diferencia hay entre una auditoría y una prueba de ataque? :: La auditoría busca fallos en una web pública y comprueba que son reales. La prueba de ataque, o pentesting, intenta aprovecharlos como lo haría un atacante, y hace falta cuando hay usuarios, permisos o datos sensibles. Más arriba tienes los tres niveles con su precio.
+Q: ¿Una prueba de ataque puede tumbar mi web? :: Se acuerdan antes las pruebas, los horarios y los límites, y lo delicado se hace en una copia. El riesgo no es cero, por eso se planifica y hay una persona de contacto disponible.
 Q: Soy pequeño. ¿A quién le interesa atacarme? :: A programas que recorren internet buscando versiones con fallos, sin mirar de quién son. También a quien quiere usar tu correo para engañar a tus clientes con una factura falsa.
 Q: ¿Con qué frecuencia hay que hacerlo? :: Una revisión al año es un buen punto de partida, y siempre después de un cambio grande: web nueva, programa nuevo o cambio de proveedor.
-Q: ¿Qué hago si he sufrido un ataque? :: Desconecta de la red el equipo afectado sin apagarlo, cambia las claves desde otro equipo y no borres nada. Escríbenos. Si hay datos personales afectados puede haber un plazo de 72 horas para notificarlo a la Agencia Española de Protección de Datos, y tu asesor debe saberlo ya. INCIBE atiende dudas gratis en el 017.
-Q: ¿Guardáis la información que encontráis? :: Solo lo necesario para el informe, cifrado, y se borra en el plazo que acordemos. Firmamos confidencialidad.
+Q: ¿Qué hago si he sufrido un ataque? :: Desconecta de la red el equipo afectado sin apagarlo, cambia las claves desde otro equipo y no borres nada. Escríbenos. Si hay datos personales afectados puede haber un plazo de 72 horas para notificarlo a la Agencia Española de Protección de Datos, y tu asesor debe saberlo ya. El teléfono público 017, de INCIBE, atiende dudas gratis.
+Q: ¿Guardáis la información que encontráis? :: Solo lo necesario para el informe, protegido con clave, y se borra en el plazo que acordemos. Firmamos confidencialidad.
 Q: ¿Quién hace las pruebas? :: Un ingeniero de seguridad en la nube con experiencia en el sector bancario desde 2021. Puedes leer más en la página «Quiénes somos».
 R: mantenimiento-web, servicio-tecnico, dominios-correo-hosting
 
@@ -156,25 +156,25 @@ R: mantenimiento-web, servicio-tecnico, dominios-correo-hosting
 T: Servicio técnico informático para empresas en Seseña
 D: Soporte informático para negocios de Seseña y alrededores: equipos, redes, wifi, correo, copias y seguridad. En remoto o en tu local, por horas.
 H: Alguien a quien llamar cuando la informática se planta
-L: Damos soporte informático a negocios de Seseña, La Sagra y el sur de Madrid: equipos, redes, wifi, impresoras, correo y copias. En remoto lo resolvemos casi todo; cuando no, vamos. Se paga por horas y te avisamos antes de pasar de una.
+L: Damos soporte informático a negocios de Seseña, La Sagra y el sur de Madrid: equipos, redes, wifi, impresoras, correo y copias. A distancia lo resolvemos casi todo; cuando no, vamos. Se paga por horas y te avisamos antes de pasar de una.
 C: Escribes, te contesta una persona y lo arregla. Equipos, redes, correo y copias.
 G: El problema arreglado, o un precio para arreglarlo
 G: Una nota con lo que pasó
 F: Sabes a quién llamar cuando algo falla
 F: Te avisamos antes de pasar de una hora
-I: Ayuda en remoto :: Nos conectamos a tu pantalla con tu permiso y ves lo que hacemos.
+I: Ayuda a distancia :: Nos conectamos a tu pantalla con tu permiso y ves lo que hacemos.
 I: Visita en tu local :: Para lo que no se arregla a distancia: cableado, wifi, equipos nuevos, impresoras imposibles.
 I: Equipos nuevos :: Te decimos cuál comprar, lo dejamos configurado y pasamos los datos del antiguo.
 I: Red y wifi :: Cobertura en todo el local y una red aparte para clientes, separada de la tuya.
 I: Copias de seguridad :: Automáticas, en dos sitios y con prueba de recuperación.
-I: Correo y cuentas :: Altas, bajas, contraseñas, doble factor y buzones que no reciben.
+I: Correo y cuentas :: Altas, bajas, contraseñas, doble verificación y buzones que no reciben.
 I: Altas y bajas de personal :: El primer día todo listo, y el último día los accesos cerrados.
-I: Protección :: Actualizaciones, cifrado y permisos adecuados.
+I: Protección :: Todo al día, y que nadie pueda leer un portátil perdido.
 P: Nos cuentas :: Por mensaje o teléfono, con una foto del error si la tienes.
 P: Diagnóstico :: Te decimos qué parece, cuánto puede costar y si merece la pena.
-P: Arreglo :: En remoto o en tu local.
+P: Arreglo :: A distancia o en tu local.
 P: Prevención :: Una nota con lo que pasó y cómo evitar que se repita.
-E: Si se resuelve en remoto o hay que ir
+E: Si se resuelve a distancia o hay que ir
 E: Cuántos equipos y personas sois
 E: Las piezas o licencias, que van aparte y con tu visto bueno
 N: El ordenador tiene diez años y la reparación cuesta la mitad que uno nuevo. Te diremos que no lo arregles.
