@@ -174,6 +174,16 @@ def palabras(p, texto):
     return f'<section class="dos blanco voces"><div class="pega"><h2>Palabras que salen en esta página</h2><p>Si alguna otra no se entiende, dínoslo. Es fallo nuestro.</p></div>{dl(v)}</section>' if v else ''
 
 
+# Servicios que ganan con vernos: enseñan los municipios. Los demás se hacen igual para toda España.
+EN_PERSONA = {'paginas-web', 'google-maps', 'seo', 'diseno-de-marca', 'servicio-tecnico', 'formacion-phishing', 'transformacion-digital', 'ciberseguridad', 'seguridad-empresa'}
+DE_SEGURIDAD = {'ciberseguridad', 'seguridad-empresa', 'seguridad-web', 'pentesting', 'defensa-proactiva', 'formacion-phishing', 'normas-seguridad', 'seguridad-nube-aws', 'iso-27001', 'iso-42001'}
+def donde(p, slug):
+    seg = f' Si tu empresa está en el sur de Madrid o en La Sagra, mira <a href="{p.a("zonas/ciberseguridad/")}">qué revisamos en persona</a>.' if slug in DE_SEGURIDAD else ''
+    if slug in EN_PERSONA:
+        return f'<section class="cerca blanco"><h2>También en persona</h2><p>Estamos en Seseña y nos acercamos a tu negocio en estos municipios. En el resto de España trabajamos por videollamada.{seg}</p>{pueblos(p)}</section>'
+    return f'<section class="cerca blanco"><h2>En toda España</h2><p>Este trabajo se hace a distancia, con videollamadas y un enlace para ver cómo va.{seg or f""" Si estás <a href="{p.a("zonas/")}">cerca de Seseña</a>, también podemos vernos en tu negocio."""}</p></section>'
+
+
 # ---------- Inicio ----------
 def necesidades(p):
     """Las seis puertas de la portada. «Algo no funciona» va debajo, en una línea."""
@@ -299,7 +309,7 @@ for s in SERVICIOS.values():
 <section class="dos blanco"><h2>Preguntas sobre {esc(s['nombre'][0].lower() + s['nombre'][1:] if not s['nombre'].startswith(('CRM', 'SaaS', 'WordPress', 'Google')) else s['nombre'])}</h2><div>{faqs(fq)}</div></section>
 {palabras(p, ' '.join(y for k in 'HLGFIVvPENQ' for x in d.get(k, []) for y in x) + ' '.join(i['n'] + i['hace'] + i['fuera'] + ' '.join(t['n'] for t in i['otros']) for i in mios))}
 <section class="sigue blush"><h2>Suele ir con</h2><ul>{''.join(f'<li><a href="{p.a("servicios/" + r.strip() + "/")}"><b>{esc(SERVICIOS[r.strip()]["nombre"])}</b><span>{esc(SERVICIOS[r.strip()]["corto"])}</span></a></li>' for r in uno(d, 'R').split(','))}</ul></section>
-<section class="cerca blanco"><h2>También en persona</h2><p>Estamos en Seseña y nos acercamos a tu negocio en estos municipios. En el resto de España trabajamos por videollamada.</p>{pueblos(p)}</section>
+{donde(p, slug)}
 {final(p, '¿Lo vemos con tu caso?', 'Cuéntanos a qué te dedicas y qué necesitas. Te respondemos con preguntas concretas o con un presupuesto.', slug, slug)}'''
 
     oferta = {'@type': 'Service', '@id': f'{BASE}/{ruta}#servicio', 'name': s['nombre'], 'serviceType': s['nombre'], 'description': uno(d, 'L'), 'url': f'{BASE}/{ruta}', 'provider': {'@id': ID('negocio')}, 'areaServed': AREAS,
@@ -401,12 +411,13 @@ escribe('precios/', 'Precios de páginas web, software y ciberseguridad', 'Tarif
 # ---------- Zonas ----------
 def zonas(p):
     m, _ = migas(p, [('Inicio', ''), ('Zonas', 'zonas/')])
-    return f'''<section class="p-hero blush">{m}<h1>Cerca, para poder ir a verlo</h1><p class="lead">Estamos en Seseña. En estos municipios podemos reunirnos en tu negocio, ver el problema delante y volver si hace falta. Elige el tuyo y te contamos qué hacemos allí.</p>{vias(p)}<p class="nota-ej" style="margin-top:44px">Esquema de carreteras, no está a escala. Si tu pueblo no sale, pregúntanos: si nos pilla cerca, también vamos.</p></section>
+    return f'''<section class="p-hero blush">{m}<h1>Cerca, para poder ir a verlo</h1><p class="lead">Estamos en Seseña. En estos municipios podemos reunirnos en tu negocio, ver el problema delante y volver si hace falta. Elige el tuyo y te contamos qué hacemos allí. Si estás más lejos, trabajamos a distancia con toda España.</p>{vias(p)}<p class="nota-ej" style="margin-top:44px">Esquema de carreteras, no está a escala. Si tu pueblo no sale, pregúntanos: si nos pilla cerca, también vamos.</p></section>
+<section class="mitades"><div class="vino"><h2>Mejor en persona</h2><p>En estos municipios podemos ir a tu negocio.</p><ul><li>Servicio técnico: ordenadores, wifi, redes y copias.</li><li>Ver la red y los equipos en una revisión de seguridad.</li><li>Formación para tu equipo.</li><li>La primera reunión, si prefieres vernos.</li></ul><p><a class="enlace" href="{p.a('zonas/ciberseguridad/')}">Ciberseguridad para empresas de la zona</a></p></div><div class="naranja"><h2>Desde cualquier sitio</h2><p>Esto lo hacemos igual para toda España.</p><ul><li>Páginas web y tiendas online.</li><li>Programas a medida, aplicaciones y automatizaciones.</li><li>Pruebas de seguridad de webs, aplicaciones y nube.</li><li>Preparación de la ISO 27001 y la ISO 42001.</li></ul></div></section>
 <section class="dos blanco"><h2>Qué ganas con alguien de la zona</h2>{dl([('Vemos el problema delante', 'Cómo entra un pedido en el almacén o por qué no llega la wifi al fondo no se entiende en una videollamada.'), ('Conocemos a tu clientela', 'Sabemos que en Seseña se dice «El Quiñón» y que a mucha gente le pilla mejor Valdemoro que Toledo. Eso acaba en la web y Google lo agradece.'), ('Respuesta presencial', 'Para equipos, redes y arranques difíciles, vamos.'), ('Y si estás lejos', 'Trabajamos igual por videollamada. La mayor parte de una web o un programa se hace a distancia.')])}</section>
 {final(p, '¿Quedamos en tu negocio?', 'Dinos en qué pueblo estás y qué necesitas.')}'''
 
 
-escribe('zonas/', 'Diseño web en La Sagra y el sur de Madrid', 'Trabajamos en persona en Seseña, Valdemoro, Pinto, Getafe, Leganés, Fuenlabrada, Parla, Aranjuez, Ocaña, Illescas y pueblos de alrededor. Elige el tuyo.', zonas, [migas(Pag('zonas/'), [('Inicio', ''), ('Zonas', 'zonas/')])[1]])
+escribe('zonas/', 'Diseño web en La Sagra y el sur de Madrid', 'Trabajamos en persona en Seseña, Valdemoro, Pinto, Getafe, Leganés, Fuenlabrada, Parla, Aranjuez, Illescas y pueblos de alrededor. Elige el tuyo.', zonas, [migas(Pag('zonas/'), [('Inicio', ''), ('Zonas', 'zonas/')])[1]])
 
 for z in ZONAS.values():
     d, ruta = z['d'], f'zonas/{z["slug"]}/'
@@ -416,14 +427,14 @@ for z in ZONAS.values():
         x = d['X']
         foto, busca, neg, que = FOTO_ZONA[z['slug']]
         return f'''<section class="z-hero t-{foto.split('-')[0]}"><img src="{p.r(ancha(foto))}" width="1600" height="1000" alt="" fetchpriority="high"><div>{m}<h1>{esc(uno(d, 'H'))}</h1><p class="lead">{esc(uno(d, 'L'))}</p><div class="acc"><a class="boton" href="{p.a('contacto/')}">Pedir presupuesto</a><a class="enlace" href="{p.a('servicios/')}">Todos los servicios</a></div></div>
-<div class="z-busca" aria-hidden="true"><span class="senal">{esc(z['nombre'])}</span><p class="caja-z"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><span>{esc(busca)}</span></p><p class="res-z"><b>{esc(neg)}</b><span>{esc(que)}</span><span>Abierto ahora</span></p></div></section>
+<div class="z-busca" aria-hidden="true"><span class="senal">{esc(z['nombre'])}</span><p class="caja-z"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><span>{esc(busca)}</span></p><p class="res-z"><b>{esc(neg)}</b><span>{esc(que)}</span>{'' if z['slug'] == 'ciberseguridad' else '<span>Abierto ahora</span>'}</p></div></section>
 <section class="razones blanco" style="--k:{len(x)}">{''.join(f'<div><h2>{esc(a)}</h2><p>{esc(b)}</p></div>' for a, b in x)}</section>
-<section class="sigue vino"><h2>Lo que más encaja en {esc(z['nombre'])}</h2><ul>{''.join(f'<li><a href="{p.a("servicios/" + a + "/")}"><b>{esc(SERVICIOS[a]["nombre"])}</b><span>{esc(b)}</span></a></li>' for a, b in d['S'])}</ul></section>
-<section class="dos blush"><h2>Preguntas desde {esc(z['nombre'])}</h2><div>{faqs(d['Q'] + [GENERALES['Precio y pagos'][0]])}</div></section>
+<section class="sigue vino"><h2>{"Por dónde empezar" if z["slug"] == "ciberseguridad" else "Lo que más encaja en " + esc(z["nombre"])}</h2><ul>{''.join(f'<li><a href="{p.a("servicios/" + a + "/")}"><b>{esc(SERVICIOS[a]["nombre"])}</b><span>{esc(b)}</span></a></li>' for a, b in d['S'])}</ul></section>
+<section class="dos blush"><h2>Preguntas {'de empresas de la zona' if z['slug'] == 'ciberseguridad' else 'desde ' + esc(z['nombre'])}</h2><div>{faqs(d['Q'] + [GENERALES['Precio y pagos'][0]])}</div></section>
 <section class="cerca blanco"><h2>También cerca</h2>{pueblos(p, [r.strip() for r in uno(d, 'R').split(',')])}</section>
-{final(p, f'¿Tienes un negocio en {z["nombre"]}?', 'Cuéntanos qué haces y qué te gustaría que funcionara mejor. La primera conversación es gratis.', foto=foto)}'''
+{final(p, '¿Empezamos por el chequeo gratis?' if z['slug'] == 'ciberseguridad' else f'¿Tienes un negocio en {z["nombre"]}?', 'Cuéntanos qué haces y qué te gustaría que funcionara mejor. La primera conversación es gratis.', foto=foto)}'''
 
-    ld = {'@type': 'Service', 'name': f'Diseño web y soluciones digitales en {z["nombre"]}', 'provider': {'@id': ID('negocio')}, 'description': uno(d, 'L'), 'url': f'{BASE}/{ruta}', 'areaServed': [{'@type': 'City', 'name': n, 'containedInPlace': {'@type': 'AdministrativeArea', 'name': z['prov']}} for n in z['muni']]}
+    ld = {'@type': 'Service', 'name': 'Ciberseguridad para empresas' if z['slug'] == 'ciberseguridad' else f'Diseño web y soluciones digitales en {z["nombre"]}', 'provider': {'@id': ID('negocio')}, 'description': uno(d, 'L'), 'url': f'{BASE}/{ruta}', 'areaServed': [{'@type': 'City', 'name': n, 'containedInPlace': {'@type': 'AdministrativeArea', 'name': z['prov']}} for n in z['muni']]}
     escribe(ruta, uno(d, 'T'), uno(d, 'D'), zona, [migas(Pag(ruta), [('Inicio', ''), ('Zonas', 'zonas/'), (z['nombre'], ruta)])[1], ld, ld_faq(d['Q'])], clara=True)
 
 

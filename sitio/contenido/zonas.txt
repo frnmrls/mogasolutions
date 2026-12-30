@@ -1,16 +1,20 @@
 # sesena | Seseña | Toledo | A-4
-T: Diseño web en Seseña: páginas, tiendas y software
-D: MOGA Solutions está en Seseña. Páginas web, tiendas online, software a medida, SEO local, ciberseguridad y servicio técnico para negocios del pueblo.
+P: Seseña, Borox, Esquivias
+V: borox, esquivias, borox-esquivias-yeles
+T: Diseño web y servicio técnico informático en Seseña
+D: Páginas web, tiendas online, fichas de Google y soporte informático para negocios de Seseña, Borox y Esquivias. Estamos aquí y podemos ir a verte.
 H: Diseño web en Seseña, hecho en Seseña
 L: Somos de aquí. Hacemos páginas web, tiendas online, programas a medida y soporte informático para negocios de Seseña Viejo, Seseña Nuevo, El Quiñón y Vallegrande. Podemos vernos en tu local y tomar las medidas del problema delante de él.
 X: Un pueblo repartido en varios núcleos :: En Seseña casi nadie busca «en Seseña» sin más. Quien vive en El Quiñón mira qué hay en El Quiñón, y muchas veces compra en Valdemoro porque no sabe que lo tiene al lado. Una web que diga en qué núcleo estás, dónde se aparca y hasta qué hora abres te trae a gente que ya pasa por tu puerta.
 X: Vecinos que trabajan en Madrid :: Buena parte del pueblo sale por la mañana y vuelve por la tarde. Buscan peluquería, taller, academia o reforma desde el móvil y fuera de tu horario. Si no pueden pedir cita ni preguntar a esa hora, lo harán con otro.
+X: Borox y Esquivias, al lado :: En los dos pueblos hay muchos oficios con la base en casa y el trabajo repartido por la comarca. La dirección da igual: deja claro a qué pueblos vas, qué haces y en cuánto tiempo das precio. Y si tienes un bar, una bodega o una casa rural, una ficha con fotos y horarios de verdad ayuda a quien viene a pasar el día.
 S: google-maps :: Lo primero que ve un vecino cuando te busca es la ficha del mapa. En un pueblo con varios núcleos, que la ubicación y la zona estén bien puestas cambia mucho.
 S: paginas-web :: Una página por servicio y el núcleo donde trabajas, explicado con claridad.
 S: servicio-tecnico :: Si se cae la wifi o no va la caja, estamos a unos minutos.
 Q: ¿Podemos vernos en persona? :: Sí, y lo preferimos para empezar. Nos acercamos a tu negocio en cualquiera de los núcleos.
 Q: Mi negocio solo trabaja en Seseña. ¿Necesito web? :: Con una buena ficha de Google puedes empezar. La web te ayuda cuando quieres explicar precios, enseñar trabajos o que te encuentren también desde Esquivias, Borox o Valdemoro.
-R: borox-esquivias-yeles, valdemoro, ciempozuelos, aranjuez
+Q: ¿Vais también a Borox y a Esquivias? :: Sí. Los tenemos al lado, así que quedamos en tu negocio para empezar y volvemos cuando haga falta.
+R: valdemoro, illescas, aranjuez, ciempozuelos
 
 # valdemoro | Valdemoro | Madrid | A-4
 T: Diseño web en Valdemoro y SEO local
@@ -39,6 +43,72 @@ S: paginas-web :: Web de empresa con una página por servicio y por sector.
 Q: ¿Podéis trabajar con el programa que ya tenemos? :: Primero miramos si permite conexión. Si la permite, evitamos cambiarlo.
 Q: ¿Hacéis proyectos pequeños para comercios de Pinto? :: Sí. Una página bien hecha y la ficha de Google son un buen comienzo.
 R: valdemoro, parla, getafe, san-martin-de-la-vega
+
+# aranjuez | Aranjuez | Madrid | A-4
+P: Aranjuez, Ocaña, Ontígola
+V: ocana
+T: Diseño web en Aranjuez para comercios y hostelería
+D: Páginas web, tiendas online, reservas y fichas de Google para comercios, restaurantes, alojamientos y empresas de Aranjuez, Ocaña y Ontígola.
+H: Diseño web en Aranjuez para vecinos y visitantes
+L: Hacemos webs con reservas y en varios idiomas para restaurantes, alojamientos, comercios y empresas de Aranjuez. Los visitantes deciden dónde comer o dormir desde el móvil, a menudo de camino, y hay que estar ahí con la información a mano.
+X: Quien viene de visita decide rápido :: El Palacio y los jardines, dentro de un paisaje cultural declarado Patrimonio Mundial, traen gente todo el año y sobre todo en primavera. Esa gente busca carta, precio, terraza y si hay mesa. Una web lenta con la carta en un PDF que no se lee pierde la reserva.
+X: Dos públicos distintos :: Los vecinos te buscan entre semana y los visitantes el sábado. Se pueden atender los dos con una web bien organizada: menú del día y encargos para unos, idiomas, cómo llegar desde el tren y reserva para otros.
+X: Ocaña y Ontígola :: Ocaña es donde compran y hacen gestiones muchos pueblos de alrededor. Antes de hacer el viaje, el cliente quiere saber si tienes lo que busca, a qué hora abres y dónde se aparca. Para una bodega o un productor de la zona, cuenta además poder vender por internet sin depender de que pasen por la puerta.
+S: paginas-web :: Carta fácil de actualizar, reservas propias y versión en inglés bien traducida.
+S: inteligencia-artificial :: Un asistente que contesta en varios idiomas si hay mesa, trona o plato sin gluten.
+S: google-maps :: En turismo, la ficha del mapa es media web.
+S: tiendas-online :: Vino, aceite, dulces o producto de la huerta, con envío o recogida.
+Q: ¿Puedo dejar de pagar comisión a las plataformas de reservas? :: Puedes reducirla. Con reservas propias, los clientes que ya te conocen no pasan por la plataforma. Para captar a los nuevos quizá te interese seguir en ella.
+Q: ¿Hacéis webs en varios idiomas? :: Sí. Traducimos el contenido y lo revisamos, y configuramos la web para que Google muestre cada idioma a quien corresponde.
+Q: ¿Vais también a Ocaña y a Ontígola? :: Sí. Quedamos en tu negocio para empezar y luego seguimos por teléfono o videollamada.
+R: sesena, ciempozuelos, valdemoro
+
+# ciempozuelos | Ciempozuelos | Madrid | M-404
+T: Diseño web en Ciempozuelos para comercios y oficios
+D: Páginas web, tiendas online, fichas de Google y soporte informático para comercios, oficios y productores de Ciempozuelos.
+H: Diseño web en Ciempozuelos
+L: Hacemos páginas web, tiendas online y fichas de Google para comercios, oficios y productores de Ciempozuelos, y damos soporte informático en el local cuando hace falta. Estamos en Seseña, el municipio de al lado.
+X: De la vega a la mesa :: La vega del Jarama da patata, alcachofa y huerta. Vender directamente a familias y restaurantes es posible con una tienda sencilla: productos de temporada, días de reparto y pago por adelantado. Sin montar una gran tienda y sin pagar comisión a una plataforma.
+X: Comercio de toda la vida :: Muchos negocios de Ciempozuelos viven de clientes que los conocen por su nombre. La web no tiene que cambiar eso. Tiene que servir para que los vecinos nuevos sepan que existes, qué días abres y si tienes lo que buscan.
+S: tiendas-online :: Una tienda pequeña con reparto por zonas y pedidos cerrados el día que tú digas.
+S: google-maps :: Horarios, festivos y fotos al día.
+S: servicio-tecnico :: Caja, wifi y copias, con alguien que va.
+Q: Vendo producto de temporada. ¿Puedo cambiar la tienda yo? :: Sí. Cambiar un producto, un precio o las existencias se hace desde el móvil.
+Q: ¿Se puede cobrar al recoger? :: Sí, o por adelantado con tarjeta o Bizum. Puedes ofrecer las dos opciones.
+R: valdemoro, san-martin-de-la-vega, sesena, aranjuez
+
+# san-martin-de-la-vega | San Martín de la Vega | Madrid | M-506
+T: Diseño web en San Martín de la Vega
+D: Páginas web, tiendas online, fichas de Google y soporte informático para comercios, hostelería y oficios de San Martín de la Vega.
+H: Diseño web en San Martín de la Vega
+L: Hacemos páginas web, tiendas online y fichas de Google para comercios, hostelería y oficios de San Martín de la Vega. El pueblo ya pasa de los veinte mil habitantes, y buena parte de ellos busca en el móvil antes de coger el coche.
+X: Los que vienen al parque :: Parque Warner está en el término municipal y trae visitantes de toda España. Muchos no saben que tienen el pueblo al lado. Si das comidas o alquilas habitaciones, conviene que te encuentren cuando preparan el viaje, con precios, horario y cómo llegar.
+X: Los que viven aquí todo el año :: El vecino quiere otra cosa: saber si estás abierto, pedir cita y que alguien conteste. Se pueden atender los dos públicos en la misma web si cada uno encuentra lo suyo en la primera pantalla.
+S: google-maps :: Horarios de temporada, fotos y reseñas contestadas.
+S: paginas-web :: Carta, habitaciones o servicios, con reserva propia.
+S: tiendas-online :: Para vender producto de la vega con reparto o recogida.
+Q: ¿Venís a San Martín de la Vega? :: Sí. Nos vemos en tu negocio para empezar y volvemos si hace falta.
+Q: Mi negocio cambia de horario según la temporada. ¿Puedo cambiarlo yo? :: Sí. Te enseñamos a cambiarlo en la web y en la ficha de Google desde el móvil.
+R: ciempozuelos, pinto, valdemoro
+
+# illescas | Illescas | Toledo | CM-4010
+P: Illescas, Yuncos, Numancia de la Sagra, Yeles
+V: yuncos, yeles
+T: Diseño web y software en Illescas y Yuncos
+D: Páginas web, programas a medida, automatización y soporte informático para empresas y comercios de Illescas, Yuncos, Numancia de la Sagra y Yeles.
+H: Diseño web y software para empresas de Illescas
+L: Hacemos webs, programas a medida y automatizaciones para empresas de Illescas. Es la cabecera económica de La Sagra, con mucha industria y logística, y eso pide algo más que una web bonita: pedidos, partes y documentos que no se atasquen.
+X: Industria y logística que venden a otras empresas :: Un comprador de Toledo o Getafe no te elige por una foto de portada. Quiere saber qué fabricas, qué plazos manejas, qué certificados tienes y a quién llamar. Montamos webs con fichas técnicas, documentación descargable y formularios que llegan ya clasificados.
+X: Comercio que compite con el centro comercial :: Quien tiene tienda en Illescas pelea con grandes superficies y con internet. Enseñar qué tienes disponible, permitir la reserva y contestar rápido por WhatsApp es más útil que un catálogo enorme.
+X: Yuncos, Numancia y Yeles :: Estos tres pueblos comparten clientes con Illescas. En Yeles, además, la mayoría de los vecinos ha llegado en los últimos veinte años y buscan en el móvil peluquería, dentista o fontanero. Si en tu web y en tu ficha solo aparece un nombre, pierdes las búsquedas de los demás: ponemos los pueblos a los que de verdad vayas.
+S: software-a-medida :: Albaranes, rutas, turnos o trazabilidad en un programa que se adapta a tu nave.
+S: automatizaciones :: Pedidos que llegan por correo y pasan solos al programa de gestión.
+S: ciberseguridad :: Los clientes grandes empiezan a pedir garantías de seguridad a sus proveedores. Te ayudamos a poder darlas.
+S: google-maps :: Para comercios y oficios, una ficha con todos los pueblos en los que trabajas.
+Q: ¿Trabajáis con empresas de los polígonos? :: Sí. Podemos ver el proceso en la nave antes de proponer nada, que es como mejor se entiende.
+Q: ¿Conectáis con el programa de un cliente grande? :: Si facilita una forma de intercambio de datos, sí. Es habitual en logística y lo valoramos caso por caso.
+Q: ¿Vais a Yuncos, Numancia y Yeles? :: Sí. Quedamos en tu negocio para empezar y el resto lo llevamos por teléfono o videollamada, salvo que haga falta volver.
+R: sesena, grinon-cubas-torrejon, parla
 
 # getafe | Getafe | Madrid | A-4
 T: Diseño web, software y ciberseguridad en Getafe
@@ -114,109 +184,23 @@ S: paginas-web :: Servicios, precios orientativos y un botón para pedir visita.
 S: automatizaciones :: Recordatorios de cita y presupuestos que se envían solos.
 Q: ¿A qué pueblos vais? :: A Griñón, Cubas de la Sagra, Torrejón de la Calzada y Torrejón de Velasco. Si estás en Casarrubuelos, también.
 Q: Trabajo en varios pueblos. ¿Cómo salgo en todos? :: En la ficha de Google se indica la zona en la que trabajas, y en la web se explica qué haces en cada pueblo. Funciona mejor cuando hay trabajos y reseñas de cada sitio.
-R: parla, fuenlabrada, illescas, yuncos
+R: parla, fuenlabrada, illescas
 
-# ciempozuelos | Ciempozuelos | Madrid | M-404
-T: Diseño web en Ciempozuelos para comercios y oficios
-D: Páginas web, tiendas online, fichas de Google y soporte informático para comercios, oficios y productores de Ciempozuelos.
-H: Diseño web en Ciempozuelos
-L: Hacemos páginas web, tiendas online y fichas de Google para comercios, oficios y productores de Ciempozuelos, y damos soporte informático en el local cuando hace falta. Estamos en Seseña, el municipio de al lado.
-X: De la vega a la mesa :: La vega del Jarama da patata, alcachofa y huerta. Vender directamente a familias y restaurantes es posible con una tienda sencilla: productos de temporada, días de reparto y pago por adelantado. Sin montar una gran tienda y sin pagar comisión a una plataforma.
-X: Comercio de toda la vida :: Muchos negocios de Ciempozuelos viven de clientes que los conocen por su nombre. La web no tiene que cambiar eso. Tiene que servir para que los vecinos nuevos sepan que existes, qué días abres y si tienes lo que buscan.
-S: tiendas-online :: Una tienda pequeña con reparto por zonas y pedidos cerrados el día que tú digas.
-S: google-maps :: Horarios, festivos y fotos al día.
-S: servicio-tecnico :: Caja, wifi y copias, con alguien que va.
-Q: Vendo producto de temporada. ¿Puedo cambiar la tienda yo? :: Sí. Cambiar un producto, un precio o las existencias se hace desde el móvil.
-Q: ¿Se puede cobrar al recoger? :: Sí, o por adelantado con tarjeta o Bizum. Puedes ofrecer las dos opciones.
-R: valdemoro, san-martin-de-la-vega, sesena, aranjuez
-
-# san-martin-de-la-vega | San Martín de la Vega | Madrid | M-506
-T: Diseño web en San Martín de la Vega
-D: Páginas web, tiendas online, fichas de Google y soporte informático para comercios, hostelería y oficios de San Martín de la Vega.
-H: Diseño web en San Martín de la Vega
-L: Hacemos páginas web, tiendas online y fichas de Google para comercios, hostelería y oficios de San Martín de la Vega. El pueblo ya pasa de los veinte mil habitantes, y buena parte de ellos busca en el móvil antes de coger el coche.
-X: Los que vienen al parque :: Parque Warner está en el término municipal y trae visitantes de toda España. Muchos no saben que tienen el pueblo al lado. Si das comidas o alquilas habitaciones, conviene que te encuentren cuando preparan el viaje, con precios, horario y cómo llegar.
-X: Los que viven aquí todo el año :: El vecino quiere otra cosa: saber si estás abierto, pedir cita y que alguien conteste. Se pueden atender los dos públicos en la misma web si cada uno encuentra lo suyo en la primera pantalla.
-S: google-maps :: Horarios de temporada, fotos y reseñas contestadas.
-S: paginas-web :: Carta, habitaciones o servicios, con reserva propia.
-S: tiendas-online :: Para vender producto de la vega con reparto o recogida.
-Q: ¿Venís a San Martín de la Vega? :: Sí. Nos vemos en tu negocio para empezar y volvemos si hace falta.
-Q: Mi negocio cambia de horario según la temporada. ¿Puedo cambiarlo yo? :: Sí. Te enseñamos a cambiarlo en la web y en la ficha de Google desde el móvil.
-R: ciempozuelos, pinto, valdemoro
-
-# aranjuez | Aranjuez | Madrid | A-4
-T: Diseño web en Aranjuez para hostelería y turismo
-D: Webs con reservas, varios idiomas y SEO local para restaurantes, alojamientos, comercios y empresas de Aranjuez.
-H: Diseño web en Aranjuez para negocios que reciben visitas
-L: Hacemos webs con reservas y en varios idiomas para restaurantes, alojamientos, comercios y empresas de Aranjuez. Los visitantes deciden dónde comer o dormir desde el móvil, a menudo de camino, y hay que estar ahí con la información a mano.
-X: Quien viene de visita decide rápido :: El Palacio y los jardines, dentro de un paisaje cultural declarado Patrimonio Mundial, traen gente todo el año y sobre todo en primavera. Esa gente busca carta, precio, terraza y si hay mesa. Una web lenta con la carta en un PDF que no se lee pierde la reserva.
-X: Dos públicos distintos :: Los vecinos te buscan entre semana y los visitantes el sábado. Se pueden atender los dos con una web bien organizada: menú del día y encargos para unos, idiomas, cómo llegar desde el tren y reserva para otros.
-S: paginas-web :: Carta fácil de actualizar, reservas propias y versión en inglés bien traducida.
-S: inteligencia-artificial :: Un asistente que contesta en varios idiomas si hay mesa, trona o plato sin gluten.
-S: google-maps :: En turismo, la ficha del mapa es media web.
-Q: ¿Puedo dejar de pagar comisión a las plataformas de reservas? :: Puedes reducirla. Con reservas propias, los clientes que ya te conocen no pasan por la plataforma. Para captar a los nuevos quizá te interese seguir en ella.
-Q: ¿Hacéis webs en varios idiomas? :: Sí. Traducimos el contenido y lo revisamos, y configuramos la web para que Google muestre cada idioma a quien corresponde.
-R: ocana, sesena, ciempozuelos
-
-# ocana | Ocaña | Toledo | A-4
-P: Ocaña, Ontígola, Noblejas
-T: Diseño web en Ocaña, Ontígola y Noblejas
-D: Páginas web, tiendas online, fichas de Google y soporte informático para comercios, bodegas, hostelería y empresas de Ocaña, Ontígola y Noblejas.
-H: Diseño web en Ocaña y su comarca
-L: Hacemos páginas web, tiendas online y fichas de Google para comercios, hostelería, bodegas y empresas de Ocaña, Ontígola y Noblejas. Ocaña es donde compran y hacen gestiones muchos pueblos de alrededor, y esos vecinos miran en el móvil antes de venir.
-X: Clientes de toda la comarca :: Tu cliente puede vivir en Ocaña, en Noblejas o en Ontígola. Antes de hacer el viaje quiere saber si tienes lo que busca, a qué hora abres y dónde se aparca. Una web que conteste a eso y una ficha con el horario al día evitan viajes en balde.
-X: La plaza, las bodegas y la carretera :: La Plaza Mayor de Ocaña atrae a quien viaja, y la A-4 pasa al lado. Para un restaurante o un alojamiento cuenta que te encuentren de camino. Para una bodega o un productor, poder vender directamente por internet, sin depender de que pasen por la puerta.
-S: google-maps :: Horario, fotos y cómo llegar, para vecinos y para quien va de paso.
-S: tiendas-online :: Vino, aceite o producto propio, con envío a toda España.
-S: paginas-web :: Una web clara que explique a qué pueblos atiendes.
-Q: ¿Vais a Ocaña? :: Sí, y también a Ontígola y a Noblejas. Quedamos en tu negocio para empezar y luego seguimos por teléfono o videollamada.
-Q: ¿Puedo vender vino por internet? :: Sí. La tienda tiene que pedir la mayoría de edad y hay obligaciones de impuestos y de envío que conviene ver antes con tu gestoría. Nosotros preparamos la tienda con lo que te indiquen.
-R: aranjuez, sesena
-
-# borox-esquivias-yeles | Borox, Esquivias y Yeles | Toledo | CM-4010
-P: Borox, Esquivias, Yeles
-V: borox, esquivias, yeles
-T: Diseño web en Borox, Esquivias y Yeles
-D: Páginas web, tiendas online, fichas de Google y soporte informático para comercios, oficios y casas rurales de Borox, Esquivias y Yeles. Estamos cerca, en Seseña.
-H: Diseño web en Borox, Esquivias y Yeles
-L: Hacemos páginas web, fichas de Google y tiendas online para comercios, oficios y alojamientos de Borox, Esquivias y Yeles. Estamos en Seseña, así que podemos ir a tu negocio y verlo contigo antes de proponerte nada.
-X: Borox: trabajar también fuera del pueblo :: A muchos negocios de Borox les hace falta trabajar además en Seseña, Esquivias o Aranjuez. Una web que diga a qué pueblos vas y qué haces en cada uno te trae clientes que no te conocen de vista. Y si tienes un bar o una casa rural, la ficha con fotos y horarios de verdad ayuda a quien viene a pasar el día.
-X: Esquivias: oficios y visitas :: Aquí hay muchos oficios con la base en casa y el trabajo repartido entre La Sagra y Madrid. Deja claro a qué pueblos vas y en cuánto tiempo das precio. Además, Cervantes se casó en Esquivias en 1584 y hay quien viene por eso: conviene que encuentren tu restaurante o tu tienda cuando preparan la visita.
-X: Yeles: vecinos que acaban de llegar :: Yeles tenía unos mil quinientos habitantes en 2002 y hoy pasa de los seis mil quinientos. Quien acaba de mudarse busca en el móvil: peluquería, dentista, fontanero, comida para llevar. Si no sales ahí, ese vecino no sabe que existes.
-S: google-maps :: Horario, fotos y pueblos a los que vas. Si trabajas desde casa, sin publicar tu dirección.
-S: paginas-web :: Una web de una sola página suele bastar para un oficio, y se puede ampliar luego.
-S: servicio-tecnico :: Ordenadores, wifi, impresoras y copias, con alguien que se acerca.
-S: diseno-de-marca :: Un logotipo que se lea bien en la furgoneta y en el rótulo.
-Q: ¿Venís al pueblo? :: Sí, a los tres. Podemos vernos en tu negocio para empezar y volver cuando haga falta.
-Q: Tengo un negocio pequeño. ¿Por dónde empiezo? :: Por la ficha de Google, que es gratis y se nota pronto. La web viene después, cuando quieras explicar mejor lo que haces o trabajar en más pueblos.
-Q: ¿Puedo aparecer en búsquedas de Illescas o Valdemoro? :: Si trabajas allí, sí. Se hace con páginas propias para esas zonas y con trabajos hechos en ellas.
-R: sesena, illescas, yuncos, valdemoro, aranjuez
-
-# illescas | Illescas | Toledo | CM-4010
-T: Diseño web y software en Illescas
-D: Páginas web, software a medida, automatización y soporte informático para empresas de Illescas: industria, logística, comercio y servicios de La Sagra.
-H: Diseño web y software para empresas de Illescas
-L: Hacemos webs, programas a medida y automatizaciones para empresas de Illescas. Es la cabecera económica de La Sagra, con mucha industria y logística, y eso pide algo más que una web bonita: pedidos, partes y documentos que no se atasquen.
-X: Industria y logística que venden a otras empresas :: Un comprador de Toledo o Getafe no te elige por una foto de portada. Quiere saber qué fabricas, qué plazos manejas, qué certificados tienes y a quién llamar. Montamos webs con fichas técnicas, documentación descargable y formularios que llegan ya clasificados.
-X: Comercio que compite con el centro comercial :: Quien tiene tienda en Illescas pelea con grandes superficies y con internet. Enseñar qué tienes disponible, permitir la reserva y contestar rápido por WhatsApp es más útil que un catálogo enorme.
-S: software-a-medida :: Albaranes, rutas, turnos o trazabilidad en un programa que se adapta a tu nave.
-S: automatizaciones :: Pedidos que llegan por correo y pasan solos al programa de gestión.
-S: ciberseguridad :: Los clientes grandes empiezan a pedir garantías de seguridad a sus proveedores. Te ayudamos a poder darlas.
-Q: ¿Trabajáis con empresas de los polígonos? :: Sí. Podemos ver el proceso en la nave antes de proponer nada, que es como mejor se entiende.
-Q: ¿Conectáis con el programa de un cliente grande? :: Si facilita una forma de intercambio de datos, sí. Es habitual en logística y lo valoramos caso por caso.
-R: yuncos, borox-esquivias-yeles, grinon-cubas-torrejon, sesena
-
-# yuncos | Yuncos y Numancia | Toledo | La Sagra
-P: Yuncos, Numancia de la Sagra
-T: Diseño web en Yuncos y Numancia de la Sagra
-D: Páginas web, fichas de Google, programas a medida y soporte informático para comercios, talleres y empresas de Yuncos y Numancia de la Sagra.
-H: Diseño web en Yuncos y Numancia de la Sagra
-L: Hacemos páginas web, fichas de Google y programas a medida para comercios, talleres y empresas de Yuncos y Numancia de la Sagra. Son dos pueblos pegados que comparten clientes, y una sola web bien explicada puede servirte para los dos.
-X: Dos pueblos y los mismos clientes :: Quien vive en Numancia compra en Yuncos y al revés, y los dos tienen Illescas al lado. Si en tu web y en tu ficha solo aparece uno de los nombres, pierdes las búsquedas del otro. Ponemos los dos, y los pueblos de alrededor a los que de verdad vayas.
-X: Naves y talleres con mucho papeleo :: En La Sagra hay mucha empresa de fabricación, transporte y montaje que vende a otras empresas. Los presupuestos salen de una hoja de cálculo y los partes se apuntan en papel. Ordenar eso suele devolver más horas que cambiar la web, y se puede hacer por partes.
-S: paginas-web :: Qué haces, para quién y en qué pueblos, con el teléfono siempre a la vista.
-S: automatizaciones :: Presupuestos, partes y avisos que no hay que copiar a mano.
-S: google-maps :: Una ficha con las dos zonas de trabajo bien puestas.
-Q: ¿Venís a Yuncos y a Numancia? :: Sí. Quedamos en tu negocio para empezar y el resto lo llevamos por teléfono o videollamada, salvo que haga falta volver.
-Q: ¿Necesito una web distinta para cada pueblo? :: No. Con una basta, siempre que explique dónde estás y a qué pueblos vas.
-R: illescas, borox-esquivias-yeles, grinon-cubas-torrejon
+# ciberseguridad | Sur de Madrid y La Sagra | Madrid | seguridad
+P: Getafe, Leganés, Fuenlabrada, Humanes de Madrid, Parla, Pinto, Valdemoro, Illescas, Aranjuez, Seseña
+T: Ciberseguridad para empresas en el sur de Madrid
+D: Revisión de red, correo, copias y equipos para empresas de Getafe, Leganés, Fuenlabrada, Pinto, Valdemoro e Illescas. Vamos a verla y te damos el precio antes.
+H: Ciberseguridad para empresas del sur de Madrid y La Sagra
+L: Revisamos la red, el correo, las copias y los ordenadores de empresas de Getafe, Leganés, Fuenlabrada, Humanes, Pinto, Valdemoro e Illescas. Lo que hay que ver en persona se ve en tu empresa, y el resto se hace a distancia. Empiezas por un chequeo gratis.
+X: Lo que miramos en tu empresa :: Cómo está montada la red y quién se conecta a la wifi, qué ordenadores están sin actualizar, dónde se guardan las copias y si de verdad se pueden recuperar. En una nave o una oficina hay cosas que solo se ven estando allí, como el equipo que nadie apunta o la clave pegada en la pantalla.
+X: Lo que hacemos a distancia :: Proteger el correo para que nadie escriba en tu nombre, pedir un código además de la contraseña, buscar fallos en tu web, revisar tu nube y preparar la ISO 27001. No hace falta parar la empresa ni que vayamos cada semana.
+X: Si vendes a empresas grandes :: En esta zona hay mucho proveedor de industria, logística y tecnología. Cada vez es más habitual que el cliente mande un cuestionario de seguridad antes de firmar. Te ayudamos a contestarlo con la verdad y a arreglar lo que falte.
+S: seguridad-empresa :: Correo, cuentas y copias. Es por donde conviene empezar.
+S: formacion-phishing :: Una sesión en tu empresa y un correo falso de prueba para que el equipo aprenda a reconocerlos.
+S: defensa-proactiva :: Protección de ordenadores, web y avisos, con una cuota al mes.
+S: iso-27001 :: Cuando un cliente te pide el certificado.
+Q: ¿Vais a la empresa o es todo a distancia? :: Las dos cosas. La red, los equipos y la formación se ven mejor allí. El correo, la web y la nube se revisan a distancia, y así pagas menos horas.
+Q: ¿Vigiláis las 24 horas? :: No. Revisamos los avisos en días laborables. Si necesitas a una persona mirando también de noche, te lo decimos y te orientamos hacia quien lo ofrece.
+Q: Ya tengo informático. ¿Podéis trabajar con él? :: Sí. Le pasamos lo que encontramos, ordenado por gravedad, y lo corrige él o lo hacemos nosotros.
+Q: ¿Por dónde empiezo si nunca he hecho nada? :: Por el correo, las contraseñas y las copias. El pack Empieza seguro junta las tres cosas, {p:Empieza seguro}.
+R: getafe, leganes, fuenlabrada, pinto, valdemoro, illescas

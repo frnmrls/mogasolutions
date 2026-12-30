@@ -247,8 +247,10 @@ def migas(p, pasos):
     return f'<nav aria-label="Estás en"><ol class="miga">{li}</ol></nav>', ld
 
 
+PUEBLOS = [k for k in ZONAS if k != 'ciberseguridad']  # las páginas de municipio; «ciberseguridad» es la de la comarca
+
 ID = lambda x: f'{BASE}/#{x}'
-AREAS = [{'@type': 'City', 'name': m} for z in ZONAS.values() for m in z['muni']] + [{'@type': 'Country', 'name': 'España'}]
+AREAS = [{'@type': 'City', 'name': m} for z in ZONAS.values() for m in z['muni'] if z['slug'] != 'ciberseguridad'] + [{'@type': 'Country', 'name': 'España'}]
 
 
 def negocio(ruta):
@@ -324,7 +326,7 @@ def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, inde
 <footer><div class="gigante" aria-hidden="true">MOGA</div>
 <div class="pie"><div><b>MOGA Solutions</b><p>Webs, programas y seguridad para negocios. Desde Seseña, para La Sagra, el sur de Madrid y toda España.</p>{contacto}</div>
 <div><b>Servicios</b>{''.join(f'<a href="{p.a("servicios/", n["id"])}">{esc(n["corto"])}</a>' for n in NECESIDADES)}</div>
-<div class="p-zonas"><b>Zonas</b><div class="dos-c">{''.join(f'<a href="{p.a("zonas/" + z["slug"] + "/")}">{z["nombre"]}</a>' for z in ZONAS.values())}<a href="{p.a('zonas/')}">Ver el mapa</a></div></div>
+<div class="p-zonas"><b>Zonas</b><div class="dos-c">{''.join(f'<a href="{p.a("zonas/" + z["slug"] + "/")}">{z["nombre"]}</a>' for z in map(ZONAS.get, PUEBLOS))}<a href="{p.a('zonas/ciberseguridad/')}">Seguridad en la zona</a><a href="{p.a('zonas/')}">Ver el mapa</a></div></div>
 <div><b>MOGA</b><a href="{p.a('quienes-somos/')}">Quiénes somos</a><a href="{p.a('como-trabajamos/')}">Cómo trabajamos</a><a href="{p.a('precios/')}">Precios</a><a href="{p.a('preguntas/')}">Preguntas frecuentes</a><a href="{p.a('guias/')}">Guías</a><a href="{p.a('contacto/')}">Contacto</a></div></div>
 <div class="legal"><span>© {date.today().year} MOGA Solutions</span><a href="{p.a('aviso-legal/')}">Aviso legal</a><a href="{p.a('privacidad/')}">Privacidad</a><a href="{p.a('cookies/')}">Cookies</a></div></footer>
 {BARRA(p) if 'data-t="' in cuerpo else ''}<script src="{p.r('js/web.js')}" defer></script>
@@ -343,13 +345,11 @@ def escribe(ruta, titulo, desc, cuerpo, ld=(), tipo='website', clara=False, inde
 FOTO_ZONA = {
     'sesena': ('cafeteria-c', 'desayunar en seseña', 'Café Lucera', 'Cafetería, a 300 metros'),
     'illescas': ('taller-a', 'taller de furgonetas illescas', 'Taller Vega', 'Taller para empresas y flotas'),
-    'borox-esquivias-yeles': ('reformas-b', 'reformar cocina esquivias', 'Reformas Alba', 'Oficio con base en casa'),
-    'yuncos': ('taller-c', 'taller mecánico yuncos', 'Taller Vega', 'Taller mecánico'),
     'leganes': ('cafeteria-b', 'cafetería en zarzaquemada', 'Café Lucera', 'Cafetería de barrio'),
     'fuenlabrada': ('tienda-a', 'jarrones al por mayor fuenlabrada', 'Casa Tinaja', 'Cerámica para tiendas y particulares'),
     'grinon-cubas-torrejon': ('reformas-a', 'reformas en griñón', 'Reformas Alba', 'Empresa de reformas'),
+    'ciberseguridad': ('s-ciberseguridad', 'ciberseguridad empresas getafe', 'Revisión de seguridad', 'En tu empresa y a distancia'),
     'san-martin-de-la-vega': ('cafeteria-a', 'comer en san martín de la vega', 'Café Lucera', 'Cafetería con terraza'),
-    'ocana': ('tienda-b', 'cerámica hecha a mano ocaña', 'Casa Tinaja', 'Taller y tienda de cerámica'),
     'valdemoro': ('reformas-a', 'reformas de pisos valdemoro', 'Reformas Alba', 'Empresa de reformas'),
     'ciempozuelos': ('tienda-c', 'cerámica ciempozuelos', 'Casa Tinaja', 'Tienda y taller de cerámica'),
     'aranjuez': ('cafeteria-a', 'desayunar en aranjuez', 'Café Lucera', 'Cafetería con terraza'),
@@ -433,14 +433,14 @@ def formulario(p):
 
 
 def pueblos(p, slugs=None):
-    return '<ul class="pueblos">' + ''.join(f'<li><a href="{p.a("zonas/" + z + "/")}">{ZONAS[z]["nombre"]}</a></li>' for z in slugs or ZONAS) + '</ul>'
+    return '<ul class="pueblos">' + ''.join(f'<li><a href="{p.a("zonas/" + z + "/")}">{ZONAS[z]["nombre"]}</a></li>' for z in slugs or PUEBLOS) + '</ul>'
 
 
 def vias(p, h='h3'):
     def linea(nombre, paradas, cl=''):
         li = ''.join(f'<a href="{p.a("zonas/" + z + "/")}"{" class=casa" if z == "sesena" else ""}>{ZONAS[z]["nombre"]}<small>{t}</small></a>' for z, t in paradas)
         return f'<div class="via{cl}" style="--k:{len(paradas)}"><b>{nombre}</b>{li}</div>'
-    return '<div class="vias">' + linea('A-4', [('getafe', 'Industria y tecnología'), ('pinto', 'Empresas de servicio'), ('valdemoro', 'Clínicas y academias'), ('sesena', 'Estamos aquí'), ('aranjuez', 'Hostelería y turismo'), ('ocana', 'Comercio y bodegas')]) + linea('Sur de Madrid', [('leganes', 'Barrios y empresas'), ('fuenlabrada', 'Mayoristas y naves'), ('parla', 'Comercio de barrio'), ('grinon-cubas-torrejon', 'Servicios a domicilio'), ('ciempozuelos', 'Comercio y huerta'), ('san-martin-de-la-vega', 'Hostelería y visitas')], ' sur') + linea('CM-4010 y La Sagra', [('sesena', 'Estamos aquí'), ('borox-esquivias-yeles', 'Oficios y casas rurales'), ('illescas', 'Industria y logística'), ('yuncos', 'Talleres y comercio')], ' cm') + '</div>'
+    return '<div class="vias">' + linea('A-4 y vega del Jarama', [('getafe', 'Industria y tecnología'), ('pinto', 'Empresas de servicio'), ('san-martin-de-la-vega', 'Hostelería y visitas'), ('valdemoro', 'Clínicas y academias'), ('ciempozuelos', 'Comercio y huerta'), ('sesena', 'Estamos aquí. También Borox y Esquivias'), ('aranjuez', 'Hostelería y turismo. También Ocaña y Ontígola')]) + linea('Sur de Madrid y La Sagra', [('leganes', 'Barrios y empresas'), ('fuenlabrada', 'Mayoristas y naves. También Humanes'), ('parla', 'Comercio de barrio'), ('grinon-cubas-torrejon', 'Servicios a domicilio'), ('illescas', 'Industria y logística. También Yuncos, Numancia y Yeles')], ' cm') + '</div>'
 
 
 exec(con_precios((AQUI / 'paginas.py').read_text()))

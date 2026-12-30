@@ -83,7 +83,7 @@ Q: ¿Funciona con mi WhatsApp actual? :: Puede usarse un número existente o uno
 R: automatizaciones, paginas-web, iso-42001
 
 # transformacion-digital | Digitalizar tu empresa | automatizar | hoja
-T: Transformación digital para pymes de La Sagra y Madrid Sur
+T: Transformación digital para pymes, paso a paso
 D: Revisamos cómo trabaja tu empresa y proponemos qué digitalizar primero, con costes y tiempos. Sin cambiarlo todo a la vez ni vender programas que no usarás.
 H: Digitalizar tu empresa sin ponerla patas arriba
 L: Miramos cómo trabaja tu empresa y te decimos qué tres cambios os ahorran más tiempo y cuánto cuestan. Si quieres, después los ponemos en marcha contigo.
@@ -109,7 +109,7 @@ Q: ¿Qué es eso de la transformación digital? :: Dejar de escribir lo mismo tr
 Q: ¿Hay ayudas para digitalizar? :: Las convocatorias cambian cada año y dependen de tu tamaño y tu comunidad. Miramos cuáles están abiertas en el momento y te decimos si encajas, aunque no planteamos un proyecto que solo tenga sentido con subvención.
 Q: Mi equipo es reacio a los cambios. :: Suele tener motivos. Empezamos por algo que les quite trabajo a ellos, no a la dirección, y lo decidimos con ellos delante.
 Q: ¿Tendré que contratar a alguien? :: Normalmente no. Buscamos herramientas que pueda llevar el equipo que ya tienes, con nuestro apoyo si lo quieres.
-Q: ¿Venís a la empresa? :: Sí. Vamos a los municipios cercanos a Seseña, desde Leganés hasta Ocaña y desde Illescas hasta San Martín de la Vega.
+Q: ¿Venís a la empresa? :: Sí. Vamos a los municipios cercanos a Seseña, desde Leganés hasta Aranjuez y desde Illescas hasta San Martín de la Vega.
 R: automatizaciones, crm, servicio-tecnico
 
 # ciberseguridad | Buscar fallos de seguridad | seguridad | informe

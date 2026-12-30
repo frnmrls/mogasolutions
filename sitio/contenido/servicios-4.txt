@@ -64,7 +64,7 @@ Q: ¿Veis mis contraseñas? :: No. Las escribes tú en tu gestor, y donde necesi
 R: servicio-tecnico, formacion-phishing, dominios-correo-hosting
 
 # defensa-proactiva | Defensa proactiva | seguridad | avisos
-T: Defensa proactiva para pymes en Seseña y alrededores
+T: Defensa proactiva contra ciberataques para pymes
 D: Protege tu web, tus equipos y tus datos antes de un ataque. WAF, EDR, SIEM, DLP y revisión de alertas para pymes, con precios claros y sin permanencia.
 H: Prepárate antes de que te ataquen
 L: Protegemos tu web, tus equipos y tus datos, y revisamos los avisos antes de que un susto se convierta en un problema. Con el precio claro y sin permanencia.

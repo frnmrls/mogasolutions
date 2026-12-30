@@ -33,21 +33,19 @@ Trabaja en persona en Seseña, La Sagra y el sur de Madrid, y a distancia en tod
 - [Servicio técnico informático](https://web.mogasolutions.workers.dev/servicios/servicio-tecnico/): Damos soporte informático a negocios de Seseña, La Sagra y el sur de Madrid: equipos, redes, wifi, impresoras, correo y copias. A distancia lo resolvemos casi todo; cuando no, vamos. Se paga por horas y te avisamos antes de pasar de una.
 
 ## Zonas
-- [Seseña](https://web.mogasolutions.workers.dev/zonas/sesena/): MOGA Solutions está en Seseña. Páginas web, tiendas online, software a medida, SEO local, ciberseguridad y servicio técnico para negocios del pueblo.
+- [Seseña](https://web.mogasolutions.workers.dev/zonas/sesena/): Páginas web, tiendas online, fichas de Google y soporte informático para negocios de Seseña, Borox y Esquivias. Estamos aquí y podemos ir a verte.
 - [Valdemoro](https://web.mogasolutions.workers.dev/zonas/valdemoro/): Páginas web, tiendas online y SEO local para clínicas, academias, comercios y empresas de Valdemoro. Estudio en Seseña, a unos minutos por la A-4.
 - [Pinto](https://web.mogasolutions.workers.dev/zonas/pinto/): Webs, software a medida, automatización y ciberseguridad para empresas y comercios de Pinto. Desde Seseña, por la A-4.
+- [Aranjuez](https://web.mogasolutions.workers.dev/zonas/aranjuez/): Páginas web, tiendas online, reservas y fichas de Google para comercios, restaurantes, alojamientos y empresas de Aranjuez, Ocaña y Ontígola.
+- [Ciempozuelos](https://web.mogasolutions.workers.dev/zonas/ciempozuelos/): Páginas web, tiendas online, fichas de Google y soporte informático para comercios, oficios y productores de Ciempozuelos.
+- [San Martín de la Vega](https://web.mogasolutions.workers.dev/zonas/san-martin-de-la-vega/): Páginas web, tiendas online, fichas de Google y soporte informático para comercios, hostelería y oficios de San Martín de la Vega.
+- [Illescas](https://web.mogasolutions.workers.dev/zonas/illescas/): Páginas web, programas a medida, automatización y soporte informático para empresas y comercios de Illescas, Yuncos, Numancia de la Sagra y Yeles.
 - [Getafe](https://web.mogasolutions.workers.dev/zonas/getafe/): Webs, software a medida, ciberseguridad y nube para empresas de Getafe: industria, tecnología, servicios y comercio.
 - [Leganés](https://web.mogasolutions.workers.dev/zonas/leganes/): Páginas web, software a medida, citas online y ciberseguridad para comercios, clínicas y empresas de Leganés. Con reunión en tu negocio.
 - [Fuenlabrada](https://web.mogasolutions.workers.dev/zonas/fuenlabrada/): Tiendas online, páginas web, programas a medida y soporte para comercios, mayoristas y empresas de Fuenlabrada y Humanes de Madrid.
 - [Parla](https://web.mogasolutions.workers.dev/zonas/parla/): Páginas web, tiendas online, citas y soporte informático para comercios, hostelería y pymes de Parla. Con reunión en tu negocio.
 - [Griñón, Cubas y Torrejón](https://web.mogasolutions.workers.dev/zonas/grinon-cubas-torrejon/): Páginas web, fichas de Google, citas online y soporte informático para negocios de Griñón, Cubas de la Sagra, Torrejón de la Calzada y Torrejón de Velasco.
-- [Ciempozuelos](https://web.mogasolutions.workers.dev/zonas/ciempozuelos/): Páginas web, tiendas online, fichas de Google y soporte informático para comercios, oficios y productores de Ciempozuelos.
-- [San Martín de la Vega](https://web.mogasolutions.workers.dev/zonas/san-martin-de-la-vega/): Páginas web, tiendas online, fichas de Google y soporte informático para comercios, hostelería y oficios de San Martín de la Vega.
-- [Aranjuez](https://web.mogasolutions.workers.dev/zonas/aranjuez/): Webs con reservas, varios idiomas y SEO local para restaurantes, alojamientos, comercios y empresas de Aranjuez.
-- [Ocaña](https://web.mogasolutions.workers.dev/zonas/ocana/): Páginas web, tiendas online, fichas de Google y soporte informático para comercios, bodegas, hostelería y empresas de Ocaña, Ontígola y Noblejas.
-- [Borox, Esquivias y Yeles](https://web.mogasolutions.workers.dev/zonas/borox-esquivias-yeles/): Páginas web, tiendas online, fichas de Google y soporte informático para comercios, oficios y casas rurales de Borox, Esquivias y Yeles. Estamos cerca, en Seseña.
-- [Illescas](https://web.mogasolutions.workers.dev/zonas/illescas/): Páginas web, software a medida, automatización y soporte informático para empresas de Illescas: industria, logística, comercio y servicios de La Sagra.
-- [Yuncos y Numancia](https://web.mogasolutions.workers.dev/zonas/yuncos/): Páginas web, fichas de Google, programas a medida y soporte informático para comercios, talleres y empresas de Yuncos y Numancia de la Sagra.
+- [Sur de Madrid y La Sagra](https://web.mogasolutions.workers.dev/zonas/ciberseguridad/): Revisión de red, correo, copias y equipos para empresas de Getafe, Leganés, Fuenlabrada, Pinto, Valdemoro e Illescas. Vamos a verla y te damos el precio antes.
 
 ## Guías
 - [Cuánto cuesta una página web y de qué depende](https://web.mogasolutions.workers.dev/guias/cuanto-cuesta-una-pagina-web/): Qué hace que una web cueste más o menos, qué gastos quedan después de publicarla y qué preguntar para comparar dos presupuestos.

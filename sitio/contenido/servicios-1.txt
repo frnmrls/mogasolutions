@@ -1,5 +1,5 @@
 # paginas-web | Páginas web | webs | web
-T: Diseño de páginas web en Seseña y sur de Madrid
+T: Diseño de páginas web para negocios, con precio
 D: Diseñamos páginas web a medida para negocios: desde una sola página para una campaña hasta una web con todos tus servicios. Rápidas, seguras y listas para Google.
 H: Páginas web que se entienden a la primera y te traen llamadas
 L: Diseñamos y programamos webs a medida para negocios, desde una sola página hasta una web con todos tus servicios. La preparamos para Google y te la entregamos entera, con la dirección (el dominio) a tu nombre.
@@ -44,7 +44,7 @@ Q: ¿Hacéis webs con plantilla? :: Trabajamos a medida o con WordPress. Si tu p
 R: seo, mantenimiento-web, google-maps
 
 # tiendas-online | Tiendas online | webs | tienda
-T: Tiendas online en Seseña y sur de Madrid
+T: Crear una tienda online: precio y qué incluye
 D: Creamos tiendas online con pago con tarjeta y Bizum, envíos, existencias y lista de pedidos. A medida, con WooCommerce o con Shopify, según lo que te convenga.
 H: Una tienda online que cobra, descuenta existencias y te avisa
 L: Montamos tu tienda online completa: productos, pago con tarjeta, envíos y una pantalla con los pedidos. Te ayudamos a elegir con qué hacerla, según lo que vendas y cuánto quieras gestionar tú.
